@@ -98,7 +98,7 @@ $(15,3)=\so6\cong\su4$; a six-dimensional semisimple compact factor is necessari
 $3,3,1,0,0$ and the derived algebras $3,6,13,12,24$.
 \end{theorem}
 
-\noindent Executable check: a4-4 and a10-2 (exact; \cref{app:methods}).
+\checks{a4-4 and a10-2; exact}
 
 \begin{corollary}[No colour on the axial members]
 \label{cor:nocolour}
@@ -274,7 +274,7 @@ bivectors: the nullspace is $23$-dimensional, entirely compact, has trivial anni
 dimension $21$.
 \end{proof}
 
-\noindent Executable check: a10-1 (exact; \cref{app:methods}).
+\checks{a10-1; exact}
 
 \begin{corollary}[One Pati--Salam family]
 \label{cor:PSfamily}
@@ -291,12 +291,13 @@ multiplicity $4=2\times2$, a weak doublet times a Weyl spinor, and the two block
 one Pati--Salam family including a right-handed neutrino \cite{PatiSalam}. Which of the two conjugate four-dimensional representations
 is called $\mathbf4$ is a convention.
 \end{corollary}
+\checks{a10-1, a10-2, a10-3}
 
 The decisive steps of \cref{thm:table,thm:PSalg} and of this corollary are statements that nullspaces have the stated dimensions. They are
 certified exactly, in integer arithmetic: the $23$-generator basis of \cref{thm:PSalg} together with the completeness argument that every
-blade commutes or anticommutes with each of the three involutions (a10-1); the centre and derived-algebra dimensions of every row of
-\cref{thm:table} (a10-2); and the sign of the colour volume, rather than the quadratic Casimir, as what tells $\mathbf4$ from $\bar{\mathbf4}$
-(a10-3).
+blade commutes or anticommutes with each of the three involutions; the centre and derived-algebra dimensions of every row of
+\cref{thm:table}; and the sign of the colour volume, rather than the quadratic Casimir, as what tells $\mathbf4$ from $\bar{\mathbf4}$
+.
 
 The content is prior art. Embeddings of one chiral family together with the Lorentz group in a single orthogonal algebra are due to Maraner
 \cite{Maraner04}, Nesti and Percacci \cite{NestiPercacci10} and Krasnov \cite[\S\S6.4--6.7]{Krasnov18}, and the same family is the fermion
@@ -368,7 +369,7 @@ block.
 
 The obstruction is stated for this matter content; additional matter or another cancellation mechanism is not excluded. The two central
 directions, fermion number $J$ and the chiral charge $J\Gamma$, are classical global symmetries with mixed anomalies, not exact quantum
-symmetries. The fermion-number current has a triangle anomaly with $SU(2)_L$ and $SU(2)_R$ already in perturbation theory \cite{Adler69}; what
+symmetries. The fermion-number current has a triangle anomaly with $SU(2)_L$ and $SU(2)_R$ already in perturbation theory \cite{Adler69,Bilal}; what
 holds to all orders of perturbation theory is the corresponding charge selection rule in the trivial topological sector, which instantons
 violate \cite{tHooft76}.
 
@@ -570,9 +571,10 @@ Krasnov describes one generation, with the right-handed neutrino, as a real Weyl
 on $\R^7$; the Pati--Salam group appears as the compact part of the commutant $\mathrm{SO}(4,6)$ of the Lorentz group \cite{Krasnov18}.
 The block $V_*$ has the same real dimension, $64$, but it is not a module of $\mathfrak{so}(4,6)$: of the $45$ bivectors of
 $\mathfrak{so}(4,6)$ on the weak and colour directions, only the $21$ compact ones preserve $P_*$, and each of the $24$ non-compact ones
-maps the block to its complement (check z3-9). As representations of the common algebra $\so{1,3}\oplus\so4\oplus\so6$ the two modules are
+maps the block to its complement (Appendix~D). As representations of the common algebra $\so{1,3}\oplus\so4\oplus\so6$ the two modules are
 nevertheless equivalent: both are the underlying real representation (the realification) of $(\mathbf2,\mathbf1)\otimes[(\mathbf4,\mathbf2,\mathbf1)\oplus(\bar{\mathbf4},\mathbf1,\mathbf2)]$ (\cref{cor:PSfamily}),
 so an intertwiner exists by complete reducibility. It has not been written down, and whether it carries the kinetic structures is open; the
 non-compact generators of $\so{4,6}$ obstruct only its extension to the ambient action. The comparison is made in \cref{ch:ch14_related}.
 \end{remark}
+\checks{z3-9}
 

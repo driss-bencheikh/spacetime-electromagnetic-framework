@@ -355,7 +355,7 @@ Grassmann-valued Dirac field is handled by an exact Grassmann jet algebra.
 Conventions are those of \cref{sec:conventions}: $V=\R^{3,3}$ with $\eta=\operatorname{diag}(1,1,1,\allowbreak-1,-1,-1)$, the temporal triple
 $V^+=\langle e_1,e_2,e_3\rangle$ and the spatial triple $V^-=\langle e_4,e_5,e_6\rangle$, the realisation of \cref{app:realisation},
 the binding root $Ge_i=e_{i+3}$, $Ge_{i+3}=-e_i$, which satisfies $G^2=-\id$, $\eta G=(\eta G)^{\!\top}$ and $G^{\!\top}\eta G=-\eta$
-(r1-1), the interior Lorentz algebra $\lint$ on $E=\langle e_1,e_4,e_5,e_6\rangle$ with $\gamma^\mu=(e_1,e_4,e_5,e_6)$, $J=e_2e_3$ and
+, the interior Lorentz algebra $\lint$ on $E=\langle e_1,e_4,e_5,e_6\rangle$ with $\gamma^\mu=(e_1,e_4,e_5,e_6)$, $J=e_2e_3$ and
 $T=e_1e_2e_3=\gamma^0J$. Spacetime signature is $(+,-,-,-)$. The paper's $\bB$ is minus the textbook magnetic field,
 $\Btext=-\bB$ (\cref{sec:conventions}); every Maxwell formula below names which of the two it uses. Each claim carries a class in
 words: \emph{fixed}, \emph{constructed}, \emph{obstructed}, \emph{open}, \emph{inherited}, \emph{interpretive} or \emph{restated}.
@@ -374,6 +374,7 @@ X_{\rm cl}=Y=\sum_{i=1}^3c\,t^i\,e_i+\sum_{a=1}^3x^a\,e_{a+3},\qquad \eta(Y,Y)=\
 with $[t^i]=\mathrm s$, $[x^a]=\mathrm m$, $[c\,t^i]=\mathrm m$ and $[\eta(Y,Y)]=\mathrm m^2$. Its length-valued part $\sum_ax^ae_{a+3}$ lies on the spatial triple: this is the precise content of the phrase that $X$ is taken in the
 three directions of sign $(-,-,-)$. The temporal components are times, converted to lengths by the constant $c$.
 \end{definition}
+\checks{r1-2}
 
 The conversion is not a choice. A map $C:V^+\to V^-$ that commutes with the common rotations of the two triples is $C=c\,\id$ with
 $[c]=\mathrm{m\,s^{-1}}$ (\cref{thm:onec}; \cref{en:onec}), and the binding root acts on the unconverted
@@ -383,7 +384,7 @@ coordinates $(t;x)$ as
 G_C=\begin{pmatrix}0&-C^{-1}\\ C&0\end{pmatrix}=\Phi^{-1}G\,\Phi,\qquad \Phi=\operatorname{diag}(c,c,c,1,1,1),\qquad \Phi(t;x)=Y .
 \end{equation}
 Hence $G$ is dimensionless on $Y$, while $G_C$ carries entries of dimension $\mathrm{m\,s^{-1}}$ and $\mathrm{s\,m^{-1}}$: $G$ maps
-lengths to lengths only after the conversion, and on $Y$ it sends the length $x^a$ to the converted time slot $e_a$ (r1-2; restated from \cref{sec:clock}, the commutation criterion being fixed there).
+lengths to lengths only after the conversion, and on $Y$ it sends the length $x^a$ to the converted time slot $e_a$ (restated from \cref{sec:clock}, the commutation criterion being fixed there).
 
 \begin{definition}[The field reading]
 \label{r1:def:em}
@@ -428,32 +429,33 @@ observables are $E_6$, $\mathbf S$, the invariants $q$ and the stress tensor.
 \begin{proof}
 (i) Over the base $(\mathrm m,\mathrm{kg},\mathrm s,\mathrm A)$ the volt is $\mathrm{kg\,m^2\,s^{-3}\,A^{-1}}$; none of $c$, $\ell$,
 $\hbar$ contains the ampere, so the ampere exponent of $\mathrm{m^2V^{-1}}$ cannot be matched, and with $\varepsilon_0$ the linear system
-for the exponents has the unique solution stated (r1-3). (ii) $\lint$ is spanned by $R_i=\tfrac12e_{j+3}e_{k+3}$ and
+for the exponents has the unique solution stated. (ii) $\lint$ is spanned by $R_i=\tfrac12e_{j+3}e_{k+3}$ and
 $B_i=\tfrac12e_1e_{i+3}$ ($(i,j,k)$ cyclic), acting on vectors by the commutator; they annihilate $e_2,e_3$ and preserve $E$. The
 centraliser of $G$ in $\so{3,3}$ has dimension $6$ and is spanned by $L_i=\tfrac12(e_{j+3}e_{k+3}-e_je_k)$ and
 $K_i=\tfrac12(e_ke_{j+3}-e_je_{k+3})$; its commutant on $V$ is $\operatorname{span}\{\id,G\}\cong\C$, a division algebra, and $V$ is
-irreducible (\cref{cor:Gselected}). The spans of $\{R_i,B_i\}$ and $\{L_i,K_i\}$ inside $\so{3,3}$ have trivial intersection (r1-4).
+irreducible (\cref{cor:Gselected}). The spans of $\{R_i,B_i\}$ and $\{L_i,K_i\}$ inside $\so{3,3}$ have trivial intersection.
 (iii) Both triples satisfy $[R_i,R_j]=\epsilon_{ijk}R_k$, $[R_i,B_j]=\epsilon_{ijk}B_k$, $[B_i,B_j]=-\epsilon_{ijk}R_k$ and the same with
-$(L,K)$, so $R_i\mapsto L_i$, $B_i\mapsto K_i$ is an isomorphism (r1-4). For any isomorphism $\phi$, $V_\phi$ is irreducible of dimension
+$(L,K)$, so $R_i\mapsto L_i$, $B_i\mapsto K_i$ is an isomorphism. For any isomorphism $\phi$, $V_\phi$ is irreducible of dimension
 $6$ and $E$ irreducible of dimension $4$. The image of an equivariant $M:E\to V_\phi$ is a submodule of dimension at most $4$, hence $0$;
 the kernel of $M:V_\phi\to E$ is a submodule of dimension at least $2$, hence all of $V_\phi$. On the trivial summand an equivariant map
 lands in the fixed vectors of $V_\phi$, of which there are none, and a map out of $V_\phi$ into it is zero by irreducibility. An intertwiner
 $\Lambda^2E\to V_\phi$ exists for every $\phi$: the six bivectors of $E$ are $2R_i$ and $2B_i$, so $\Lambda^2E$ is the adjoint module of $\lint$
 (\cref{prop:bivectorF}), $\phi$ intertwines it with the adjoint module of $\lG$ pulled back by $\phi$, and that module is
-isomorphic to $V$ (r1-5). Schur's lemma \cite{GoodmanWallach} on the irreducible $\Lambda^2E\cong V_\phi$ then gives an intertwiner space
+isomorphic to $V$. Schur's lemma \cite{GoodmanWallach} on the irreducible $\Lambda^2E\cong V_\phi$ then gives an intertwiner space
 equal to the commutant $\operatorname{span}\{\id,G\}$.
-The exact solution of the intertwining equations confirms all these dimensions for $\phi$ and for its parity twist $B_i\mapsto-K_i$ (r1-5),
+The exact solution of the intertwining equations confirms all these dimensions for $\phi$ and for its parity twist $B_i\mapsto-K_i$,
 and the Casimirs separate the modules: $\sum R_i^2-\sum B_i^2=-3$, $\sum R_iB_i=0$ on $E$, against $-4$ and $-2G$ (eigenvalues $\pm2i$) on
-$V$ (r1-6). (iv) The bracket follows from $\{a_i(\mathbf x),E_j(\mathbf y)\}=\delta_{ij}\delta^3(\mathbf x-\mathbf y)$, read off the
+$V$. (iv) The bracket follows from $\{a_i(\mathbf x),E_j(\mathbf y)\}=\delta_{ij}\delta^3(\mathbf x-\mathbf y)$, read off the
 first-order action of \cref{r1:prop:E6}(ii), and from $\mathbf g\cdot\curl\mathbf a-\mathbf a\cdot\curl\mathbf g=\nabla\cdot(\mathbf
-a\times\mathbf g)$ (r1-31).
+a\times\mathbf g)$.
+\checks{r1-3, r1-4, r1-5, r1-6, r1-31}
 \end{proof}
 
 Parts (i) and (iii) are fixed: (iii) could have failed for a different pair of subalgebras, and (i) obstructs only conversions built
 from $c$, $\ell$ and $\hbar$ in SI units. Since $(\varepsilon_0/\hbar c)^{1/2}\bE$ has dimension $\mathrm m^{-2}$, which is the field of
-Heaviside--Lorentz units with $\hbar=c=1$, in those units $\ell^3$ alone supplies the dimension (r1-3); what obstructs a dictionary between
+Heaviside--Lorentz units with $\hbar=c=1$, in those units $\ell^3$ alone supplies the dimension; what obstructs a dictionary between
 the two readings is (iii), not (i). Part (ii) is restated from \cref{prop:notconj} and~\cref{prop:emexclusive} except its last sentence, which is
-fixed (r1-4), and (iv) is inherited electrodynamics \cite{HenneauxTeitelboim92}. The identity map of $\R^{3,3}$ is linear but not equivariant between the two
+fixed, and (iv) is inherited electrodynamics \cite{HenneauxTeitelboim92}. The identity map of $\R^{3,3}$ is linear but not equivariant between the two
 actions, so sharing the vector space identifies nothing.
 
 \begin{remark}[Coordinates and modules of the two readings]
@@ -489,12 +491,13 @@ $\mathsf E^2=c^2|\bp|^2+M^2c^4-c^2|\mathbf q|^2$; for $M=c=1$ and $\mathbf q=(2,
 \end{proposition}
 
 \begin{proof}
-(i)--(ii) by differentiation (r1-7). A straight line $Y_0+Vf(\lambda)$ with $f'>0$ solves the equations, while the timelike curve
-$(2\cos\lambda,2\sin\lambda,0;\lambda,0,0)$, with $\eta(Y',Y')=3$ and $Y''$ not parallel to $Y'$, does not (r1-8). (iii) Write $Y=(u;v)$
+(i)--(ii) by differentiation. A straight line $Y_0+Vf(\lambda)$ with $f'>0$ solves the equations, while the timelike curve
+$(2\cos\lambda,2\sin\lambda,0;\lambda,0,0)$, with $\eta(Y',Y')=3$ and $Y''$ not parallel to $Y'$, does not. (iii) Write $Y=(u;v)$
 with $u\in V^+$, $v\in V^-$. Along $(u;(1-s)v)$, $0\le s\le1$, $\eta$ stays positive, so $\{\eta>0\}$ retracts onto $\{(u;0):u\neq0\}$
 and hence onto the unit sphere of $V^+$, which is connected; the shell is the image of $S^2\times\R^3$ under
 $(\omega,v)\mapsto(\sqrt{M^2c^2+|v|^2}\,\omega;v)$, with inverse $(u;v)\mapsto(u/|u|,v)$. Finally $\eta(P,P)=\mathsf
-E^2/c^2+|\mathbf q|^2-|\bp|^2$ (r1-9).
+E^2/c^2+|\mathbf q|^2-|\bp|^2$.
+\checks{r1-7, r1-8, r1-9, r1-2, r1-36}
 \end{proof}
 
 The form \eqref{r1:eq:Lfree} is inherited \cite{LandauLifshitz2}; (iii) is restated from \crefrange{prop:toy}{prop:orient} and \cref{ex:tachyons}, where the surplus momenta $\mathbf q$ produce the unstable band and the first-class constraints $q_a\approx0$ (\cref{prop:constraints},
@@ -505,8 +508,7 @@ The interior Lagrangian of \cref{ch:ch04_rigidbody} is the split-form Lagrangian
 \label{r1:eq:Lkappa}
 L_\kappa=\frac m2\,\eta\bigl(Y'+\kappa GY,\,Y'+\kappa GY\bigr),\qquad \kappa=\frac c\ell,\quad [\tau]=\mathrm s,\quad [m]=\mathrm{kg},\quad [L_\kappa]=\mathrm J,
 \end{equation}
-with $Y'=dY/d\tau$; the sum $Y'+\kappa GY$ is homogeneous in dimension only because $G$ acts on the converted coordinates (\eqref{r1:eq:GC},
-r1-2, r1-36).
+with $Y'=dY/d\tau$; the sum $Y'+\kappa GY$ is homogeneous in dimension only because $G$ acts on the converted coordinates (\eqref{r1:eq:GC}).
 
 \begin{proposition}[The interior Lagrangian on lengths]
 \label{r1:prop:shift}
@@ -524,9 +526,10 @@ $H$ on $(Y,p)$ have signature $(6,6)$.
 \end{proposition}
 
 \begin{proof}
-(i) Differentiation and $G^\dagger=G$ (r1-10). (ii) $\eta(GY,GY)=-\eta(Y,Y)$, $\tfrac{d}{d\tau}\eta(Y,GY)=2\eta(Y',GY)$ because $\eta G$ is
-symmetric, and $\eta(Y,GY)=-2\sum_iy_iy_{i+3}$ (r1-11). (iii) Substitution and Hamilton's equations; the inertia of the two $12\times12$
-Hessians is computed exactly (r1-12).
+(i) Differentiation and $G^\dagger=G$. (ii) $\eta(GY,GY)=-\eta(Y,Y)$, $\tfrac{d}{d\tau}\eta(Y,GY)=2\eta(Y',GY)$ because $\eta G$ is
+symmetric, and $\eta(Y,GY)=-2\sum_iy_iy_{i+3}$. (iii) Substitution and Hamilton's equations; the inertia of the two $12\times12$
+Hessians is computed exactly (Appendix~D).
+\checks{r1-10, r1-11, r1-12}
 \end{proof}
 
 Bounded solutions do not make the energy bounded below. Every solution oscillates with the single frequency $\kappa$ because the system is linear and its
@@ -556,7 +559,8 @@ $\pi(\tau)=\cos(\kappa\tau)e_5-\sin(\kappa\tau)e_2$.
 \end{proposition}
 
 \begin{proof}
-The formula solves $Y''=-\kappa^2Y$ and $m(Y'+\kappa GY)=\pi$ with $Y(0)=Y_0$; the components are read off (r1-13).
+The formula solves $Y''=-\kappa^2Y$ and $m(Y'+\kappa GY)=\pi$ with $Y(0)=Y_0$; the components are read off.
+\checks{r1-13}
 \end{proof}
 
 This is fixed. Restricting $X_{\rm cl}$ to the spatial triple is therefore not preserved by the interior dynamics as a statement about phase
@@ -571,7 +575,7 @@ motion. Neither $\pi$ nor $mY'$ is conserved, so neither is a four-momentum.
 
 In this subsection units are Heaviside--Lorentz with $c=1$, $A_\mu$ is covariant, $\mathbf a=(A_1,A_2,A_3)$, and
 $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$ with $F_{0i}=E_i$ and $F_{jk}=\epsilon_{ijk}B_i$ (\cref{thm:emfield}). In SI
-every density below is multiplied by $\varepsilon_0$ with $\bB\to c\bB$, which makes it a density in $\mathrm{J\,m^{-3}}$ (r1-36).
+every density below is multiplied by $\varepsilon_0$ with $\bB\to c\bB$, which makes it a density in $\mathrm{J\,m^{-3}}$.
 
 \begin{proposition}[Maxwell's Lagrangian in the field reading]
 \label{r1:prop:maxwell}
@@ -594,10 +598,11 @@ equation.
 \end{proposition}
 
 \begin{proof}
-Symbolic differentiation on general $A_\mu(t,\mathbf x)$ and $j^\mu(t,\mathbf x)$ (r1-20, r1-21, r1-23); (iii) on general $(\bE,\bB)$ (r1-22).
+Symbolic differentiation on general $A_\mu(t,\mathbf x)$ and $j^\mu(t,\mathbf x)$; (iii) on general $(\bE,\bB)$.
+\checks{r1-20, r1-21, r1-23, r1-22}
 \end{proof}
 
-All of this is inherited \cite{Jackson,LandauLifshitz2,Rainich1925}; the Rainich identity and $E_6^2=E_0^2+|\mathbf S|^2$ are restated from
+All of this is inherited \cite{Jackson,LandauLifshitz2,Rainich1925}, \cite[pp.~329--330]{PenroseRindler84}; the Rainich identity and $E_6^2=E_0^2+|\mathbf S|^2$ are restated from
 \crefrange{en:split}{en:rainich}. Two signs are fixed by the paper's orientation and are easy to lose: the second invariant is
 $+\tfrac12\Im q$ in the paper's variables and $-\tfrac12\Im q$ in textbook ones, and the momentum density $\Theta^{0i}$ is $-\mathbf S$, not
 $\mathbf S$. Maxwell's Lagrangian is the $\eta$-form of $X_{\rm EM}$, a member of the Lorentz class of \cref{thm:inertiareq}.
@@ -630,14 +635,15 @@ $L_\gamma/\sinh\gamma\to S+E_0=L_M+L_0$, whose defect is $-P$.
 \end{theorem}
 
 \begin{proof}
-(i) Under $L_i,K_i$ the variations of $S$ and $P$ vanish; $|q|$ is invariant under $q\mapsto e^{2i\theta}q$ (r1-24). (ii) Differentiation
+(i) Under $L_i,K_i$ the variations of $S$ and $P$ vanish; $|q|$ is invariant under $q\mapsto e^{2i\theta}q$. (ii) Differentiation
 and $\mathbf D\cdot\bE-L_0=(SE^2+P^2-S^2-P^2)/E_0$ with $E^2-S=E_6$; the Hessian in $\bE$ at the stated point has a negative eigenvalue
-(r1-25). (iii) With $G^{\mu\lambda}=\partial L/\partial(\partial_\mu A_\lambda)=L_S\partial S/\partial(\partial_\mu A_\lambda)+L_P\partial
+. (iii) With $G^{\mu\lambda}=\partial L/\partial(\partial_\mu A_\lambda)=L_S\partial S/\partial(\partial_\mu A_\lambda)+L_P\partial
 P/\partial(\partial_\mu A_\lambda)$ the identity is polynomial in $(\partial A,L_S,L_P,L)$; conservation uses
 $G^{\mu\lambda}\partial_\mu F_{\nu\lambda}=\tfrac12G^{\mu\lambda}\partial_\nu F_{\mu\lambda}$, which holds for antisymmetric $G$ by the
-Bianchi identity (r1-27). (iv) $\mathbf D=L_S\bE+L_P\Btext$, $\mathbf H=L_S\Btext-L_P\bE$ (r1-25, r1-26). (v) $L_S=\cosh\gamma+\sinh\gamma\,(S/E_0)$
+Bianchi identity. (iv) $\mathbf D=L_S\bE+L_P\Btext$, $\mathbf H=L_S\Btext-L_P\bE$. (v) $L_S=\cosh\gamma+\sinh\gamma\,(S/E_0)$
 with $S/E_0\in[-1,1]$; by (iii) and \cref{r1:prop:maxwell}(iii), $\tfrac12\sqrt{T^{(\gamma)}\!\cdot T^{(\gamma)}}=L_SE_0=\partial_\gamma L_\gamma$
-(r1-26, r1-28).
+.
+\checks{r1-24, r1-25, r1-27, r1-26, r1-28}
 \end{proof}
 
 The general defect formula in (iv) is restated from \cref{sec:orth}; every other computation in the theorem is fixed. The
@@ -670,7 +676,8 @@ conditions.
 \begin{proof}
 With $\xi=\tfrac12(|\mathbf D|^2-|\Btext|^2)$, $\eta_w=\mathbf D\cdot\Btext$ and $E_0=\sqrt{\xi^2+\eta_w^2}$,
 $\bE=a\mathbf D+b(\xi\mathbf D+\eta_w\Btext)/E_0$ and $\mathbf H=a\Btext+b(\eta_w\mathbf D-\xi\Btext)/E_0$; the cross terms cancel and the
-$b^2$ term is $-(\xi^2+\eta_w^2)\mathbf D\times\Btext/E_0^2$ (r1-29).
+$b^2$ term is $-(\xi^2+\eta_w^2)\mathbf D\times\Btext/E_0^2$.
+\checks{r1-29}
 \end{proof}
 
 The classification of conformal duality-invariant Hamiltonians, ModMax and Bialynicki-Birula's, is inherited
@@ -697,7 +704,8 @@ Euler--Lagrange expression.
 
 \begin{proof}
 Symbolic Euler--Lagrange equations on general fields, with the plane wave $\mathbf a=(0,e^{i(kx-\omega t)},0)$ and $A_0=0$ in (i)
-(r1-30, r1-31, r1-32).
+.
+\checks{r1-30, r1-31, r1-32}
 \end{proof}
 
 Item (i) is fixed, (ii) inherited \cite{HenneauxTeitelboim92}, and (iii) restated from equation~\cref{eq:SSL} and \cref{thm:SS}, the
@@ -736,7 +744,8 @@ $\frac{d}{d\lambda}\bigl(Mx'_\mu/\sqrt{\eta(Y',Y')}\bigr)=eF_{\mu\nu}x'^\nu$.
 
 \begin{proof}
 (i)--(ii) in the Grassmann jet algebra with coefficients depending on general $A_\mu(t,\mathbf x)$, the time derivatives of $\psi$ being
-eliminated with the Dirac equation (r1-33, r1-34). (iii) Symbolic Euler--Lagrange equations for general $A_\mu(x)$ (r1-35).
+eliminated with the Dirac equation. (iii) Symbolic Euler--Lagrange equations for general $A_\mu(x)$.
+\checks{r1-33, r1-34, r1-35}
 \end{proof}
 
 The coupled statement is inherited \cite{WeinbergQFT}; in the arena it is the one-constituent version of \cref{thm:coupled}, with
@@ -841,8 +850,8 @@ and the coordinates $Y^A$ in $\mathrm m$, $[c]=\mathrm{m\,s^{-1}}$, momenta $p_a
 masses $M_6,m_4,\mu$ in $\mathrm{kg}$; clocks $\hat n$ and frames are dimensionless. In the field reading the computations use Heaviside--Lorentz units with
 $c=1$, with $\bB$ measured as $c\bB$; the SI form is restored through $z_c=c\bB+i\bE$, $[\bE]=[c\bB]=\mathrm{V\,m^{-1}}$ (\cref{en:SI}).
 The paper's $\bB$ is minus the textbook magnetic field, $\Btext=-\bB$ (\cref{sec:conventions}); the frame Poynting vector is $\mathbf S=\bE\times\bB
-=-\mathbf S_{\rm t}$, with $\mathbf S_{\rm t}=\bE\times\Btext$ the textbook one (equation~\cref{en:defs}). Identifiers r2-$\hat n$ refer to
-\texttt{r2\_fourmomentum.py}; r2-0a--c check these conventions, the Fock modes $a^\pm_i=\tfrac12(e_i\pm e_{i+3})$ (CAR, $N$ counting the minus
+=-\mathbf S_{\rm t}$, with $\mathbf S_{\rm t}=\bE\times\Btext$ the textbook one (equation~\cref{en:defs}). The checks of
+\texttt{r2\_fourmomentum.py} verify these conventions, the Fock modes $a^\pm_i=\tfrac12(e_i\pm e_{i+3})$ (CAR, $N$ counting the minus
 signs of the pole operators $\omega_i=e_ie_{i+3}$, which are diagonal) and the generators $L_i,K_i$ of $\lG$.
 
 % --- source: two_readings/r2_fourmomentum#3 (The four-momentum of a particle)
@@ -870,9 +879,10 @@ conservation of $E$; $q_a$ is conserved iff $H$ does not depend on $u^a$.
 \begin{proof}
 (i) is \cref{r2:prop:cov}(ii) in the basis $(\hat n,s_a)$. (ii) is the bracket table above. (iii) $\{P_\mu,H\}=-\partial H/\partial x^\mu$ in the adapted
 canonical coordinates.
+\checks{r2-5c, r2-5b}
 \end{proof}
 
-Fixed (r2-5c at $\hat n=(1,2,2)/3$; r2-5b for a symbolic frame and an arbitrary function $H$). The axiom alone does not make $E/c$ a Noether energy, since the axiom fixes no dynamics; (iii) supplies what is
+Fixed (at $\hat n=(1,2,2)/3$; for a symbolic frame and an arbitrary function $H$). The axiom alone does not make $E/c$ a Noether energy, since the axiom fixes no dynamics; (iii) supplies what is
 missing: $E/c$ and $\bp$ are the generators of the translations of $E_{\hat n}$, hence the Noether charges of every dynamics invariant under them. 
 
 \paragraph{Three mass shells.} The six-momentum is free until a dynamics is chosen. \Cref{r2:prop:shellI,r2:prop:shellII,r2:prop:shellIII} treat three options.
@@ -888,9 +898,10 @@ so the four-dimensional mass vanishes at $|\mathbf q|=M_6c$ and is imaginary (ta
 
 \begin{proof}
 $(\hat n,s_a,u_a)$ is $\eta$-orthonormal with norms $(+1,-1,+1)$.
+\checks{r2-6}
 \end{proof}
 
-Fixed (r2-6, symbolic frame). The sign of $|\mathbf q|^2$ is not a choice: the normal plane of a
+Fixed (symbolic frame). The sign of $|\mathbf q|^2$ is not a choice: the normal plane of a
 four-plane of signature $(1,3)$ in $\R^{3,3}$ has the sign of time (\cref{thm:selector}(ii)). The option is \cref{en:temporal} in another notation.
 
 \begin{proposition}[Option I is the momentum reading of the undivided energy]
@@ -908,9 +919,10 @@ $\boldsymbol{\mathsf E}=(3,4,0)$, $\bp=(5,0,0)$, $c=1$: $\mu=0$, $m_4^2=-16$ at 
 
 \begin{proof}
 $E=c\,\eta(\hat n,K^\sharp)$, $q_a=\eta(u_a,K^\sharp)$, and $(\hat n,u_1,u_2)$ is orthonormal; the last identity is Lagrange's.
+\checks{r2-7}
 \end{proof}
 
-Restated from \cref{en:temporal}, re-verified for a symbolic clock (r2-7). The surplus momenta $q_a$ are the relative-time energies of \cref{sec:energy} divided by $c$, and the tachyonic shell is realised by the example of \cref{sec:energy-temporal}. The obstruction stated there, that in the momentum reading the
+Restated from \cref{en:temporal}, re-verified for a symbolic clock (Appendix~D). The surplus momenta $q_a$ are the relative-time energies of \cref{sec:energy} divided by $c$, and the tachyonic shell is realised by the example of \cref{sec:energy-temporal}. The obstruction stated there, that in the momentum reading the
 differentiation of the temporal energy subtracts from the mass, is the same obstruction as the sign in \cref{r2:prop:shellI}.
 
 \begin{proposition}[Option II: the first-class reduction]
@@ -931,9 +943,10 @@ $H$ does not depend on $u$; the variation of the surplus part of the Lagrangian 
 statement, $H$ depends on $(u,v)$ only through $\ell$, with $\partial_u\ell=-p_v$ and $\partial_v\ell=p_u$, so $\{p_u,H\}=-\partial_uH=-Cp_v$ and
 $\{p_v,H\}=-\partial_vH=Cp_u$, while $\{p_u,p_v\}=0$. The same computation for a curved four-metric is \cref{prop:constraints} in
 \cref{ch:ch11_curvature}.
+\checks{r2-8a, r2-8b}
 \end{proof}
 
-At $A=0$ the reduction is that of \cref{thm:wlgauge} (\cref{ch:ch12_causal}) and its brackets are those of \cref{prop:constraints} (\cref{ch:ch11_curvature}); it is the implementation of \cref{assum:clockred} with the clock $e_1$ replaced by $\hat n$ (r2-8a; r2-8b re-verifies the brackets with
+At $A=0$ the reduction is that of \cref{thm:wlgauge} (\cref{ch:ch12_causal}) and its brackets are those of \cref{prop:constraints} (\cref{ch:ch11_curvature}); it is the implementation of \cref{assum:clockred} with the clock $e_1$ replaced by $\hat n$ (re-verifies the brackets with
 $A\neq0$). Option~II is the first-class surplus-momentum construction of \cref{sec:constraints}. Two consequences are restated from \cref{sec:constraints}: gauging only the rotation of $U_{\hat n}$ leaves the unstable band
 (\cref{prop:isometryonly}), and in Dirac quantisation the physical states are functions on $E_{\hat n}$ obeying the Klein--Gordon equation (\cref{thm:wlgauge} and \cref{cor:weak}). By
 \cref{r2:prop:RE}, $q\approx0$ means $\boldsymbol{\mathsf E}\parallel \hat n$: the reduction does not select a clock in $V^+$, it ties the temporal momentum
@@ -954,20 +967,22 @@ signature $(1,5)$.
 \begin{proof}
 (i) $H$ has no $x$-dependence, and $\{\mathcal M^2,H\}=-\tfrac{Nc^2}2\{\mathcal M^2,\mathcal M^2\}=0$. (ii) $\partial H/\partial q_a$; $R_{\hat n}$ is the
 identity on $E_{\hat n}$ and $-\id$ on $U_{\hat n}$, the half-turn of $U_{\hat n}$.
+\checks{r2-9a, r2-9b}
 \end{proof}
 
-Option~III is constructed: $\mathcal M^2$ is supplied from outside the arena (r2-9a for an arbitrary
-function; r2-9b at $\hat n=e_1,(2,3,6)/7$). The positive sign of the toy is opposite to the ambient one, and (ii) makes this precise: the toy is the free particle of the twisted form $\eta(R_{\hat n}\cdot,\cdot)$, which has one time and five space directions, so its sign is
+Option~III is constructed: $\mathcal M^2$ is supplied from outside the arena (for an arbitrary
+function; at $\hat n=e_1,(2,3,6)/7$). The positive sign of the toy is opposite to the ambient one, and (ii) makes this precise: the toy is the free particle of the twisted form $\eta(R_{\hat n}\cdot,\cdot)$, which has one time and five space directions, so its sign is
 that of surplus \emph{lengths}, the Kaluza--Klein sign, and not that of the arena's surplus times.
 
 \begin{remark}[Which option the arena prefers]
 \label{r2:rem:prefer}
 The arena's metric fixes the sign of Option~I. For fields the same sign is the ill-posed, unbounded-below baseline of \cref{prop:toy}, whose
-unstable band Option~II removes together with every other nonzero surplus momentum (\cref{fig:toy} and \cref{thm:wlgauge}; r2-8a). Option~III needs a
+unstable band Option~II removes together with every other nonzero surplus momentum (\cref{fig:toy} and \cref{thm:wlgauge}). Option~III needs a
 functional whose surplus sign is opposite to that of the metric; the clock supplies one, the twisted form $\eta(R_{\hat n}\cdot,\cdot)$ of
 \cref{r2:prop:shellIII}(ii), but nothing in the arena selects it in place of $\eta$. So the arena prefers Option~II, as the only one of the three that has the arena's sign and no
 instability; the preference is conditional, because the gauge principle of the normal translations is chosen and not derived (\cref{sec:constraints}). This is interpretive; whether a principle makes the normal translations gauge is open.
 \end{remark}
+\checks{r2-8a}
 
 % --- source: two_readings/r2_fourmomentum#4 (Rotating the clock)
 \subsection{Rotating the clock}
@@ -1003,10 +1018,11 @@ clock of the octant is $m_4^2c^4=\mu^2c^4-|\boldsymbol{\mathsf E}-\boldsymbol{\m
 $\hat n\cdot\boldsymbol{\mathsf E}\le \hat n\cdot\boldsymbol{\mathsf E}^+\le|\boldsymbol{\mathsf E}^+|$, with equality iff $\hat n=\boldsymbol{\mathsf E}^+/|\boldsymbol{\mathsf E}^+|$
 when $\boldsymbol{\mathsf E}^+\neq0$; if $\boldsymbol{\mathsf E}^+=0$, then $\sum_in_i\ge|\hat n|=1$ gives $\hat n\cdot\boldsymbol{\mathsf E}\le\max_i\mathsf E_i\sum_in_i\le\max_i\mathsf E_i$,
 with equality at the vertex of the largest component; $m_4^2$ increases with $E(\hat n)\ge0$, and $|\boldsymbol{\mathsf E}^+|^2=|\boldsymbol{\mathsf E}|^2-|\boldsymbol{\mathsf E}-\boldsymbol{\mathsf E}^+|^2$. (iii) is (i) at $\hat n=\widehat W$.
+\checks{r2-10a, r2-10c, r2-10d, r2-10b}
 \end{proof}
 
-Fixed (r2-10a symbolic; r2-10c a random test of (ii), 200 vectors $\boldsymbol{\mathsf E}$ against 4000 octant clocks each, in floating point with tolerance
-$10^{-12}$; r2-10d the case $\boldsymbol{\mathsf E}^+=0$, exactly at $\boldsymbol{\mathsf E}=(-1,-2,-3)$ and by a random test). An exact example (r2-10b): $\boldsymbol{\mathsf E}=(2,3,6)$, $\bp=(0,0,3)$, $c=1$ give $\mu^2=40$; the aligned clock $(2,3,6)/7$ lies in the
+Fixed (symbolic; a random test of (ii), 200 vectors $\boldsymbol{\mathsf E}$ against 4000 octant clocks each, in floating point with tolerance
+$10^{-12}$; the case $\boldsymbol{\mathsf E}^+=0$, exactly at $\boldsymbol{\mathsf E}=(-1,-2,-3)$ and by a random test). An exact example (Appendix~D): $\boldsymbol{\mathsf E}=(2,3,6)$, $\bp=(0,0,3)$, $c=1$ give $\mu^2=40$; the aligned clock $(2,3,6)/7$ lies in the
 Fisher--Rao octant with weights $(4,9,36)/49$ and reads $m_4^2=40$, as does the opposite clock, which reads the energy $-7$; the clock $e_1$ reads $m_4^2=-5$, and $\widehat W$ reads $\tfrac{94}3=40-|\boldsymbol{\mathsf E}_\perp|^2$.
 
 \begin{remark}[The mass as a projection]
@@ -1034,8 +1050,9 @@ $L_i\mapsto s_j\wedge s_k$ and $K_i\mapsto s_i\wedge \hat n$ for cyclic $(i,j,k)
 Hodge star satisfies $\star^2=-\id$, commutes with $\lint(\hat n)$, and is self-adjoint and anti-isometric for $\langle F,F\rangle=\tfrac12F_{ab}F^{ab}=|\bB|^2-|\bE|^2
 =\eta(X,X)$, a form of signature $(3,3)$.
 \end{proposition}
+\checks{r2-12a, r2-12b}
 
-Restated from \cref{thm:emfield} and \cref{prop:bivectorF} (r2-12a, which also finds $\phi$; r2-12b). With $\phi$, $E_{\hat n}$ becomes a four-vector module of
+Restated from \cref{thm:emfield} and \cref{prop:bivectorF} (which also finds $\phi$). With $\phi$, $E_{\hat n}$ becomes a four-vector module of
 $\lG$, and the question of a covariant map from the field to a four-vector becomes a question about $\lint(\hat n)$-modules.
 
 \begin{proposition}[No covariant map from the field to a four-vector]
@@ -1052,11 +1069,12 @@ $\bE\cdot\bB$), $\dim\Hom_{\lG}(\mathrm{Sym}^2V_{\rm EM},\mathrm{Sym}^2E_{\hat n
 Complexified, $V_{\rm EM}\cong(1,0)\oplus(0,1)$ and $E_{\hat n}\cong(\tfrac12,\tfrac12)$, and $\mathrm{Sym}^2V_{\rm EM}\cong(2,0)\oplus(0,2)\oplus(1,1)\oplus2(0,0)$
 contains no $(\tfrac12,\tfrac12)$; Schur's lemma \cite{GoodmanWallach} gives the dimensions, and the exact computation of the intertwiner spaces
 confirms them.
+\checks{r2-11a, r2-11b}
 \end{proof}
 
-Part (i) is inherited representation theory, computed (r2-11a, with two controls: the endomorphisms of $\Lambda^2E^*$ commuting with $\lint$ are spanned by the identity
+Part (i) is inherited representation theory, computed (with two controls: the endomorphisms of $\Lambda^2E^*$ commuting with $\lint$ are spanned by the identity
 and the Hodge star, and $\dim\Hom_{\lint}(V,E)=1$). Part (ii) is inherited as well,
-computed (r2-11b), and shows that a field momentum must be quadratic in the field and integrated over space: both halves are needed. Quadratic alone is not enough: the only traceless symmetric quadratic covariant is the stress tensor, up to scale, and a four-vector arises only after it is
+computed (Appendix~D), and shows that a field momentum must be quadratic in the field and integrated over space: both halves are needed. Quadratic alone is not enough: the only traceless symmetric quadratic covariant is the stress tensor, up to scale, and a four-vector arises only after it is
 contracted with the unit normal of a spacelike hyperplane, which is a clock, and integrated.
 
 \begin{proposition}[Pointwise energy--momentum is a tensor row]
@@ -1073,9 +1091,10 @@ $\tfrac12\cosh\chi$.
 frame moving with velocity $-\tanh\chi\,e_3$.
 \end{enumerate}
 \end{proposition}
+\checks{r2-13, r2-14a,b}
 
-Restated from \cref{en:split} and~\cref{en:rainich} and \cref{en:min}, re-verified symbolically (r2-13, r2-14a,b); the identities are inherited
-\cite{Rainich1925,LandauLifshitz2}. In the paper's variables the momentum density is $-\mathbf S=-\bE\times\bB$, the textbook $\bE\times\Btext$, that is minus the frame
+Restated from \cref{en:split} and~\cref{en:rainich} and \cref{en:min}, re-verified symbolically (Appendix~D); the identities are inherited
+\cite{Rainich1925,LandauLifshitz2}, \cite[pp.~329--330]{PenroseRindler84}. In the paper's variables the momentum density is $-\mathbf S=-\bE\times\bB$, the textbook $\bE\times\Btext$, that is minus the frame
 Poynting vector. So $(E_6,-\mathbf S)$ at a point is the first row of a tensor, quadratic in the boost, and not a four-vector, as \cref{sec:energy} states; the density seen by the clock $\hat n$ is $\Theta(\cdot,\hat n)$, different for each clock and of Lorentz length $E_0$
 (\cref{en:rainich}).
 
@@ -1097,26 +1116,28 @@ pulses are disjoint, $q\equiv0$ and $\int E_0=0$, while $M>0$.
 
 \begin{proof}
 (i) Integrate the conservation law over the region between two spacelike hyperplanes; the flux through the timelike boundary vanishes by finite
-propagation speed \cite{Laue1911,LandauLifshitz2}. Each $\Theta(\cdot,\hat n)$ is future causal (the dominant energy condition \cite{HawkingEllis73}), hence so
+propagation speed \cite{LandauLifshitz2}. Each $\Theta(\cdot,\hat n)$ is future causal (the dominant energy condition \cite{HawkingEllis73}), hence so
 is the integral. (ii) $\Theta$ is quadratic and divergence free on every solution, so its polarisation is divergence free on pairs of solutions; the
 interference charge is conserved and vanishes when the supports are disjoint. The mass formula is that of two future null vectors. (iii) The cross terms
 of $u$ and of $S_{{\rm t}z}$ cancel pointwise; a right-moving pulse is multiplied by $e^{-\chi}$ and stretched by $e^\chi$ under the boost, and a left-moving one
 the reverse.
+\checks{r2-16, r2-15}
 \end{proof}
 
 Item (i) is inherited (von Laue \cite{Laue1911}) and is the mass of a whole of \cref{en:whole}, restated; items (ii) and (iii) are fixed by
-computation (r2-16: the interference part for two Maxwell plane waves with wave vectors $(0,0,3)$ and $(4,0,0)$, the null sum $(3;0,0,3)+(4;4,0,0)$ of
-mass squared $24$ and the antiparallel sum $(3;0,0,3)+(4;0,0,-4)$ of mass squared $48$; r2-15, by a genuine Lorentz transformation of the fields and exact integration). With $a=b=1$, (iii) is item~(4) of \cref{en:whole}. The mass of the whole comes from the non-collinearity of the two parts' four-momenta (their three-momenta are antiparallel), not from their
+computation (the interference part for two Maxwell plane waves with wave vectors $(0,0,3)$ and $(4,0,0)$, the null sum $(3;0,0,3)+(4;4,0,0)$ of
+mass squared $24$ and the antiparallel sum $(3;0,0,3)+(4;0,0,-4)$ of mass squared $48$; by a genuine Lorentz transformation of the fields and exact integration). With $a=b=1$, (iii) is item~(4) of \cref{en:whole}. The mass of the whole comes from the non-collinearity of the two parts' four-momenta (their three-momenta are antiparallel), not from their
 interference, which is absent at $|t|\ge1$. The four-momentum
 of the field is the integrated row $\int\Theta^{0\mu}d^3x$, which uses one hyperplane, that is one clock; the result does not depend on it.
 
 \begin{remark}[The photon]
 \label{r2:rem:photon}
 Inherited, and open in the arena. Quantising the free field gives translation generators with $\widehat P^\mu|\bk,\lambda\rangle=\hbar k^\mu|\bk,\lambda\rangle$,
-$k$ null and $\lambda=\pm1$ \cite{Wigner39,WeinbergQFT}; this quantisation is not derived in the arena. The arena supplies the classical counterparts: a null field such as $z=(1,i,0)e^{ik(x_3-t)}$ of \cref{ex:circular} has $E_6=|\mathbf S|$
-and momentum density along its propagation (r2-17), and on positive-frequency modes the eigenvalue of $G$ is $i$ times the helicity (\cref{ex:Gcharge}), where the quantum of $\hbar$ per photon is put in by hand. Nor are the arena's own Fock modes photons: $a^\pm_i$ obey the anticommutation
-relations on $\R^8$, and no finite matrices obey $[a,a^\dagger]=\id$, since the trace of a commutator vanishes (r2-0b, r2-17).
+$k$ null and $\lambda=\pm1$ \cite{Wigner39}, \cite[\S2.5]{WeinbergQFT}; this quantisation is not derived in the arena. The arena supplies the classical counterparts: a null field such as $z=(1,i,0)e^{ik(x_3-t)}$ of \cref{ex:circular} has $E_6=|\mathbf S|$
+and momentum density along its propagation, and on positive-frequency modes the eigenvalue of $G$ is $i$ times the helicity (\cref{ex:Gcharge}), where the quantum of $\hbar$ per photon is put in by hand. Nor are the arena's own Fock modes photons: $a^\pm_i$ obey the anticommutation
+relations on $\R^8$, and no finite matrices obey $[a,a^\dagger]=\id$, since the trace of a commutator vanishes.
 \end{remark}
+\checks{r2-17, r2-0b}
 
 \begin{remark}[Base and fibre]
 \label{r2:rem:base}
@@ -1124,11 +1145,12 @@ The field's four-momentum is a vector of the base $E_{\hat n}$, the spacetime of
 $V_{\rm EM}\cong\Lambda^2E_{\hat n}^*$, with units of field strength, and its temporal triple carries $\bB$, not time. So $X_{\rm EM}$ is not a displacement and supplies
 no extra time components of momentum, (constructed: the field is a function on the base $E_{\hat n}$, so its translation
 charges carry indices of $E_{\hat n}$; covariance alone would allow more, since the invariants $|\bB|^2-|\bE|^2$ and $\bE\cdot\bB$ map covariantly to the
-trivial module $U_{\hat n}$, r2-11b). A field that depended on the surplus coordinates would carry surplus
+trivial module $U_{\hat n}$). A field that depended on the surplus coordinates would carry surplus
 translation charges, the field analogue of $q_a$; these are what the gauge principle of \cref{r2:prop:shellII} removes (\cref{cor:weak}). The two
 readings of $X$ thus meet in one place, which is a reading (interpretive): the classical reading supplies the base $E_{\hat n}$, and the field
 reading the fibre over it.
 \end{remark}
+\checks{r2-11b}
 
 % --- source: two_readings/r2_fourmomentum#6 (The no-go in its scope)
 \subsection{The no-go in its scope}
@@ -1141,9 +1163,10 @@ If $G^\dagger=G$ and $G^2=-\id$ then $\eta(Gv,Gw)=-\eta(v,w)$.
 
 \begin{proof}
 $\eta(Gv,Gw)=\eta(v,G^\dagger Gw)=\eta(v,G^2w)$.
+\checks{r2-0a, r2-18}
 \end{proof}
 
-Restated (\cref{prop:twoK} and \cref{thm:neutral}; r2-0a, r2-18).
+Restated (\cref{prop:twoK} and \cref{thm:neutral}).
 
 \begin{proposition}[No Lorentzian plane is $G$-invariant]
 \label{r2:prop:nogo}
@@ -1155,9 +1178,10 @@ invariant under an $\eta$-self-adjoint $G$ with $G^2=-\id$.
 If $GW\subset W$, then $G|_W$ is invertible and by \cref{r2:lem:anti} makes $\eta|_W$ congruent to $-\eta|_W$; by Sylvester's law of inertia
 \cite{ONeill83} a signature $(p,q)$ then equals $(q,p)$, so it is $(k,k)$. For the binding root the Gram matrix of $\operatorname{span}(v,Gv)$ is
 $\bigl(\begin{smallmatrix}a&b\\b&-a\end{smallmatrix}\bigr)$, of determinant $-(a^2+b^2)\le0$.
+\checks{r2-18}
 \end{proof}
 
-Restated (r2-18: the symbolic identities, and 300 random $G$-invariant four-planes of signature $(2,2)$, in floating point
+Restated (the symbolic identities, and 300 random $G$-invariant four-planes of signature $(2,2)$, in floating point
 with tolerance $10^{-9}$).
 
 \begin{proposition}[Leakage at every clock]
@@ -1180,9 +1204,10 @@ it is $\langle e_1,e_4\rangle$.
 isometry. (ii) $G$ maps $V^+$ into $V^-\subset E_{\hat n}$, so $\pr^{\perp}_{\hat n}G\hat n=0$; on $V^-$, $G=-\sigma$ lands in $V^+$, of which $\pr^{\perp}_{\hat n}$ keeps the part orthogonal to
 $\hat n$: an idempotent of trace two composed with an isomorphism. (iii) If $e^{\theta G}v\in E_{\hat n}$ for all $\theta$, the derivative at $0$ gives $\pr^{\perp}_{\hat n}Gv=0$, so
 $v\in\operatorname{span}(\hat n,G\hat n)$; conversely this plane is $G$-invariant, and $\eta(G\hat n,G\hat n)=-1$.
+\checks{r2-19a, r2-19b, r2-19c}
 \end{proof}
 
-Fixed (r2-19a with sympy Euler--Lagrange equations; r2-19b symbolic in a general frame, and exact ranks at six rational clocks; r2-19c). At $\hat n=e_1$ the rank is two and only $\langle e_1,e_4\rangle$ stays; (ii) extends the rank to every clock, and the
+Fixed (with sympy Euler--Lagrange equations; symbolic in a general frame, and exact ranks at six rational clocks). At $\hat n=e_1$ the rank is two and only $\langle e_1,e_4\rangle$ stays; (ii) extends the rank to every clock, and the
 mechanism is that $G$ maps the three spatial directions into $V^+$, and of $V^+$ only the $\hat n$-component returns to $E_{\hat n}$. If the interior
 momentum $\pi$ is identified with $K^\sharp$ and $q\approx0$ is imposed on its flow, the momentum is confined to the $(1,1)$ plane $\operatorname{span}(\hat n,G\hat n)$ and
 two of the three spatial momenta are lost: the identification is obstructed. Allowing $q\neq0$ does not help, since neither $\pr_{\hat n}\pi$ nor even
@@ -1193,8 +1218,9 @@ $\eta(\pi,\pi)$ is conserved.
 $\lint(\hat n)$ fixes $U_{\hat n}$ pointwise and $\lG$ fixes no nonzero vector; $\lG\cap\lint(\hat n)=0$; and $\lG$ meets the stabiliser $\so{E_{\hat n}}\oplus\so{U_{\hat n}}$ of the
 clock exactly in the line of the diagonal rotation $\sum_in_iL_i$. $G$ commutes with $\lG$ and not with $\lint(\hat n)$.
 \end{proposition}
+\checks{r2-20, r2-12b}
 
-The first two statements restate \cref{prop:notconj}; the rest is fixed (r2-20 at $\hat n=e_1,(1,2,2)/3$, and $\widehat W$ for the fixed planes).
+The first two statements restate \cref{prop:notconj}; the rest is fixed (at $\hat n=e_1,(1,2,2)/3$, and $\widehat W$ for the fixed planes).
 \Cref{r2:prop:leak} is the vector-module face of the exclusion of \cref{prop:emexclusive}: the operator that is the Hodge star for $\lG$ moves every
 four-plane of $\lint(\hat n)$, and the only symmetry the two structures share is the rotation about the clock, whose axis plane $\operatorname{span}(\hat n,G\hat n)$ is the one
 that survives in \cref{r2:prop:leak}(iii).
@@ -1202,7 +1228,7 @@ that survives in \cref{r2:prop:leak}(iii).
 The no-go does not obstruct $G$ as the Hodge star. On the field module $\Lambda^2E_{\hat n}^*$ the star acts on the whole module, which is neutral of signature $(3,3)$
 (\cref{r2:prop:dict}); \cref{r2:prop:nogo} forbids only invariant subspaces that are not neutral, and \cref{thm:neutral} requires exactly $P=Q$, which
 $\Lambda^2E_{\hat n}^*$ satisfies. So $G_{\rm EM}=\star$ is electric--magnetic duality on field strengths, commuting with the Lorentz action, while $G_{\rm cl}$ on the vector
-module $E_{\hat n}$ is obstructed. This is restated (\cref{thm:emfield} and~\cref{thm:neutral}; r2-12b with \cref{r2:prop:nogo}) .
+module $E_{\hat n}$ is obstructed. This is restated (\cref{thm:emfield} and~\cref{thm:neutral}; with \cref{r2:prop:nogo}) .
 
 % --- source: two_readings/r2_fourmomentum#7 (Answer)
 \subsection{Answer}
@@ -1217,41 +1243,6 @@ needs a functional of the opposite sign, that of extra space dimensions. For the
 tensor on the base $E_{\hat n}$, a four-vector for an isolated whole, with the mass of a whole from parts whose four-momenta are not collinear; no linear or quadratic covariant map
 produces it pointwise, and $X_{\rm EM}$ supplies no time components. The two readings share the clock: it fixes $E_{\hat n}$, the complex structure $J(\hat n)$ of the
 Dirac spinor and the hyperplane on which the field's momentum is integrated.
-
-{\small
-\renewcommand{\arraystretch}{1.12}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{9.0cm}>{\raggedright\arraybackslash}p{2.8cm}>{\raggedright\arraybackslash}p{2.6cm}@{}}
-\toprule
-statement & class & checks\\
-\midrule
-\endhead
-four-planes containing $V^-$ are the $E_{\hat n}$ (\cref{r2:prop:planes}) & fixed & r2-1a,b\\
-$\pr_{\hat n}$ covariant under $SO^+(1,3)\times SO(2)$ only (\cref{r2:prop:cov}) & restated & r2-2a--c\\
-$J(\hat n)=I_T\hat n$, $J(\hat n)=u_1u_2$, $J(-\hat n)=-J(\hat n)$ (\cref{r2:prop:J}) & restated & r2-3a--d\\
-\cref{thm:i} at every clock; mass form $I_T$ clock-independent (\cref{r2:thm:i}) & fixed & r2-4a--d\\
-$P_{\hat n}$ four-vector, Noether charge of translations (\cref{r2:prop:cons}) & fixed & r2-5a--c\\
-ambient shell, tachyonic for $|\mathbf q|>M_6c$ (\cref{r2:prop:shellI}) & fixed & r2-6\\
-Option I is the momentum reading of the undivided energy (\cref{r2:prop:RE}) & restated & r2-7\\
-first-class reduction $=$ \cref{thm:wlgauge} at $A=0$ (\cref{r2:prop:shellII}) & restated & r2-8a,b\\
-internal mass functional; toy has signature $(1,5)$ (\cref{r2:prop:shellIII}) & constructed; sign fixed & r2-9a,b\\
-the arena prefers Option II (\cref{r2:rem:prefer}) & interpretive & --\\
-$m_4(\hat n)^2\le\mu^2$, equality iff $\hat n\parallel\boldsymbol{\mathsf E}$; octant maximum (\cref{r2:prop:rotate}) & fixed & r2-10a--d\\
-mass as projection onto the clock (\cref{r2:rem:projection}) & interpretive & --\\
-dictionary equivariant, $\star$ on a neutral module (\cref{r2:prop:dict}) & restated & r2-12a,b\\
-no linear map to a four-vector (\cref{r2:prop:nolinear}(i)) & inherited & r2-11a,b\\
-no quadratic map to a four-vector (\cref{r2:prop:nolinear}(ii)) & inherited & r2-11b\\
-pointwise $(E_6,-\mathbf S)$ is a tensor row (\cref{r2:prop:stress}) & restated & r2-13, r2-14a,b\\
-von Laue four-vector, mass of a whole (\cref{r2:prop:whole}(i)) & inherited & --\\
-interference conserved; exact packets (\cref{r2:prop:whole}(ii),(iii)) & fixed & r2-15, r2-16\\
-photon $P=\hbar k$, two helicities (\cref{r2:rem:photon}) & inherited; open in the arena & r2-17\\
-$X_{\rm EM}$ supplies no time components (\cref{r2:rem:base}) & constructed & r2-11b\\
-no $G$-invariant $(1,3)$ plane (\cref{r2:prop:nogo}) & restated & r2-18\\
-$\rank\pr^{\perp}_{\hat n}G\pr_{\hat n}=2$ at every clock; $\pi\equiv K^\sharp$ with $q\approx0$ (\cref{r2:prop:leak}) & fixed; obstructed & r2-19a--c\\
-$\lG\cap(\so{E_{\hat n}}\oplus\so{U_{\hat n}})=\R\sum_in_iL_i$ (\cref{r2:prop:twoalg}) & fixed & r2-20\\
-$G=\star$ on $\Lambda^2E_{\hat n}^*$ not obstructed & restated & r2-12b\\
-a principle making the normal translations gauge & open & --\\
-\bottomrule
-\end{longtable}}
 
 What remains open, located precisely, is a principle that makes the surplus translations gauge rather than
 chosen, a dynamics that selects the clock rather than aligning it with the momentum, and a derivation of the photon's Hilbert space from the arena. Nothing
@@ -1319,10 +1310,11 @@ f_k:=a^+_k|\mathrm{vac}\rangle,\qquad \mathsf g_m:=\tfrac12\epsilon_{mjk}\,a^+_j
 $[e_je_k,e_k]=2e_j$ and $[e_je_k,e_j]=-2e_k$, while $[e_{j+3}e_{k+3},e_{k+3}]=-2e_{j+3}$ because $e_{k+3}^2=-\id$: the relative minus sign makes the
 triples turn alike. $G$ and $\cK$ map $e_i$ to $\pm e_{i+3}$, so they commute with $R\oplus R'$ iff $R=R'$. The Fock forms follow from
 $e=a^++a^-$, $e'=a^+-a^-$ and the CAR, and the action on $f,g$ from $[L_i,a^+_m]=\epsilon_{imn}a^+_n$ and $L_i|\mathrm{vac}\rangle=0$. The intersection is
-computed in r3-9, which also checks $K_i=GL_i$ on $V$ (\cref{prop:spinmatrices}) and the brackets of \cref{thm:emfield}.
+computed (Appendix~D), which also checks $K_i=GL_i$ on $V$ (\cref{prop:spinmatrices}) and the brackets of \cref{thm:emfield}.
+\checks{r3-9}
 \end{proof}
 
-Restated and fixed (r3-9). The paired combination $e_je_k+e_{j+3}e_{k+3}$, a natural first guess, is the wrong one; with the minus sign it is the diagonal
+Restated and fixed. The paired combination $e_je_k+e_{j+3}e_{k+3}$, a natural first guess, is the wrong one; with the minus sign it is the diagonal
 rotation of \cref{thm:GLorentz}, whose spin lift has integer spin on $S$, as \cref{prop:halfspinors} states.
 
 \begin{theorem}[The field-octant map]
@@ -1350,7 +1342,8 @@ vector representation is absolutely irreducible, so by Schur's lemma \cite{Goodm
 weight condition leaves one scale on each copy. (ii) $a^+_k$ acts as $dx^k\wedge$, and $g_1=a^+_2a^+_3|\mathrm{vac}\rangle\leftrightarrow dx^2\wedge dx^3$
 cyclically. (iii) follows from \cref{r3:prop:gl3}: on $\Lambda^1$ the action is $A-\tfrac12\tr A$, and on $\Lambda^2(L)\cong L^*\otimes\det L$, in the
 basis $\mathsf g_m$, it is $\tr A-A^{\!\top}$, from which $\tfrac12\tr A$ is subtracted. (iv) is \cref{r3:prop:gl3} on $V$ with \cref{r3:eq:Xfock}
-(r3-10, r3-11).
+.
+\checks{r3-10, r3-11}
 \end{proof}
 
 Items (i), (iii), (iv) are fixed; $\Phi$ itself is constructed. Item (ii) is the premetric statement that the electric field strength is a
@@ -1377,9 +1370,10 @@ $(\bB;\bE)\mapsto(B_1,-B_2,-B_3;-\bE)$, and $e_1f_1=|\mathrm{vac}\rangle$: it le
 
 \begin{proof}
 (i) $T$ commutes with $e_1,e_2,e_3$ and anticommutes with $e_4,e_5,e_6$; uniqueness is Skolem--Noether. $T=\prod_i(a^+_i+a^-_i)$ flips all three
-signs, and the displayed values are r3-12. With them $T\Phi_{\rm oct}(X)=\sum_k(E_kg_k-B_kf_k)$, while $GX$ has $\bB'=-\bE$, $\bE'=\bB$. (ii) $(-1)^N$ is $-1$ on
+signs, and the displayed values are checked (Appendix~D). With them $T\Phi_{\rm oct}(X)=\sum_k(E_kg_k-B_kf_k)$, while $GX$ has $\bB'=-\bE$, $\bE'=\bB$. (ii) $(-1)^N$ is $-1$ on
 $f$ and $+1$ on $g$; $\Gamma$ anticommutes with every vector. (iii) $e_1$ commutes with itself and anticommutes with the other generators,
-and it flips the first sign (r3-12).
+and it flips the first sign.
+\checks{r3-12}
 \end{proof}
 
 Fixed. The polar and axial characters of $\bE$ and $\bB$ are present on the octants, but they are carried by the weight parity
@@ -1429,7 +1423,8 @@ $\chi\in\operatorname{span}\{|\mathrm{vac}\rangle,|\mathrm{full}\rangle\}$, and 
 \Cref{r3:eq:poles} follows from \cref{r3:eq:Xfock} with $a^-_i|\mathrm{vac}\rangle=0$, $a^+_i|\mathrm{full}\rangle=0$ and $a^-_i|\mathrm{full}\rangle=g_i$; $X^2$ follows from the
 CAR. The duality rotation $e^{\pi G/4}$ gives $\bE'=(\bE+\bB)/\sqrt2$, $\bB'=(\bB-\bE)/\sqrt2$, which is \cref{r3:eq:eighth}. If $X\chi=\Phi_{\rm oct}(X)$, then
 $e_1\chi=g_1$ and $e_4\chi=f_1$, i.e.\ $\chi=e_1|011\rangle=|111\rangle$ and $\chi=-e_4|100\rangle=|000\rangle$, a contradiction. $L_i(X\chi)=[L_i,X]\chi+XL_i\chi$, so
-equivariance requires $L_i\chi=0$, and then $X(a|\mathrm{vac}\rangle+b|\mathrm{full}\rangle)$ puts $a(\bB+\bE)$ on weight one (r3-13).
+equivariance requires $L_i\chi=0$, and then $X(a|\mathrm{vac}\rangle+b|\mathrm{full}\rangle)$ puts $a(\bB+\bE)$ on weight one.
+\checks{r3-13}
 \end{proof}
 
 Fixed; the reading is interpretive. Read as a Clifford vector acting on the vacuum pole, the field point does not keep the two members of
@@ -1457,7 +1452,8 @@ $\vartheta\in\tfrac\pi2\Z$.
 $(-1)^N=-\omega$ commutes with even and anticommutes with odd elements, and weights of equal parity differ by $0$ or $2$. By \cref{ex:emboost}, $K_3e_1=e_5$; so $\Phi_{\rm oct}(e_1)=g_1$ has weight two and $\Phi_{\rm oct}(K_3e_1)=f_2$ weight one, and an even $Q$ cannot map the first to the
 second. Likewise $\Phi_{\rm oct}(e_1)=g_1$ and $\Phi_{\rm oct}(Ge_1)=\Phi_{\rm oct}(e_4)=f_1$. For the groups, $e^{sK_3}e_1=\cosh s\,e_1+\sinh s\,e_5$, so $\Phi_{\rm oct}(e^{sK_3}e_1)$ has
 components of both parities when $s\neq0$, while an element of definite parity maps $g_1$ to a vector of definite parity; the same holds for
-$e^{\vartheta G}e_1=\cos\vartheta\,e_1+\sin\vartheta\,e_4$ unless $\cos\vartheta\sin\vartheta=0$ (r3-14, r3-15).
+$e^{\vartheta G}e_1=\cos\vartheta\,e_1+\sin\vartheta\,e_4$ unless $\cos\vartheta\sin\vartheta=0$.
+\checks{r3-14, r3-15, r4-13}
 \end{proof}
 
 Obstructed, under the hypothesis that the operator has definite parity; the hypothesis covers every element of the spin group and of its
@@ -1465,7 +1461,7 @@ Lie algebra. The scope is the realisation chosen here: the theorem says that the
 does not implement the Lorentz action of $\lG$ on the field values placed in the octants by the map $\Phi$. It does not say that electromagnetic
 fields fail to be Lorentz covariant: they transform covariantly as two-forms, through $\lG$ acting on $V$, with no reference to spinors. Nor does a
 shared operator identify the two modules: that the same temporal volume element enters both the spin-$\tfrac12$ module $S$ and the octant
-representation of the spin-one field strengths does not make these modules equivalent, and they are not (\cref{r3:prop:odd} and r4-13).
+representation of the spin-one field strengths does not make these modules equivalent, and they are not (\cref{r3:prop:odd}).
 The intertwiners that do exist are odd:
 
 \begin{proposition}[Odd intertwiners and the octant representation]
@@ -1490,11 +1486,12 @@ whose time component is the filled pole, and the magnetic octants those of the f
 \begin{proof}
 (i) $T$ commutes with the same-sign bivectors, hence with $L_k$, so $-TL_k\Phi=-T\Phi L_k=\Phi GL_k=\Phi K_k$ by \cref{r3:prop:parity}(i) and $K_k=GL_k$.
 The closed forms use $T(e_je_l)=-e_k$ for cyclic $(k,j,l)$ and $e_{k+3}\omega=-e_k\omega_j\omega_l$. The values of a solution on the two poles are free, eight
-components each, four of them of the parity opposite to the pole (r3-15). (ii) $e_{k+3}\omega$ commutes with $e_1,e_2,e_3$ and sends $|\mathrm{vac}\rangle$ to $-e_k|\mathrm{vac}\rangle$,
+components each, four of them of the parity opposite to the pole. (ii) $e_{k+3}\omega$ commutes with $e_1,e_2,e_3$ and sends $|\mathrm{vac}\rangle$ to $-e_k|\mathrm{vac}\rangle$,
 so it acts on $a|\mathrm{vac}\rangle$ as $-a\,e_k$. (iii) $T$ commutes with $\rho_{\rm oct}(L)$ and $T^2=-\id$, so the brackets of $\lG$ follow from
 those of $\so3$; $\rho_{\rm oct}(K)^2=-L^2$ gives the Casimir, and an intertwiner is a $T$-linear map $\C^3\to\C^3$ commuting with $\so3$, hence a
-complex multiple of $\Phi$ (r3-16). (iv) The Casimir is \cref{prop:halfspinors}; $S=2(\tfrac12,\tfrac12)$ contains no
-$(1,0)\oplus(0,1)$; the boost formulas are $K_k=a^-_ja^-_l-a^+_ja^+_l$ on $f_k$ and $|\mathrm{vac}\rangle$ (r3-16).
+complex multiple of $\Phi$. (iv) The Casimir is \cref{prop:halfspinors}; $S=2(\tfrac12,\tfrac12)$ contains no
+$(1,0)\oplus(0,1)$; the boost formulas are $K_k=a^-_ja^-_l-a^+_ja^+_l$ on $f_k$ and $|\mathrm{vac}\rangle$.
+\checks{r3-15, r3-16}
 \end{proof}
 
 Constructed: the operators $Q_k$ and the representation $\rho_{\rm oct}$; fixed: the solution counts of (i) and the Casimir values and the
@@ -1544,10 +1541,11 @@ $\psi^{\!\top}(-1)^N\psi=\Re q_c$, $q_c=z_c\cdot z_c$, $z_c=c\bB+i\bE$ (\cref{en
 \begin{proof}
 The $f_k,\mathsf g_m$ are orthonormal, $(-1)^N=\mp1$ on them, $Tg_m=-f_m$ and $\Gamma=-(-1)^N$, which gives (i), (ii) and the formula for $E_0$ by
 $|q|^2=(\Re q)^2+(\Im q)^2$. (iii) A form $M$ is invariant iff $\beta^{\!\top}M+M\beta=0$ for the fifteen bivectors, a linear system with a
-two-dimensional solution space (r3-18, the count of \cref{thm:klein}); $T$ commutes with the antisymmetric (same-sign) and
+two-dimensional solution space (the count of \cref{thm:klein}); $T$ commutes with the antisymmetric (same-sign) and
 anticommutes with the symmetric (mixed) bivectors (\cref{en:parity}), and $\Gamma$, which anticommutes with every vector, commutes
 with all of them. The Mukai identity is checked on all $64$ pairs of basis forms, and $\dim(N_\sigma\cap N_\tau)$ is the number of agreeing signs.
-(iv) $e_k$ and $e_{k+3}\omega$ are symmetric matrices, so $Q_k^{\!\top}+Q_k=2Q_k\neq0$; (iv), (v): r3-17, r3-18.
+(iv) $e_k$ and $e_{k+3}\omega$ are symmetric matrices, so $Q_k^{\!\top}+Q_k=2Q_k\neq0$; (iv), (v) are checked (Appendix~D).
+\checks{r3-18, r3-17}
 \end{proof}
 
 Items (i), (ii), (iv) are fixed, (iii) is inherited in substance and verified here, (v) restates \cref{sec:energy}. By (i), the Maxwell
@@ -1578,7 +1576,8 @@ $\delta(\bE\cdot f)=-(\nabla\cdot\bE)|\mathrm{vac}\rangle$, $\delta(\bB\cdot g)=
 
 \begin{proof}
 $d^2=\sum_{ij}a^+_ia^+_j\partial_i\partial_j=0$ because $a^+_ia^+_j$ is antisymmetric, and likewise for $\delta$; $a^+_i\pm a^-_i$ are $e_i$ and $e_{i+3}$, and
-$D^2=\sum_ie_i^2\partial_i^2$, $D'^2=\sum_ie_{i+3}^2\partial_i^2$. The four formulas use $a^-_ig_m=\epsilon_{mik}f_k$ and $a^+_mg_m=|\mathrm{full}\rangle$ (r3-19).
+$D^2=\sum_ie_i^2\partial_i^2$, $D'^2=\sum_ie_{i+3}^2\partial_i^2$. The four formulas use $a^-_ig_m=\epsilon_{mik}f_k$ and $a^+_mg_m=|\mathrm{full}\rangle$.
+\checks{r3-19}
 \end{proof}
 
 Inherited, and verified here: $D=d-\delta$ is K\"ahler's operator on inhomogeneous forms \cite{Kahler62}, the forms read as spinors \cite{Graf78}
@@ -1618,12 +1617,13 @@ hold for all times if $\phi_0,\phi_3$ and the two divergences vanish initially.
 
 \begin{proof}
 \Cref{r3:eq:maxwell} is $\partial_t\Phi_{\rm oct}(X)-(d-\delta)\Phi_{\rm oct}(X)$ with the four formulas of \cref{r3:prop:dk}; it is checked on general symbolic fields
-$E_k(t,\mathbf x)$, $B_k(t,\mathbf x)$ (r3-20), and the real and imaginary parts of the residuals of eq.~\cref{eq:RSsource} are exactly the
-components of $(\partial_t-D)\Phi_{\rm oct}(X)+\rho|\mathrm{vac}\rangle+\bj\cdot f$. (ii) $(\partial_t+D)(\partial_t-D)=\partial_t^2-D^2$ (r3-21). (iii) is (i) with $\Phi_{\rm oct}(\bE,c\bB)$ and
-$\partial_t\bE=-c^2\curl\bB-\bj/\varepsilon_0$, $\nabla\cdot\bE=\rho/\varepsilon_0$ (r3-24, on first-order jets). (iv) $\Phi_{\rm t}(X)=\bE\cdot f-\bB\cdot g$; $(-1)^N$
-anticommutes with $D$; $Te_k=e_je_l$ cyclically gives the second form; under $a|\mathrm{vac}\rangle\leftrightarrow a$ left multiplication by $e_k$ is that by $\sigma_k$ (r3-24). (v) is
-\cref{r3:eq:maxwell} together with $D(\phi_0|\mathrm{vac}\rangle)=\nabla\phi_0\cdot f$ and $D(\phi_3|\mathrm{full}\rangle)=\nabla\phi_3\cdot g$ (r3-21); the wave equation follows from (ii), and
+$E_k(t,\mathbf x)$, $B_k(t,\mathbf x)$, and the real and imaginary parts of the residuals of eq.~\cref{eq:RSsource} are exactly the
+components of $(\partial_t-D)\Phi_{\rm oct}(X)+\rho|\mathrm{vac}\rangle+\bj\cdot f$. (ii) $(\partial_t+D)(\partial_t-D)=\partial_t^2-D^2$. (iii) is (i) with $\Phi_{\rm oct}(\bE,c\bB)$ and
+$\partial_t\bE=-c^2\curl\bB-\bj/\varepsilon_0$, $\nabla\cdot\bE=\rho/\varepsilon_0$ (on first-order jets). (iv) $\Phi_{\rm t}(X)=\bE\cdot f-\bB\cdot g$; $(-1)^N$
+anticommutes with $D$; $Te_k=e_je_l$ cyclically gives the second form; under $a|\mathrm{vac}\rangle\leftrightarrow a$ left multiplication by $e_k$ is that by $\sigma_k$. (v) is
+\cref{r3:eq:maxwell} together with $D(\phi_0|\mathrm{vac}\rangle)=\nabla\phi_0\cdot f$ and $D(\phi_3|\mathrm{full}\rangle)=\nabla\phi_3\cdot g$; the wave equation follows from (ii), and
 $\phi_0$ with $\phi_0=\partial_t\phi_0=0$ at $t=0$ vanishes identically.
+\checks{r3-20, r3-21, r3-24, r3-23}
 \end{proof}
 
 Fixed in the realisation and inherited in substance. Item (ii) is a statement about the representation and not about spacetime: the
@@ -1631,10 +1631,11 @@ octant form of Maxwell's equations uses the Pauli triple $e_1,e_2,e_3$ because i
 and this choice is constructed. It does not show that spatial differentiation follows from three temporal directions, and the spatial
 coordinates $x^i$ remain the lengths of $V^-$; the Dirac operator of the particle reading couples the same derivatives to the spatial
 generators through $\gamma^0\gamma^a$ instead (\cref{r4:sec:main}). Item (iv) is the Pauli-algebra form, obtained by multiplying with $\gamma_0$, of the
-spacetime-algebra equation $\nabla F=J$ of Hestenes \cite{Hestenes66}, which \cref{thm:nablaF} realises on the interior four-plane; here
+spacetime-algebra equation $\nabla F=J$ \cite[p.~25]{Hestenes66}, which Hestenes attributes to M.~Riesz and which \cref{thm:nablaF} realises on the
+interior four-plane; here
 it is realised on the temporal triple acting on the vacuum. The element $T$ that plays the pseudoscalar $I$ is $I_T$,
-with $I_T^2=-\id$ and $[I_T,e_i]=0$ for the temporal $e_i$ (r3-24). The circularly polarised wave of \cref{ex:circular} solves $(\partial_t-D)\Phi_{\rm oct}(X)=0$, and the same wave with $\bB$ reversed does
-not (r3-23). The textbook signs, $\partial_t\bE=\curl\Btext-\bj$ and $\partial_t\Btext=-\curl\bE$, become those of (i) in the frame
+with $I_T^2=-\id$ and $[I_T,e_i]=0$ for the temporal $e_i$. The circularly polarised wave of \cref{ex:circular} solves $(\partial_t-D)\Phi_{\rm oct}(X)=0$, and the same wave with $\bB$ reversed does
+not. The textbook signs, $\partial_t\bE=\curl\Btext-\bj$ and $\partial_t\Btext=-\curl\bE$, become those of (i) in the frame
 variable $\bB=-\Btext$.
 
 \begin{proposition}[Maxwell fixes the scales and leaves a duality angle]
@@ -1646,8 +1647,9 @@ $\bE$ and $\bB$ on single weights iff $\vartheta\in\tfrac\pi2\Z$: $\Phi$ for $\v
 
 \begin{proof}
 Substituting $\partial_t\bE=-\curl\bB$, $\partial_t\bB=\curl\bE$ and the vanishing divergences, the residual has $f$-component $(d-a)\curl\bB+(b+c)\curl\bE$,
-$g$-component $(d-a)\curl\bE-(b+c)\curl\bB$ and no pole component; it vanishes on all first-order Maxwell jets iff $d=a$, $c=-b$ (r3-22). Conversely
+$g$-component $(d-a)\curl\bE-(b+c)\curl\bB$ and no pole component; it vanishes on all first-order Maxwell jets iff $d=a$, $c=-b$. Conversely
 $\Phi\circ e^{\vartheta G}$ maps solutions to solutions, since $e^{\vartheta G}$, the duality rotation $z\mapsto e^{i\vartheta}z$, preserves the source-free system.
+\checks{r3-22}
 \end{proof}
 
 Fixed. The two scales of \cref{r3:thm:phi}(i) are tied by Faraday's and Amp\`ere's laws, $\beta=\alpha$ in Heaviside--Lorentz units and $\beta=c\,\alpha$
@@ -1659,13 +1661,14 @@ octants carry the current once the labelling is chosen, not the labelling.
 \begin{remark}[Octant pooling]
 \label{r3:rem:pooling}
 Each $e_i$ maps the octant $\sigma$ to the octant with $\sigma_i$ reversed, the image of $\sigma$ under the octant generator $R_i$, and
-$e_{i+3}=e_i\omega_i$ acts on the same pair of octants (r3-25). Hence the $\sigma$-component of $D\psi$ collects $\partial_i$ of the three neighbouring
+$e_{i+3}=e_i\omega_i$ acts on the same pair of octants. Hence the $\sigma$-component of $D\psi$ collects $\partial_i$ of the three neighbouring
 octants only: the Gauss law on the vacuum collects $\sum_i\partial_iE_i$ from the three adjacent electric octants, and each evolution equation
 collects a curl from two octants of the other weight. This is the exact content of the proposed ``pooling'' of Maxwell's equations across
 octants, and it holds as $D=\sum_ie_i\partial_i$. The proposed mechanism, a per-pair exchange of $e_i$ with $e_{i+3}$ converging on the pole
 $(-,-,-)$, is not confirmed: the exchange replaces $D$ by $D'$ and the wave operator by the four-dimensional Laplacian
 (\cref{r3:thm:maxwell}(ii)), and nothing converges on one pole, the two poles carrying one Gauss law each.
 \end{remark}
+\checks{r3-25}
 
 % --- source: two_readings/r3_octants#9 (The answer: X\_EM = (B;E) with each component on an octant)
 \subsection{\texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each component on an octant}{The answer: X\_EM = (B;E) with each component on an octant}}
@@ -1694,49 +1697,13 @@ The mass form pairs them with each other as it pairs $E_k$ with $B_k$ (\cref{r3:
 the constructed correspondence between the Fisher--Rao octant of clocks and the vacuum pole $(+,+,+)$ (\cref{r3:prop:clock}). ``Mass'' does not
 survive as a property of the pole $(-,-,-)$: the mass form treats both poles alike, and the interior Lorentz algebra distinguishes no octant,
 since the stabiliser in $\lint$ of the octant $\sigma$ is the three-dimensional span of $e_1e_4=\omega_1$ and the null rotations
-$(e_1-\sigma_1e_4)e_5$, $(e_1-\sigma_1e_4)e_6$, depending on $\sigma_1$ only, while $g_2,g_3$ commute with $\lint$ and $g_1$ normalises it (r3-26). The
+$(e_1-\sigma_1e_4)e_5$, $(e_1-\sigma_1e_4)e_6$, depending on $\sigma_1$ only, while $g_2,g_3$ commute with $\lint$ and $g_1$ normalises it. The
 octant Fock structure is the canonical anticommutation algebra of one constituent; it is not a photon Fock space, and the quantisation of the
 field stays open.
 
 \paragraph{Open.} Whether a dynamics, rather than a convention, selects $\Phi$ or $\Phi\circ G$; what the two scalar fields $\phi_0,\phi_3$ of the
 extended system of \cref{r3:thm:maxwell}(v) mean, if anything; and how $\rho_{\rm oct}$, which is not part of the spin representation, enters a covariant
 dynamics with the Dirac sector of \cref{ch:ch02_lorentz}; its covariant couplings linear in the field are determined in \cref{r4:thm:couplings}.
-
-\Cref{r3:tab:claims} lists every claim of the section with its check and its class.
-
-{\small\renewcommand{\arraystretch}{1.12}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.09\textwidth}>{\raggedright\arraybackslash}p{0.56\textwidth}>{\raggedright\arraybackslash}p{0.27\textwidth}@{}}
-\caption{The claims of this section, with their checks and classes.}\label{r3:tab:claims}\\
-\toprule
-id & claim & class\\
-\midrule
-\endfirsthead
-\toprule
-id & claim & class\\
-\midrule
-\endhead
-r3-1 & octants $=$ basis lines, sign triples, CAR, $N=\#$ minus signs, vacuum $(+,+,+)$ & restated (\cref{prop:grading}), fixed\\
-r3-2 & octant $\sigma$ is the pure spinor of $N_\sigma=\operatorname{span}\{e_i-\sigma_ie_{i+3}\}$ & fixed; inherited (Cartan--Chevalley)\\
-r3-3 & $\Gamma=-\omega_1\omega_2\omega_3$, $(-1)^N=-\Gamma=\gamma_5$; the earlier $I=-\omega_1\omega_2\omega_3$ confirmed & restated, fixed\\
-r3-4, 5 & reflections lift to $e_a\omega$, unique; octant group simply transitive; lifted group of order $16$, centre $\{\pm\id,\pm e_4e_5e_6\}$ & fixed\\
-r3-6 & top eigenline of $B_{\operatorname{diag}x}$ is the octant $\operatorname{sign}x$; clock octant $\leftrightarrow$ vacuum & fixed; identification constructed\\
-r3-7 & $S\cong\Lambda^*(L)\cong\Cl(V^+)|\mathrm{vac}\rangle$, weights $1,3,3,1$; $X$ acts by $2X_L\wedge$ and contraction with $\eta(X_{L'},\cdot)$ & inherited (Chevalley), verified\\
-r3-8 & commutant of $\cK$ $=\mathfrak{gl}(3)$, acting as $\Lambda^w(A)-\tfrac12\tr A$ & inherited (Gualtieri), fixed here\\
-r3-9 & diagonal rotations $L_i=\tfrac12(e_{j+3}e_{k+3}-e_je_k)$, Fock forms of $L_i,K_i$ & restated, fixed\\
-r3-10 & equivariant maps: dimension $4$; $\Phi_{{\rm oct},\alpha,\beta}$ & fixed; $\Phi$ constructed\\
-r3-11 & premetric $\mathfrak{gl}(3)$ on the image; vector action mixes $\bE,\bB$ & fixed; premetric reading inherited\\
-r3-12 & $T$ lifts parity and acts as $-G$ on the octants; $(-1)^N$ acts as parity & fixed\\
-r3-13 & $X|\mathrm{vac}\rangle$, $X|\mathrm{full}\rangle$ light-cone amplitudes; \cref{r3:eq:eighth}; $\Phi$ is no Clifford map & fixed; reading interpretive\\
-r3-14 & no even intertwiner of boosts or of $G$ & obstructed\\
-r3-15, 16 & odd intertwiners $Q_k,-T$; $\rho_{\rm oct}$; spin lift: four-vectors, no intertwiner & $Q_k$, $\rho_{\rm oct}$ constructed; counts fixed; restated (iv)\\
-r3-17, 18 & energies; invariant forms; $T=$ Chevalley--Mukai pairing of antipodes; $|\psi|^2$ not $\rho_{\rm oct}$-invariant & fixed; pairing inherited\\
-r3-19 & $d,\delta$ on the octants, $d\mp\delta=D,D'$ & inherited (K\"ahler), verified\\
-r3-20, 21, 23, 24 & Maxwell $\Leftrightarrow(\partial_t-D)\Phi_{\rm oct}(X)=-(\rho|\mathrm{vac}\rangle+\bj\cdot f)$; wave operator; SI; Hestenes form & fixed; inherited in substance\\
-r3-22 & Maxwell-compatible equivariant maps $=r\Phi\circ e^{\vartheta G}$ & fixed\\
-r3-25 & pooling $=$ nearest-neighbour structure of $D$ & fixed; mechanism refuted\\
-r3-26 & $\lint$ distinguishes no octant & fixed; ``mass pole'' refuted\\
-\bottomrule
-\end{longtable}}
 
 % --- source: two_readings/r4_bridge#0 ((head))
 % Track r4 -- the bridge T = nJ(n) between the two readings.
@@ -1791,7 +1758,7 @@ intertwiners are dimensionless; $[x^a]=[x^0]=[ct]=\mathrm m$ and $[\partial_\mu]
 a Lagrangian density has the unit $\mathrm{J\,m^{-3}}$, as in \cref{r1:eq:LD}; the field enters as $X_{\rm EM}=(c\bB;\bE)$ with $[E_i]=[cB_i]=\mathrm{V\,m^{-1}}$; a
 magnetic moment $\mu$ has $[\mu]=\mathrm{J\,T^{-1}}$ and an electric dipole moment $d$ has $[d]=\mathrm{C\,m}$. Computations use Heaviside--Lorentz units
 with $\hbar=c=1$. Identifiers r4-$\hat n$ refer to \texttt{r4\_bridge.py}, which checks every finite-dimensional and symbolic claim below
-in exact arithmetic (r4-1 re-verifies the conventions).
+in exact arithmetic (re-verifies the conventions).
 
 % --- source: two_readings/r4_bridge#2 (The identity and its covariance)
 \subsection{The identity and its covariance}
@@ -1808,11 +1775,12 @@ $J(\hat n)$ commutes with $\hat n,s_1,s_2,s_3$, and $\hat n\mapsto J(\hat n)$ is
 
 \begin{proof}
 By the blade rule (\cref{lem:blade}) $T$ commutes with each $e_i$ and anticommutes with each $s_a$. So $J(\hat n)^2=T\hat nT\hat n=T^2\hat n^2$ and
-$\hat nJ(\hat n)=nnT=|\hat n|^2T$; $T$ and $\hat n$ each anticommute with $s_a$, so $J(\hat n)$ commutes with $s_a$ (r4-2, symbolic in $\hat n$ and on the rational parametrisation
+$\hat nJ(\hat n)=nnT=|\hat n|^2T$; $T$ and $\hat n$ each anticommute with $s_a$, so $J(\hat n)$ commutes with $s_a$ (symbolic in $\hat n$ and on the rational parametrisation
 $\hat n=(2a,2b,1-a^2-b^2)/(1+a^2+b^2)$ of the clock sphere).
+\checks{r4-2}
 \end{proof}
 
-Restated from \cref{r2:prop:J} and from \cref{rem:ambient} ($J=\gamma^0T$), re-verified (r4-2). 
+Restated from \cref{r2:prop:J} and from \cref{rem:ambient} ($J=\gamma^0T$), re-verified (Appendix~D). 
 
 \begin{proposition}[Rotations]
 \label{r4:prop:rot}
@@ -1830,7 +1798,8 @@ $\phi_{e_1}$ to $J(\hat n)$, $\Omega_{\hat n}$, $\lint(\hat n)$, $\phi_{\hat n}$
 $T$ commutes with every same-sign bivector, hence with $t_i$ and $L_i$, and $[Y,T\hat n]=T[Y,\hat n]$. The spatial part of $L_i$ commutes with $\hat n$, so
 $[L_i,\hat n]=-[t_i,\hat n]\in V^+$. A temporal bivector commutes with every $s_a$ and with $e_4e_5e_6$; with $\phi_{\hat n}(L_i)=s_j\wedge s_k$, $\phi_{\hat n}(K_i)=s_i\wedge \hat n$ this
 gives (iii). (ii) is \cref{r3:lem:rot}. The finite statements are checked with the rational rotors $q=u'(e_1-\hat n)$, $u'\perp \hat n$, at
-$\hat n=(2,3,6)/7,(1,2,2)/3,(-1,4,8)/9$ and with an exact Cayley transform of $L_3$ (r4-3, r4-4).
+$\hat n=(2,3,6)/7,(1,2,2)/3,(-1,4,8)/9$ and with an exact Cayley transform of $L_3$ (Appendix~D).
+\checks{r4-3, r4-4}
 \end{proof}
 
 Fixed. Rotations of the temporal triple move the clock and with it the whole Dirac structure, but they are not symmetries of the field reading;
@@ -1864,7 +1833,8 @@ $Ug_m=\tfrac12\epsilon_{mjk}a^+_{\sigma(j)}a^+_{\sigma(k)}|\mathrm{vac}\rangle=\
 Hence $\Phi'(Y)=\Phi_{\rm oct}(\operatorname{sgn}(\sigma)\bB_Y;\bE_Y)$, and $\Phi\circ(-\eta)=-(-1)^N\Phi$ because $(-1)^N$ is $-1$ on the $f$'s and $+1$ on the $g$'s; the duality
 relation is the transport of $-T\Phi=\Phi G$. (iii) A temporal permutation alone moves $e_i$ and fixes its partner $e_{i+3}$. (iv) $R$ is an even
 element of $\Cl(V^+)$, so it commutes with $T$; $nu_2nu_1u_2=-u_2u_1u_2=u_1$. All of this is checked for the six permutations, alone and paired, and
-for three clocks (r4-5, r4-6, r4-7).
+for three clocks.
+\checks{r4-5, r4-6, r4-7, r4-3 to r4-8}
 \end{proof}
 
 Fixed. Expectation (E1) is confirmed in the form (i): an odd permutation reverses $T$ and $J(\hat n)$ together, and the paired one, which is
@@ -1888,7 +1858,7 @@ odd $\sigma$, paired & $-T$; $-J(\sigma \hat n)$ & as for $\sigma$ alone, spatia
 $C=RT$, $C\in U_{\hat n}$ & $T$; $-J(\hat n)$ & same flow; particle $\leftrightarrow$ antiparticle (\cref{mb:senses}) & not a field symmetry ($C$ is a vector)\\
 \bottomrule
 \end{tabular}
-\caption{What the operations of \cref{r4:prop:rot,r4:prop:perm} do to $T$, $J(\hat n)$ and the two readings (r4-3 to r4-8).}
+\caption{What the operations of \cref{r4:prop:rot,r4:prop:perm} do to $T$, $J(\hat n)$ and the two readings.}
 \label{r4:tab:ops}
 \end{table}
 
@@ -1904,7 +1874,8 @@ account for the measure, that is for the axial anomaly and possible topological 
 
 \begin{proof}
 With $\Pi_\pm=\tfrac12(\id\pm \hat n)$, $T\Pi_\pm=\tfrac12(T\pm J(\hat n))=\pm J(\hat n)\Pi_\pm$ because $J(\hat n)\hat n=T$. The rest follows from \cref{r4:prop:perm}(i) and from
-$\Omega^{\!\top}T\Omega=-T$, $\Omega^{\!\top}K^\mu\Omega=K^\mu$, $[\Omega,J]=0$ (r4-8).
+$\Omega^{\!\top}T\Omega=-T$, $\Omega^{\!\top}K^\mu\Omega=K^\mu$, $[\Omega,J]=0$.
+\checks{r4-8}
 \end{proof}
 
 \cref{mb:restflow} is restated at every clock (fixed); the effect of the permutations on the Dirac reading is fixed; that a Dirac mass
@@ -1932,11 +1903,12 @@ The complex structure $J(\hat n)$ is, for the clock $\hat n$, the selected imagi
 \begin{proof}
 (a) is \cref{r4:prop:identity} with $\gamma^0_{\hat n}=\hat n$, and $TJ(\hat n)=-\hat n$. (b) $T$ commutes with $\hat n$ and anticommutes with $s_a$, so it commutes with $J(\hat n)$ and
 reverses the momentum term of $H_{\hat n}$; uniqueness: the solutions of $Ye_a=\eta_{aa}e_aY$ form a line (Skolem--Noether). (c) is
-\cref{r3:prop:parity}(i) (r4-9).
+\cref{r3:prop:parity}(i).
+\checks{r4-9}
 \end{proof}
 
 Restated and fixed: (a) is \cref{rem:ambient} and \cref{prop:kernels1} and \cref{r2:thm:i}(iii) at every clock, (b) is \cref{en:parity} and
-\cref{r3:prop:parity} together with \cref{thm:PT} at every clock, (c) is \cref{r3:prop:odd}(i); proved together here (r4-9). The three are
+\cref{r3:prop:parity} together with \cref{thm:PT} at every clock, (c) is \cref{r3:prop:odd}(i); proved together here. The three are
 compatible: (b) and (a) say that the mass is parity-even, (b) and (c) that the parity lift acts on the field octants as minus the Hodge star, which is
 \cref{r3:prop:parity}. Role (a) belongs to the particle reading and uses $T$ as the product $\hat nJ(\hat n)$; (c) belongs to the field reading and uses $T$
 alone; (b) belongs to both, since $\Ad_T|_V=\eta$ is the parity of the frame $(\bB;\bE)$ and of the three lengths, and $T$ is the Dirac parity.
@@ -1965,7 +1937,8 @@ on it $J(\hat n)=A(\hat n)$. On the transverse octants $f(u),g(u)$, $u\perp \hat
 $s(\hat n)^2=t(\hat n)^2=-|\hat n|^2\id$, so $L(\hat n)A(\hat n)=\tfrac14(s^2-t^2)=0$ and $-L(\hat n)^2=\tfrac12(\id+st)$, $-A(\hat n)^2=\tfrac12(\id-st)$ with $(st)^2=\id$. (ii) $\rho_{\hat n}(L(\hat n))=\tfrac12s(\hat n)$,
 and $L_i=\tfrac12s_js_k-\tfrac12e_je_k$ with $e_je_k=J(e_i)$; $\tfrac12s(\hat n)$ and $\tfrac12J(\hat n)$ commute and square to $-\tfrac14\id$. (iii) $J(\hat n)=\sum_in_ie_je_k$ and $e_I|\mathrm{vac}\rangle=a^+_I|\mathrm{vac}\rangle$
 (\cref{r3:prop:fock}) give $J(\hat n)|\mathrm{vac}\rangle=g(\hat n)$; $L(\hat n)$ acts on the $f$'s and $g$'s as the vector rotation (\cref{r3:lem:rot}) and kills the poles; $A(\hat n)f(u)=(\hat n\cdot u)|\mathrm{full}\rangle$
-and $A(\hat n)g(u)=-(\hat n\cdot u)|\mathrm{vac}\rangle$. (iv) follows from (iii), since $\rho_{\rm oct}$ preserves $\Phi_{\rm oct}(V)$ (r4-10, r4-11, symbolic in $\hat n$, $\bE$, $\bB$, $u$).
+and $A(\hat n)g(u)=-(\hat n\cdot u)|\mathrm{vac}\rangle$. (iv) follows from (iii), since $\rho_{\rm oct}$ preserves $\Phi_{\rm oct}(V)$ (symbolic in $\hat n$, $\bE$, $\bB$, $u$).
+\checks{r4-10, r4-11}
 \end{proof}
 
 Fixed. What this means is the following, and the reading is interpretive. The Dirac charge rotation $e^{\theta J(\hat n)}$, read on the octant module, is not
@@ -1996,8 +1969,9 @@ the projector onto the field octants.
 (i) $u_a$ anticommutes with each vector of $E_{\hat n}$ and so commutes with its bivectors; $\Omega_{\hat n}$ commutes with the even elements of $\Cl(E_{\hat n})$; the eight
 products are independent, and the commutant has dimension $8$ because $S$ complexifies to $2(\tfrac12,0)\oplus2(0,\tfrac12)$, whose commutant is
 $M_2(\C)\oplus M_2(\C)$ \cite{GoodmanWallach}. (ii) $\Phi_{\rm oct}(V)$ is irreducible of complex type with commutant $\operatorname{span}\{\id,T\}$ (\cref{r3:prop:odd}(iii)), the poles are two
-trivial summands, and there is no map between them. (iii) Exact computation at $\hat n=e_1,(2,3,6)/7,(1,2,2)/3$ (r4-12); structurally, $\rho_{\rm oct}(L_i)-\rho_{\hat n}(L_i)=-\tfrac12J(e_i)$
+trivial summands, and there is no map between them. (iii) Exact computation at $\hat n=e_1,(2,3,6)/7,(1,2,2)/3$; structurally, $\rho_{\rm oct}(L_i)-\rho_{\hat n}(L_i)=-\tfrac12J(e_i)$
 spans $\so3_+$, which with $\lint(\hat n)$ generates $\so{3,3}$, whose commutant $\operatorname{span}\{\id,\Gamma\}$ meets that of the odd $Q_i$ in $\R\id$.
+\checks{r4-12}
 \end{proof}
 
 Fixed; (i) contains the commutant $\HH$ of the four $\gamma^\mu_{\hat n}$ of \cref{r2:thm:i}(ii). No complex structure, and no operator other than a scalar,
@@ -2014,11 +1988,12 @@ for all $Y$.
 \end{proposition}
 
 \begin{proof}
-Equivalent representations have conjugate Casimirs; the values are computed exactly (r4-13). The decompositions are \cref{prop:halfspinors} and \cref{r3:prop:odd}.
+Equivalent representations have conjugate Casimirs; the values are computed exactly (Appendix~D). The decompositions are \cref{prop:halfspinors} and \cref{r3:prop:odd}.
+\checks{r4-13, r4-16}
 \end{proof}
 
 Restated (the decompositions) and fixed (the Casimirs and the inequivalence). That $\rho_{\rm oct}$ does not commute with the spin lift of
-$\lint(e_1)$ (r4-13) is the weakest form of this; the proposition says that the two are not even conjugate. They therefore cannot both be the Lorentz
+$\lint(e_1)$ is the weakest form of this; the proposition says that the two are not even conjugate. They therefore cannot both be the Lorentz
 action of one field on $S$. A theory containing a Dirac field and the field octants must treat them as two fields, $\psi$ in a copy of $S$ with
 $\rho_{\hat n}$ and $\Phi_{\rm oct}(X)$ in another with $\rho_{\rm oct}$, and the joint action of $Y\in\lint(\hat n)$ is its spin lift $\rho_{\hat n}(\phi_{\hat n}^{-1}Y)$ on $\psi$ and
 $\rho_{\rm oct}(\phi_{\hat n}^{-1}Y)$ on the octants; equivalently $Y'\in\lG$ acts by $\rho_{\hat n}(Y')$ and by $\rho_{\rm oct}(Y')$.
@@ -2031,7 +2006,7 @@ S_{\hat n}(X):=\rho_{\hat n}(\ell(X))=\tfrac12\sum_i\bigl(B_i\,s_js_k+E_i\,s_in\
 \]
 the field strength as a bivector of $E_{\hat n}$; under the dictionary of \cref{r2:prop:dict} it is the Clifford image of the bivector
 $\sum_{\mu<\nu}(F_X)_{\mu\nu}\,\gamma_\mu\wedge\gamma_\nu=\sum_i(E_i\,s_i\wedge \hat n+B_i\,s_j\wedge s_k)$, $\gamma_\mu:=\eta_{\mu\nu}\gamma^\nu_{\hat n}$, while the same sum
-with $F_X^{\mu\nu}$ in place of $(F_X)_{\mu\nu}$ is $S_{\hat n}(\eta X)$ (r4-16).
+with $F_X^{\mu\nu}$ in place of $(F_X)_{\mu\nu}$ is $S_{\hat n}(\eta X)$.
 
 \begin{theorem}[Covariant couplings of the Dirac field to the field octants: the derivative-free, field-strength-linear class]
 \label{r4:thm:couplings}
@@ -2056,7 +2031,7 @@ charge); under the parity $\psi\mapsto \hat n\psi$ (or $\psi\mapsto T\psi$), $X\
 
 \begin{proof}
 (i) The rotation $e^{2\pi\rho_{\hat n}(L_3)}$ is $-\id$ on $\psi$ and $e^{2\pi\rho_{\rm oct}(L_3)}=\id$ on the octants (\cref{r4:prop:ineq}), so an invariant form satisfies
-$\beta(-\psi,\chi)=\beta(\psi,\chi)$; the exact solution spaces are zero at $\hat n=e_1,(2,3,6)/7$ (r4-14). (ii) For every $Y$, $\rho_{\hat n}(Y)^{\!\top}=-\hat n\rho_{\hat n}(Y)\hat n$: the rotations
+$\beta(-\psi,\chi)=\beta(\psi,\chi)$; the exact solution spaces are zero at $\hat n=e_1,(2,3,6)/7$. (ii) For every $Y$, $\rho_{\hat n}(Y)^{\!\top}=-\hat n\rho_{\hat n}(Y)\hat n$: the rotations
 $\tfrac12s_js_k$ are antisymmetric and commute with $\hat n$, the boosts $\tfrac12s_in$ are symmetric and anticommute with it. Hence, for $C$ commuting with $\rho_{\hat n}$,
 \[
 \rho_{\hat n}(Y)^{\!\top}\hat nCS_{\hat n}(X)+\hat nCS_{\hat n}(X)\rho_{\hat n}(Y)=\hat nC\bigl(S_{\hat n}(X)\rho_{\hat n}(Y)-\rho_{\hat n}(Y)S_{\hat n}(X)\bigr)=-\hat nC\,S_{\hat n}(Y\cdot X),
@@ -2066,8 +2041,9 @@ dimension $8$: complexified, $V=(1,0)\oplus(0,1)$, $\Lambda^2S=(1,0)\oplus(0,1)\
 $\mathrm{Sym}^2S=3(1,0)\oplus3(0,1)\oplus2(0,0)\oplus4(\tfrac12,\tfrac12)$, so the dimensions are $2$ and $6$ \cite{GoodmanWallach}. The symmetry of $\hat nCS$ follows from the transpose
 rule and $C^{\!\top}$: $(\hat nCS)^{\!\top}=-\hat nS\hat nC^{\!\top}\hat n$, which is $-\hat nCS$ for $C=\id,\Omega_{\hat n}$ and $+\hat nCS$ for $C=u_a,J(\hat n)$ and their products with $\Omega_{\hat n}$. Finally
 $TJ(\hat n)=-\hat n$, $TJ(\hat n)\Omega_{\hat n}=T\Gamma$, $T\Gamma=-e_4e_5e_6$, and $M_{\hat n}(GX)=M^\star_{\hat n}(X)$ by (iii). The exact row reduction of the $2304\times168$ and $2304\times216$ linear
-systems at $\hat n=e_1$ and $\hat n=(2,3,6)/7$ gives $2$ and $6$, and the displayed kernels span them (r4-15, r4-16). By \cref{r4:prop:coupclock}(i) the dimensions are
-the same at every clock. (iii) $\hat nS_{\hat n}(X)\hat n$ reverses the electric part; $\hat n\,e_4e_5e_6\,\hat n=-e_4e_5e_6$ (r4-17).
+systems at $\hat n=e_1$ and $\hat n=(2,3,6)/7$ gives $2$ and $6$, and the displayed kernels span them. By \cref{r4:prop:coupclock}(i) the dimensions are
+the same at every clock. (iii) $\hat nS_{\hat n}(X)\hat n$ reverses the electric part; $\hat n\,e_4e_5e_6\,\hat n=-e_4e_5e_6$.
+\checks{r4-14, r4-15, r4-16, r4-17}
 \end{proof}
 
 Fixed: the dimensions, the explicit kernels and their properties. The textbook
@@ -2111,7 +2087,8 @@ permutation, $A'_\sigma(M_{\hat n}(X))=M_{\sigma \hat n}(\tilde X)$ and $A'_\sig
 (i) $q$ is orthogonal and conjugates $\rho_{e_1}$ to $\rho_{\hat n}$ (\cref{r4:prop:rot}(iii)); $S_{\hat n}$, $J(\hat n)$, $\Omega_{\hat n}$ follow, and $T$, $\Gamma$ are fixed. (ii) The same with the
 spin lift of a diagonal rotation, which also rotates $s_a$ and $X$. (iii) $A(TJ(\hat n))=TJ(\sigma \hat n)$ because the two signs cancel; $A$ fixes $s_a$ and maps $\hat n$ to
 $\sigma \hat n$, so $A(S_{\hat n}(X))=S_{\sigma \hat n}(X)$; $A(\Gamma)=\operatorname{sgn}(\sigma)\Gamma$ for $A_\sigma$ and $\Gamma$ for $A'_\sigma$, and $A'(S_{\hat n}(X))=S_{\sigma \hat n}(\tilde X)$ because
-$s_{\sigma(j)}s_{\sigma(k)}$ is $\operatorname{sgn}(\sigma)$ times the cyclically ordered pair (r4-18, r4-19).
+$s_{\sigma(j)}s_{\sigma(k)}$ is $\operatorname{sgn}(\sigma)$ times the cyclically ordered pair.
+\checks{r4-18, r4-19}
 \end{proof}
 
 Fixed. Expectation (E2), that the couplings change sign with $T$ under an odd permutation, is refuted for the Pauli term under both kinds of
@@ -2143,8 +2120,9 @@ the three coordinate clocks themselves, $e_a=-TJ(e_a)$, one for each spatial axi
 \begin{proof}
 (i) $\hat n$ and $s_a$ are orthogonal matrices, $\hat n$ symmetric, $s_a$ antisymmetric, anticommuting: $(ns_a)^2=-\hat n^2s_a^2=\id$ and $ns_ans_b=-s_as_b$. (ii)
 $J(\hat n)\hat n=T$, and $TJ(e_a)=T^2e_a$. (iii) $\alpha_a(\hat n)=Ze_a$ for all $a$ would give $Z=ns_ae_a$ for $a=1,2$, hence $s_1e_1=s_2e_2$, which is false;
-$\alpha_a(\hat n)=e_aZ$ would give $e_1ns_1=e_2ns_2$, whose grade-one part $\hat n_1s_1=\hat n_2s_2$ forces $\hat n=\pm e_3$, and $e_1e_3s_1\neq e_2e_3s_2$ (r4-20, symbolic
+$\alpha_a(\hat n)=e_aZ$ would give $e_1ns_1=e_2ns_2$, whose grade-one part $\hat n_1s_1=\hat n_2s_2$ forces $\hat n=\pm e_3$, and $e_1e_3s_1\neq e_2e_3s_2$ (symbolic
 in $\hat n$).
+\checks{r4-20}
 \end{proof}
 
 \begin{theorem}[The triples are conjugate only by elements of mixed parity]
@@ -2163,8 +2141,9 @@ whereas $\rho_{\rm oct}(L_i)=-\tfrac12e_je_k+\tfrac12s_js_k$ and $\rho_{\rm oct}
 Both triples generate copies of $\Cl(3,0)\cong M_2(\C)$, which has a unique simple module, $\R^4$; $S$ is twice it for each, so intertwiners exist and form
 a torsor of the commutant (inherited: Wedderburn's theorem). If $U$ had definite parity, $U\alpha_a$ would have the parity of $U$ and $e_aU$ the
 opposite one, so both would vanish, and $U=0$ since $e_a$ is invertible. The exact solution
-spaces, their even and odd parts, invertibility of a generic solution and the conjugated generators are computed at $\hat n=e_1$ and $(2,3,6)/7$ (r4-21);
+spaces, their even and odd parts, invertibility of a generic solution and the conjugated generators are computed at $\hat n=e_1$ and $(2,3,6)/7$;
 $\rho_{\hat n}(L_i)=-\tfrac12\alpha_j\alpha_k$ and $\rho_{\hat n}(K_i)=-\tfrac12\alpha_i$.
+\checks{r4-21}
 \end{proof}
 
 \begin{proposition}[Left and right in the Fock picture]
@@ -2174,7 +2153,8 @@ right multiplication, $s_a(x|\mathrm{vac}\rangle)=(\hat x e_a)|\mathrm{vac}\rang
 \end{proposition}
 
 \begin{proof}
-On the eight blades $x=e_I$, $I\subset\{1,2,3\}$ (r4-22).
+On the eight blades $x=e_I$, $I\subset\{1,2,3\}$.
+\checks{r4-22}
 \end{proof}
 
 Restated: the right action is that of \cref{r3:prop:odd}(ii), where $e_{a+3}\omega$ acts as $x\mapsto-xe_a$, on the Fock model of Chevalley
@@ -2210,7 +2190,7 @@ $T$, $T\Gamma=-e_4e_5e_6=-\hat n\Omega_{\hat n}$, $\Gamma=J(\hat n)\Omega_{\hat 
 pole operators; $D=\sum_ae_a\partial_a$ and the coefficients of the octant Maxwell equation \cref{r3:eq:maxwell}\\
 \bottomrule
 \end{tabular}
-\caption{Clock dependence of the objects of the two readings (r4-2, r4-3, r4-18, r4-23).}
+\caption{Clock dependence of the objects of the two readings.}
 \label{r4:tab:clock}
 \end{table}
 
@@ -2253,17 +2233,18 @@ the commutant of the $\gamma^\mu_{\hat n}$) for every clock and that does not de
 (i) The commutant of the $\gamma^\mu_{\hat n}$ is $\operatorname{span}\{\id,J(\hat n),u_1\Omega_{\hat n},u_2\Omega_{\hat n}\}$ (\cref{r2:thm:i}(ii)), so $Y\in \hat n\cdot(\ldots)=\operatorname{span}\{n,T,u_1e_4e_5e_6,u_2e_4e_5e_6\}$, using
 $nu_a\Omega_{\hat n}=-u_ae_4e_5e_6$. The four have grades $1,3,4,4$, so for $Y$ fixed the grade-one part lies in $\bigcap\R \hat n=0$, the grade-four part in $(\bigcap U_{\hat n})\,e_4e_5e_6$,
 which is $0$ for three independent clocks and the line of $\hat n\times \hat n'$ for two. (ii) $\hat n\cdot\operatorname{span}\{\id,\Omega_{\hat n},J(\hat n),\Omega_{\hat n}J(\hat n)\}=\operatorname{span}\{n,e_4e_5e_6,T,\hat n\Gamma\}$, of grades
-$1,3,3,5$; the grades one and five vanish for two independent clocks; $T\Gamma=-e_4e_5e_6$ (r4-1) and $\operatorname{span}\{T,T\Gamma\}$ is the space of invariant forms
+$1,3,3,5$; the grades one and five vanish for two independent clocks; $T\Gamma=-e_4e_5e_6$ and $\operatorname{span}\{T,T\Gamma\}$ is the space of invariant forms
 (\cref{r3:prop:energies}(iii)). (iii) If $\hat n^{-1}Y$ is a square root of $-\id$ commuting with the $\gamma^\mu_{\hat n}$ for every clock, then $Y\in\R T$ by (i), so
 $\hat n^{-1}Y=aJ(\hat n)$, and $(aJ(\hat n))^2=-a^2\id$ gives $a=\pm1$; with the selection of \cref{thm:i} at every clock (\cref{r2:thm:i}) the Dirac
 complex structures are $\pm J(\hat n)$ and the products are $\pm T$ directly. For two clocks the elements $\cos\vartheta\,T+\sin\vartheta\,\hat w\,e_4e_5e_6$,
-$\hat w$ the unit vector along $\hat n\times \hat n'$, meet the conditions at both, so (iii), like (i), needs three clocks. Exact solutions in r4-23.
+$\hat w$ the unit vector along $\hat n\times \hat n'$, meet the conditions at both, so (iii), like (i), needs three clocks. Exact solutions are in Appendix~D.
+\checks{r4-1, r4-23, z1-7c}
 \end{proof}
 
 Fixed; by the two-clock exception in (i) two clocks do not single out $T$, and three are needed. At a single fixed clock the theorem gives no
 uniqueness. The commutant $\operatorname{span}\{\id,J(\hat n),u_1\Omega_{\hat n},u_2\Omega_{\hat n}\}$ is a quaternion algebra, and its square roots of $-\id$ form the
 two-sphere $aJ(\hat n)+b\,u_1\Omega_{\hat n}+c\,u_2\Omega_{\hat n}$, $a^2+b^2+c^2=1$; for instance $e_2\Omega_{e_1}$ is a Dirac complex structure at $\hat n=e_1$ other than
-$\pm J(e_1)$ (z1-7c). So ``a square root of $-\id$ in the commutant'' selects $\pm J(\hat n)$ only with an extra datum: pointwise, the
+$\pm J(e_1)$. So ``a square root of $-\id$ in the commutant'' selects $\pm J(\hat n)$ only with an extra datum: pointwise, the
 joint commutant with $\lint(\hat n)$ and $J(\hat n)$ of \cref{thm:i} (or commutation with $T$); globally, the two hypotheses of (iii),
 that the product with the clock be the same element for three independent clocks. The second element of (ii), $e_4e_5e_6$, is the
 clock times the other complex structure $\Omega_{\hat n}$, which \cref{thm:i} excludes because it anticommutes with the $\gamma^\mu_{\hat n}$.
@@ -2273,11 +2254,12 @@ clock times the other complex structure $\Omega_{\hat n}$, which \cref{thm:i} ex
 A possible assignment is that, of the two trivectors anticommuting with the three Dirac matrices
 $\alpha_a$, the spatial volume $e_4e_5e_6$ is the scalar mass and $e_1e_2e_3$ its pseudoscalar partner. In the present conventions the first half is
 confirmed at every clock: the trivectors anticommuting with $\alpha_1(\hat n),\alpha_2(\hat n),\alpha_3(\hat n)$ are $\operatorname{span}\{T,e_4e_5e_6\}$, the clock-independent space of
-\cref{r4:thm:unique}(ii) (r4-24, at four clocks; at all clocks by \cref{r4:prop:rot}(iii), since conjugation by a rotor preserves the grade). The assignment is corrected. As the matrix $\beta$ of $H=\sum_a\alpha_ap_a+m\beta$, $e_4e_5e_6=\hat n\Omega_{\hat n}$ is admissible
+\cref{r4:thm:unique}(ii) (at four clocks; at all clocks by \cref{r4:prop:rot}(iii), since conjugation by a rotor preserves the grade). The assignment is corrected. As the matrix $\beta$ of $H=\sum_a\alpha_ap_a+m\beta$, $e_4e_5e_6=\hat n\Omega_{\hat n}$ is admissible
 (symmetric, square $\id$, commuting with $J(\hat n)$, $H^2=(|\bp|^2+m^2)\id$), but relative to the kinetic kernels with $\gamma^0=\hat n$ it gives the pseudoscalar mass
 of \cref{prop:massangle}, whose Grassmann kernel $J(\hat n)e_4e_5e_6=T\Omega_{\hat n}$ depends on the clock; the scalar mass has $\beta=\hat n$ and the
 clock-independent kernel $J(\hat n)\hat n=T$. The element $e_1e_2e_3$ is not a $\beta$ at all (it is antisymmetric with square $-\id$); it is the kernel.
 \end{remark}
+\checks{r4-24}
 
 Interpretation. In the particle reading the clock and the complex structure both move, and their product $T$ does not; in the field reading $T$ is
 the duality on the octants and, as the Chevalley--Mukai pairing, the form pairing $E_k$ with $B_k$ (\cref{r3:prop:energies}). The mass form is the part of
@@ -2300,7 +2282,7 @@ carrying both as the Lorentz action of one field is obstructed; the Dirac field 
 actions on two different fields, and the covariant local couplings without derivatives that are linear in the field strength are trilinear,
 quadratic in $\psi$: the Pauli kernel $TJ(\hat n)S_{\hat n}(X)$ and the electric-dipole kernel $T\Gamma S_{\hat n}(X)$, a two-dimensional space at every clock,
 bilinear couplings being excluded by the $2\pi$ rotation (\cref{r4:thm:couplings}; fixed, the textbook terms inherited). Couplings of higher
-order in $X$ exist, for instance $(\psi^{\!\top}T\psi)\,\eta(X,X)$, since $T$ is $\rho_{\hat n}$-invariant and $\eta(X,X)$ is $\lG$-invariant (r4-25). Since $\Phi$ is an equivalence onto its image, the octants add no coupling that $X$ itself
+order in $X$ exist, for instance $(\psi^{\!\top}T\psi)\,\eta(X,X)$, since $T$ is $\rho_{\hat n}$-invariant and $\eta(X,X)$ is $\lG$-invariant. Since $\Phi$ is an equivalence onto its image, the octants add no coupling that $X$ itself
 does not have. $T$ is the clock-independent factor of every Dirac kernel; the couplings are conjugated by the rotation that moves the clock, and an odd
 permutation paired with the spatial one reverses the electric-dipole term with $T$ but not the Pauli term, and the temporal one alone reverses
 neither (\cref{r4:prop:coupclock}; fixed, (E2) refuted for the Pauli term).
@@ -2327,46 +2309,6 @@ quantisation of either reading (open).
 coupling has the units, covariance and parity stated in \cref{r4:thm:couplings} and \cref{r4:eq:LP} (\cref{r4:prop:Jdec}, \cref{r4:sec:reps});
 the clock dependence is \cref{r4:prop:clockdep}. The projector vacuum, the mismatch between the mixed and the spectator embeddings, and the
 symplectic and quantum consistency of a cross-sector coupling are not treated here (open).
-
-{\small\renewcommand{\arraystretch}{1.12}
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.09\textwidth}>{\raggedright\arraybackslash}p{0.58\textwidth}>{\raggedright\arraybackslash}p{0.27\textwidth}@{}}
-\caption{The claims of this section, with their checks and classes.}\label{r4:tab:claims}\\
-\toprule
-id & claim & class\\
-\midrule
-\endfirsthead
-\toprule
-id & claim & class\\
-\midrule
-\endhead
-r4-1 & conventions: Clifford relations, octants, $T$, $\Gamma$, $T\Gamma=-e_4e_5e_6$ & restated\\
-r4-2 & $T=\hat nJ(\hat n)=J(\hat n)\hat n$, $J(\hat n)^2=-\id$ at every clock (\cref{r4:prop:identity}) & restated (\cref{r2:prop:J})\\
-r4-3, 4 & $T$ invariant, $J(\hat n)$ covariant under $\so3_+$ and $\so3_\Delta$; only $\so3_\Delta$ commutes with $G$ (\cref{r4:prop:rot}) & fixed\\
-r4-5, 6 & odd permutations: $T\mapsto-T$, $J(\hat n)\mapsto-J(\sigma \hat n)$; paired: $\Phi\mapsto\Phi_{\rm t}$, duality $-T\mapsto T$ (\cref{r4:prop:perm}) & fixed\\
-r4-7 & clock reversal is a half-turn fixing $T$; $C=RT$ (\cref{r4:prop:perm}(iv)) & fixed\\
-r4-8 & $T=\pm J(\hat n)$ on $\hat n=\pm1$; odd permutation $\Rightarrow(m,q)\mapsto(-m,-q)$ (\cref{r4:cor:senses}) & restated (\cref{mb:senses}); fixed\\
-r4-9 & three roles of $T$; $T$ is the Dirac parity at every clock (\cref{r4:thm:roles}) & restated, fixed\\
-r4-10 & $J(\hat n)=-L(\hat n)+A(\hat n)$, $LA=0$; $L(\hat n)=\rho_{\hat n}(L(\hat n))-\tfrac12J(\hat n)$ (\cref{r4:prop:Jdec}) & fixed\\
-r4-11 & $J(\hat n)$ rotates transverse octants, maps longitudinal ones to the poles (\cref{r4:prop:Jdec}) & fixed; reading interpretive\\
-r4-12 & commutants $M_2(\C)$, $\C\oplus M_2(\R)$, joint $\R\id$ (\cref{r4:prop:comm}) & fixed\\
-r4-13 & three inequivalent Lorentz representations on $S$ (\cref{r4:prop:ineq}) & restated (decompositions), fixed\\
-r4-14 & no invariant bilinear coupling $\psi^{\!\top}M\Phi_{\rm oct}(X)$ (\cref{r4:thm:couplings}(i)) & obstructed\\
-r4-15, 16 & trilinear couplings: dimension $2$ (Grassmann), $6$ (commuting); Pauli $TJ(\hat n)S_{\hat n}$ and dual $T\Gamma S_{\hat n}$ & fixed; textbook terms inherited\\
-r4-17 & Pauli term parity-even, dual parity-odd (\cref{r4:thm:couplings}(iii)) & fixed; inherited in substance\\
-r4-18 & couplings conjugated by the clock rotor, $T$ fixed; diagonal covariance (\cref{r4:prop:coupclock}) & fixed\\
-r4-19 & odd permutation: Pauli term does not change sign, dual does when paired (\cref{r4:prop:coupclock}(iii)) & fixed; (E2) refuted for the Pauli term\\
-r4-20 & two Pauli triples, $J(\hat n)\alpha_a=Ts_a$, $e_a=-TJ(e_a)$, no one-sided relation (\cref{r4:prop:triples}) & fixed\\
-r4-21 & intertwiners: dimension $8$, none of definite parity; Dirac $\mapsto$ left Pauli representation (\cref{r4:thm:conj}) & fixed; existence inherited\\
-r4-22 & temporal $=$ left, spatial $=$ twisted right multiplication (\cref{r4:prop:fockLR}) & restated (\cref{r3:prop:odd}), verified; one-/two-sided inherited\\
-r4-23 & uniqueness of $T$; two-clock exception; $\operatorname{span}\{T,T\Gamma\}$ (\cref{r4:thm:unique}) & fixed\\
-r4-24 & trivectors anticommuting with $\alpha_a(\hat n)$; $e_4e_5e_6$ as $\beta$ is the pseudoscalar mass (\cref{r4:rem:V}) & fixed; earlier assignment corrected\\
-r4-25 & a covariant quartic coupling $(\psi^{\!\top}T\psi)\,\eta(X,X)$: the trilinear couplings are the only ones linear in $X$, not the only ones (\cref{r4:sec:answer}) & fixed\\
--- & spatial derivatives ``from temporal directions'' (\cref{r4:sec:operators}) & interpretive; inference refuted\\
--- & a change of clock is a change of frame (\cref{r4:prop:clockdep}) & fixed (equivalence); interpretive\\
--- & mass form $=$ the shared part of the two readings & interpretive\\
--- & values of $\mu$, $d$; a dynamics selecting the clock; quantisation & open\\
-\bottomrule
-\end{longtable}}
 
 % --- source: tex/s13_spin#0 ((head))
 
@@ -2430,7 +2372,7 @@ Hence $\nabla F=\mathcal J$, with $\mathcal J=\rho\gamma_0+\mathcal J^k\gamma_k$
 magnetic charge and Faraday's law, and for $F=\nabla\wedge A$ the last two hold identically.
 \end{theorem}
 
-This is Hestenes' single Maxwell equation \cite{Hestenes66}, here on the four-plane of the Dirac sector inside the $8\times8$ matrices
+This is the single Maxwell equation of space-time algebra \cite[p.~25]{Hestenes66}, here on the four-plane of the Dirac sector inside the $8\times8$ matrices
 of $\Cl(3,3)$. Plane waves show how the gauge freedom removes the unphysical polarisations and how helicity appears.
 
 \begin{example}[A plane wave of the univectorial photon]
@@ -2529,7 +2471,7 @@ $(s\cdot n)z=in\times z=z$ splits into $\bB=-n\times\bE$ and $\bE=n\times\bB$, w
 
 Since $\bB\times\bE=\bE\times\Btext$ is the Poynting vector, a null field is the $m=+1$ state of the photon spin along its own energy
 flux, the frame form of the classical fact that a null field determines a unique direction of propagation
-\cite{Synge56,Robinson61}. Orthogonality with equal magnitudes therefore singles out the null fields and their axis. It does not
+\cite{Synge56}, \cite[pp.~290--291]{Robinson61}. Orthogonality with equal magnitudes therefore singles out the null fields and their axis. It does not
 single out a helicity.
 
 \begin{example}[Three null waves with one axis]
@@ -2626,7 +2568,7 @@ $\exp(2\pi L_3)=+\id$ on $S$. On $\C^8$ the two algebras give $2\,(\tfrac12,0)\o
 respectively, and they meet in zero.
 \end{proposition}
 
-So under the binding algebra every spinor of $\Cl(3,3)$ has integer spin, in accordance with $\mathrm{Spin}(3,3)\cong SL(4,\R)$, whose
+So under the binding algebra every spinor of $\Cl(3,3)$ has integer spin, in accordance with $\mathrm{Spin}^+(3,3)\cong SL(4,\R)$, the identity component \cite[Thm~17.9]{Porteous}, whose
 half-spinor modules are $\R^4$ and its dual \cite{Porteous}. This sharpens \cref{prop:emexclusive}: with $\lG$ as the Lorentz algebra
 one constituent carries no spin one-half at all.
 
@@ -2778,8 +2720,9 @@ $\bE+\bv\times\Btext=\eta_{\rm R}\bj+(\bj\times\Btext)/(ne)-(\nabla\cdot\mathsf 
 \bE\cdot\Btext=\eta_{\rm R}\,\bj\cdot\Btext-\frac{\Btext\cdot(\nabla\cdot\mathsf P_e)}{ne}+\frac{m_e}{ne^2}\,\Btext\cdot\frac{d\bj}{dt} :
 \]
 the flow term and the Hall term drop out, ideal magnetohydrodynamics enforces orthogonality everywhere, and only resistivity, electron
-pressure and electron inertia allow $\bE\cdot\Btext\neq0$. This is the criterion of Schindler, Hesse and Birn for magnetic reconnection,
-a nonvanishing integral of $E_\parallel$ along field lines \cite{SchindlerHesseBirn88}. Where charges are scarce the screening fails: a
+pressure and electron inertia allow $\bE\cdot\Btext\neq0$. This is the criterion of Schindler, Hesse and Birn for global
+reconnection in a localised nonideal region with nonvanishing $\Btext$: a nonvanishing integral of $E_\parallel$ along the field lines through
+that region \cite[Thm~1]{SchindlerHesseBirn88}. Where charges are scarce the screening fails: a
 rotating magnetised neutron star in vacuum induces $\bE\cdot\Btext\neq0$ at its surface, charges drawn from the surface fill the
 magnetosphere until $\bE\cdot\Btext=0$ \cite{GoldreichJulian69}, and the regions left without enough charge keep $\bE\cdot\Btext\neq0$ and
 accelerate particles \cite{RudermanSutherland75}.
@@ -2858,7 +2801,8 @@ $\tfrac12\sin2\vartheta\,|\mathbf b|^2$ for the second.
 vector-valued function of the value of $F$ at a point vanishes, because a non-null field is fixed by a rotation and a boost about a common
 axis that have no common fixed vector, and every tensor power of $(1,0)\oplus(0,1)$ contains only representations $(j_1,j_2)$ with integer
 $j_1,j_2$. A mass term in $\partial_\mu F^{\mu\nu}=j^\nu$ must therefore involve the potential, other fields or derivatives of $F$; no
-function of the two invariants can serve. The Podolsky-type higher-derivative extension introduces an additional massive pole with opposite residue, a ghost \cite{Podolsky42}. A constant
+function of the two invariants can serve. The Podolsky-type higher-derivative extension \cite{Podolsky42} introduces an additional massive mode, whose pole has the opposite residue,
+a ghost \cite{PaisUhlenbeck50}. A constant
 nonlinear background moves the light cone without opening a gap, $\det W(s\omega,s\bk)=s^6\det W(\omega,\bk)$. For $L=\cF+c_1\cF^2+c_2\cG^2$
 and a normalised propagation direction $k$, the two phase velocities are to first order $1-c_i\Theta^{\mu\nu}k_\mu k_\nu$. This Lagrangian is not
 duality invariant in general: its duality defect is $4(c_1-c_2)\cF\cG+4c_1(c_1-2c_2)\cF^2\cG-4c_2^2\cG^3$, which vanishes to first order only
@@ -2875,12 +2819,13 @@ catalyse a fermion mass is a pure magnetic field, which is orthogonal \cite{Gusy
 
 \emph{Topological terms.} In four dimensions the abelian term $\theta\,\bE\cdot\Btext$ is a total derivative and invisible to the field
 equations; a varying $\theta$ makes it a source, as in axion electrodynamics \cite{Wilczek87}, and a constant gradient gives
-birefringence \cite{CarrollFieldJackiw90}. For a timelike gradient both branches remain gapless; for a spacelike gradient $p^\mu$ the dispersion relation
-$(k\cdot k)^2+(k\cdot k)(p\cdot p)-(k\cdot p)^2=0$ gives, at zero wave vector, $\omega=0$ on one branch and $\omega=|\mathbf p|$ on the other. That gap is a
-Lorentz-violating dispersion fixed by an external pseudoscalar, not a Proca mass, and it does not arise without the varying $\theta$. In every known
-mechanism in which a term of this type makes mass, something is
+birefringence \cite{CarrollFieldJackiw90}. The dispersion relation is $(k\cdot k)^2+(k\cdot k)(p\cdot p)-(k\cdot p)^2=0$. For a timelike gradient
+$p^\mu=(m,\mathbf 0)$ it gives $\omega^2=k(k\pm m)$ with $k=|\mathbf k|$: both branches vanish at $k=0$, but one is imaginary for $0<k<m$, a
+runaway \cite{CarrollFieldJackiw90}; for a spacelike gradient $p^\mu$ it gives, at zero wave vector, $\omega=0$ on one branch and $\omega=|\mathbf p|$ on the other. That gap is a
+Lorentz-violating dispersion fixed by an external pseudoscalar, not a Proca mass, and it does not arise without the varying $\theta$. In each of the
+mechanisms below in which a term of this type makes mass, something is
 essential that a single abelian field on a topologically trivial space lacks: the Chern--Simons term in three dimensions \cite{DJT82}, the
-anomaly in the two-dimensional Schwinger model \cite{Schwinger62}, the topological susceptibility of a non-abelian theory with light
+two-dimensional Schwinger model, whose photon acquires the mass $e/\sqrt\pi$ \cite{Schwinger62}, the topological susceptibility of a non-abelian theory with light
 fermions for the $\eta'$ \cite{Witten79eta,Veneziano79}, or a pseudoscalar partner for the axion \cite{Weinberg78,Wilczek78}. The frame field
 of this arena is a single abelian field strength with no fermions and no pseudoscalar partner, so no route from $\bE\cdot\bB$ to mass is
 open within what the arena has built.
@@ -3013,8 +2958,9 @@ preserves $|q|$, the form $z^{\!\top}U^{\!\top}Uz$ vanishes on the cone $q=0$; $
 $O=e^{-i\varphi/2}U$ is unitary and complex orthogonal, hence real.
 \end{proof}
 
-All four parts are inherited Hermitian linear algebra, which makes the word \emph{unitary} literally true of the pointwise energy; part (iv) is
-the stabiliser of $|z\cdot z|$ among unitary maps of the Riemann--Silberstein vector \cite{Silberstein1907,BialynickiBirula13}. Read as a
+All four parts are standard Hermitian linear algebra, which makes the word \emph{unitary} literally true of the pointwise energy; part (iv),
+the stabiliser of $|z\cdot z|$ among unitary maps, is verified here, and the Riemann--Silberstein vector with its Hermitian norm is
+\cite{Silberstein1907,BialynickiBirula13}. Read as a
 statement about the rest energy, (iv) says exactly in which sense $E_0$ reduces a symmetry: $U(3)$ is reduced to $U(1)\cdot O(3)$, and the
 five-dimensional orbit $U(3)/U(1)\cdot O(3)$ parametrises the real structures $z\mapsto\bar z$ up to phase, of which the arena has chosen one
 (\cref{en:parity}). But $U(3)$ is a symmetry of the pointwise form $E_6$ only. It is not a symmetry of Maxwell's equations on the frame,
@@ -3105,7 +3051,7 @@ $z=(r,0,0)$, where $\Theta^\mu{}_\nu=\tfrac{r^2}2\operatorname{diag}(1,1,-1,-1)$
 directed is the dominant energy condition of the Maxwell field \cite{HawkingEllis73}.
 \end{proof}
 
-This is inherited \cite{Rainich1925,Synge56}. The rest energy of a field point is the Lorentz scalar of the tensor whose $00$ component is the
+This is inherited \cite{Rainich1925,Synge56}, \cite[pp.~329--330]{PenroseRindler84}. The rest energy of a field point is the Lorentz scalar of the tensor whose $00$ component is the
 undivided energy; but each observer $t$ sees a different density $j_t$, all of Lorentz length $E_0$, and no single four-vector carries the
 energy and momentum of a field point.
 
@@ -3201,9 +3147,9 @@ $\mathbf n\times\mathbf n_2=-\mathbf n_1$, so $\mathbf n\times z=-iz$, $(L_{\mat
 (iii) is the classical computation of the little groups of a timelike and a null vector.
 \end{proof}
 
-The theorem is inherited: (iii) is Wigner's classification \cite{Wigner39,WeinbergQFT}, and (i)--(ii) are the classical stabilisers of a
-bivector and the identity of helicity and duality on null fields \cite{PenroseRindler84,Calkin65}, which on the frame are \cref{thm:axis} (the
-axis of a null field) and \cref{ex:Gcharge} (the $G$-charge is the helicity). It separates two notions that the word \emph{mass} runs together.
+The theorem is inherited: (iii) is Wigner's classification \cite{Wigner39}, \cite[\S2.5]{WeinbergQFT}, and (i)--(ii) rest on the classical bivector and
+null-field structure \cite[\S\S3.2, 3.4, 5.2]{PenroseRindler84}, \cite{Calkin65}; the stabiliser dimensions are computed on the frame in
+\cref{thm:axis} (the axis of a null field) and \cref{ex:Gcharge} (the $G$-charge is the helicity). It separates two notions that the word \emph{mass} runs together.
 The little group of a momentum is three-dimensional with or without mass, and the stabiliser of a field point is two-dimensional with or without
 $q$. A mass changes the type of a Lorentz stabiliser, never its dimension, and breaks no Lorentz generator, since $q$ and the square of a momentum
 are invariants. What a nonzero $q$ removes is the duality generator: a null field point is invariant under duality up to a rotation about its

@@ -27,7 +27,8 @@ complex structure and recovers one nappe of a light cone from twisted squares of
 $SO(3,3)$-invariant adjoint scalar order parameter selects that choice cleanly (\cref{sec:typesel}); and derives the surplus-time constraints from a
 gauge symmetry of the worldline that is chosen, not derived (\cref{sec:constraints}). \Cref{sec:tau} then analyses the clock reduction of
 \cref{assum:clockred}, the two parameters called $\tau$ in this manuscript, and what the reduction keeps and removes; \cref{sec:universaltau} states
-the universal-evolution hypothesis as an open hypothesis, with the ingredients a proposal would need. \Cref{sec:causalverdict} collects the
+the universal-evolution hypothesis as an open hypothesis, with the ingredients a proposal would need. \Cref{sec:radial-time} examines, as
+an exploratory alternative, a radial reading of the temporal triple in which no clock is selected. \Cref{sec:causalverdict} collects the
 outcome. The chapter uses the clock and the interior four-plane of \cref{ch:ch02_lorentz} and the normal-plane model of \cref{ch:ch11_curvature};
 the compatibility chapter (\cref{ch:ch13_compatibility}) uses its verdicts in the spacetime chain.
 
@@ -67,13 +68,13 @@ For the action $S_6=\tfrac12\int d^6X\,(\eta^{AB}\partial_A\phi\,\partial_B\phi-
 \item for $q^2>|\bk|^2+m^2$ the growth rate is $\gamma=\sqrt{q^2-|\bk|^2-m^2}$, and $(1+q^2)^{-s/2}e^\gamma\to\infty$ for every $s$. Plane waves are not of finite
 norm on the noncompact Cauchy surface, so the argument is applied to wave packets concentrated at large surplus momentum, or to plane waves in a
 periodic box: data small in any Sobolev norm produce arbitrarily large solutions at $t=1$, so the Cauchy problem with respect to $t$ is ill-posed in
-the sense of Hadamard \cite{Hadamard23};
+the sense of Hadamard \cite{Hadamard23}, see also \cite[Thm~2.2]{CraigWeinstein09};
 \item the canonical energy density $\tfrac12(\pi^2-\phi_u^2-\phi_v^2+|\nabla_{\mathbf x}\phi|^2+m^2\phi^2)$ averages to $\tfrac14a^2(m^2-q^2)$ on $\phi=a\sin qu$ in a
 periodic box in $u$, and approximately so on wave packets concentrated near such a mode: the energy is unbounded below.
 \end{enumerate}
 \end{proposition}
 
-\noindent Executable check: c2-1 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{c2-1; exact}
 
 \begin{figure}[t]
 \centering
@@ -101,7 +102,7 @@ The timelike set $\{\eta(X,X)>0\}$ of $\R^{p,q}$ is connected for $p\ge2$: the p
 does it split into a past and a future component.
 \end{proposition}
 
-\noindent Executable check: c2-2 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{c2-2; exact}
 
 The split metric therefore supplies no canonical future cone invariant under the identity component $SO^+(3,3)$: a cone, or a causal order, can be
 introduced only by additional data. Anything called a light cone with a future has to come from such data, here a reduction to a single time. The arena already contains such a reduction, as an input. For the geodesic test particle of \cref{prop:constraints}, $H=\tfrac12(h^{\mu\nu}k_\mu k_\nu+p_u^2+p_v^2)$
@@ -120,7 +121,7 @@ Every mode with $|n|>mR$ is a tachyon, and there are infinitely many: for $mR=3$
 Compactification, the usual cure for extra space dimensions, is no cure for extra times.
 \end{example}
 
-\noindent Executable check: c2-3, c2-4 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{c2-3, c2-4; exact}
 
 An ultrahyperbolic problem can be made well posed by a nonlocal constraint on the data \cite{CraigWeinstein09}, and the dimensionality of spacetime has been
 argued from such considerations \cite{Tegmark97}. The constraints of the arena, $\partial_u\phi=\partial_v\phi=0$, are local and stronger: they keep only the zero modes,
@@ -160,7 +161,7 @@ signature of $N^\perp$ is the complement of that of $N$ in $(3,3)$. (iii) holds 
 $SO(3,3)$-image of a coordinate plane of the same signature, by Witt's theorem; the centraliser of $C_0$ is computed directly.
 \end{proof}
 
-\noindent Executable check: c1-1, c1-12 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{c1-1, c1-12; exact}
 
 For coordinate planes $C$ is moreover antisymmetric on $S$ when $C^2=-\id$, an orthogonal complex structure; for tilted planes it is not. Orthogonality refers to the
 Euclidean structure of $S$, which singles out the temporal triple, while $C^2=-\id$ is invariant. The distinction will matter.
@@ -184,7 +185,7 @@ $C^2=+\id$, no component is definite, and $v_C$ fills the null vectors of a $(2,
 \end{enumerate}
 \end{theorem}
 
-\noindent Executable check: c1-2, c1-3 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{c1-2, c1-3; exact}
 
 \begin{figure}[t]
 \centering
@@ -243,7 +244,7 @@ square is not null at random spinors of $S^+$.
 \end{enumerate}
 \end{theorem}
 
-\noindent Executable check: c1-4, c1-5 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{c1-4, c1-5; exact}
 
 The identification of the selector with $J$ survives at three constituents, but the covariant construction of the cone from spinors is a feature of dimension six. At
 $n=3$ the cone of $E$ is recovered by the Dirac current $j_\mu=\psi^{\!\top}\gamma^0\gamma_\mu\psi$, which is future causal, being a sum of one-constituent currents, and
@@ -274,7 +275,7 @@ $(4,0,4)$ and $(y-1)^2(y+1)^2$. The positive and the negative planes induce oppo
 invariants.
 \end{proposition}
 
-\noindent Executable check: c1-6 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{c1-6; exact}
 
 So no invariant polynomial can prefer $(1,3)$ to $(3,1)$. Smooth invariant functions can separate the two orientations, since the orbits
 are distinct; the stronger obstruction is the orbit closure of \cref{thm:flat}(i). The two are exchanged by the anti-isometries $\cK$ and $G$ and correspond to the two sign conventions for a
@@ -304,7 +305,7 @@ when $(t_2,t_3,t_4)=(-4,0,4)$, which fixes the characteristic polynomial by Newt
 proportional, so the Hessian has rank one.
 \end{proof}
 
-\noindent Executable check: c1-7, c1-8 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{c1-7, c1-8; exact}
 
 \begin{figure}[t]
 \centering
@@ -345,7 +346,7 @@ At best the fluctuations about $J$ are one massive radial mode, eight Goldstone 
 non-Goldstone flat directions, whose vanishing masses are enforced by invariance and stability (ii), not by a broken symmetry.
 \end{theorem}
 
-\noindent Executable check: c1-9 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{c1-9; exact}
 
 \begin{proposition}[Kinetic terms]
 \label{prop:kineticB}
@@ -356,7 +357,7 @@ directions are three of each. Whatever the overall sign, at least six directions
 signature $(6,2)$.
 \end{proposition}
 
-\noindent Executable check: c1-10 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{c1-10; exact}
 
 In covariant terms the Goldstone directions form a charged four-vector and the $\so{1,3}$ directions a two-form, and healthy vectors and two-forms owe their positivity to a
 gauge symmetry that removes the wrong-sign components; a scalar order parameter has none. This is \cref{thm:ghost} again, in a new setting. There is a positive
@@ -374,7 +375,7 @@ clock line plus the spatial triple, and $J=\gamma^0\omega_T$. The Hessian at $J$
 with positive kinetic energy. But the boosts $e_1e_4,e_1e_5,e_1e_6$ of the selected spacetime are not symmetries of this sector.
 \end{proposition}
 
-\noindent Executable check: c1-11 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{c1-11; exact}
 
 The requirement was a clean selection of the Lorentzian type over an open set of couplings, with every mode healthy and accounted for. An unconstrained $SO(3,3)$-invariant adjoint scalar
 order parameter cannot deliver it: below degree eight it does not isolate the type; at every degree the minimum is degenerate with Lorentz-violating configurations and has
@@ -407,7 +408,7 @@ normal-plane modes dynamical, it is not established here. In Dirac quantisation 
 the potential $A$ drops out.
 \end{theorem}
 
-\noindent Executable check: c2-5, c2-6, c2-7 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{c2-5, c2-6, c2-7; exact}
 
 First-class constraints that remove surplus time directions by generating a worldline gauge symmetry are also the mechanism of two-time physics,
 where a local $Sp(2,\R)$ acts on position and momentum in signature $(d,2)$ \cite{BarsDelidumanAndreev98}; the comparison, and where it ends, is
@@ -420,7 +421,7 @@ $p_0^2=|\mathbf p|^2+m^2-p_r^2$: the radial surplus momentum keeps the unstable 
 $\omega^2=|\bk|^2+m^2-q^2$.
 \end{proposition}
 
-\noindent Executable check: c2-9 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{c2-9; exact}
 
 The symmetry that removes the instability is therefore the full group of local translations along the normal plane, not its rotation subgroup.
 
@@ -432,7 +433,8 @@ $u,v$, and they are not normalisable functions on $\R^{3,3}$, on which constants
 Klein--Gordon inner product, and on its bosonic Fock space the energy is bounded below, the evolution is unitary, and $[\phi(x),\phi(y)]=0$ at
 spacelike separation for the cone of $h$ \cite{WeinbergQFT}. For a globally hyperbolic curved $h$ the algebraic Klein--Gordon construction gives
 microcausality from the support of the advanced-minus-retarded propagator; a preferred positive-frequency ground state and a unitary
-implementation in a chosen Fock representation need further assumptions \cite{FewsterVerch12}. In the free flat product the zero modes $\psi$ and the surplus modes $\chi$ do not
+implementation in a chosen Fock representation need further assumptions \cite{Wald94}; see also \cite{FewsterVerch12}.
+ In the free flat product the zero modes $\psi$ and the surplus modes $\chi$ do not
 mix, since translation invariance along the normal plane makes the mixed kernel $K_{\psi\chi}$ vanish, so the Schur complement is trivial and $K_{\rm eff}=K_{\psi\psi}$;
 the rotating normal metric with a general $A$ is not translation invariant, and there the reduced operator itself is needed; the content is not in
 the kernel but in whether $\chi$ is physical, and under the gauge principle it is not. The causal cone is that of $h$, the metric of the selected four-plane: it is inherited
@@ -451,7 +453,7 @@ translations or its rotation, therefore gravitates with the wrong sign, and by \
 zero-normal-momentum sector. The theorem concerns normal vectors obtained by this Einstein--Hilbert and Kaluza--Klein route.
 \end{theorem}
 
-\noindent Executable check: g2-7 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{g2-7; exact}
 
 The failure condition ``ghosts or negative spectral weights'' is therefore met by the normal-plane vectors, and the photon cannot come from them. If the Maxwell field
 emerges, it must come from elsewhere: from the univectorial potential of the interior reading, or from the field-strength reading $\R^{3,3}=\Lambda^2\R^{1,3}$, where the
@@ -506,7 +508,7 @@ $k_\mu=p_\mu-A_\mu\ell$ and $\ell=vp_u-up_v$, Hamilton's equation for $x^\mu$ is
 $h_{\mu\nu}\dot x^\mu\dot x^\nu=N^2h^{\mu\nu}p_\mu p_\nu=N^2m^2$, so $d\tau_h=|N|m\,d\tau$.
 \end{proof}
 
-\noindent Executable check: c2-8 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{c2-8; exact}
 
 This is the standard reparametrisation invariance of a relativistic worldline \cite{HenneauxTeitelboim92}, written for the reduced arena. It
 says what $\tau$ is and what it is not: a label of points on a worldline, fixed only by a gauge choice, whose physical content is the proper
@@ -589,6 +591,272 @@ $SO(3,3)$-invariant second-order operator such as $\Box_\eta$ is not, since its 
 \end{enumerate}
 Until a mechanism meeting these requirements is exhibited, the hypothesis remains open.
 
+% Section 12.7 (added in version 1.0.2; exploratory). Checks: rt1--rt7 in verification/ch12_causality.
+\section{Temporal isotropy: a radial time on the temporal triple}
+\label{sec:radial-time}
+
+Assumption~\ref{assum:clockred} selects a clock $\hat n$, a Cartesian direction of $V^+$, and the
+preceding sections ask what could select it. This section examines a different orientation of
+the arena, in which no direction of $V^+$ is selected. It is exploratory, and it replaces
+Assumption~\ref{assum:clockred} nowhere else in the manuscript.
+
+The present is the origin $t=0$ of $V^+$. The time read by a clock is the radius $s=|t|$, and a
+point $t=s\hat t$ of $V^+$ has one elapsed time $s\ge 0$ and a direction $\hat t$ on the clock
+sphere of Definition~\ref{r2:def:config}. Temporal isotropy is invariance under the
+rotations $SO(3)_+$ of the temporal triple, and for spinor fields under their lift. The field
+equation is that of Proposition~\ref{prop:toy},
+$(\Delta_t-\Delta_x+M^2)\,u=0$. Throughout, the three temporal directions are read as one
+radial time and a sphere of directions, not as three coordinates of which one is chosen.
+
+\subsection{Scalars}
+
+\begin{proposition}[Radial reduction]\label{prop:radial-reduction}
+\begin{enumerate}[label=(\roman*),leftmargin=2.2em]
+\item For $n$ temporal directions,
+  \[
+  u=s^{-(n-1)/2}w(s,x)\quad\Longrightarrow\quad\Delta_t u=s^{-(n-1)/2}\Bigl[\partial_s^2w-\tfrac{(n-1)(n-3)}{4s^2}\,w\Bigr];
+  \]
+  the last term vanishes exactly for $n=1$ and $n=3$.
+\item At $n=3$ an isotropic $u=w/s$ solves $(\Delta_t-\Delta_x+M^2)u=0$ if and only if
+  $(\partial_s^2-\Delta_x+M^2)w=0$: the $3+1$ Klein--Gordon equation in $(s,x)$, with the
+  six-dimensional mass.
+\item $u$ is regular at $s=0$ if and only if $w(0,x)=0$, and then $u(0,x)=\partial_sw(0,x)$.
+  A solution with $w(0,x)=g(x)\neq 0$ behaves as $g/s$ and solves the equation with the source
+  $-4\pi\,g(x)\,\delta^3(t)$ on the present.
+\item On isotropic fields the action $\tfrac12\int(|\nabla_tu|^2-|\nabla_xu|^2-M^2u^2)\,d^3t\,d^3x$
+  equals $4\pi\cdot\tfrac12\int\bigl((\partial_sw)^2-|\nabla_xw|^2-M^2w^2\bigr)\,ds\,d^3x$ up to the
+  boundary term $[w^2/s]_{s=0}$, which vanishes for regular solutions.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) For a radial function $\Delta_t f=f''+\tfrac{n-1}{s}f'$; with $f=s^{-a}w$ and $2a=n-1$ the
+first-derivative terms cancel and the coefficient of $w/s^2$ is $a(1-a)=-\tfrac{(n-1)(n-3)}{4}$.
+(ii) is (i) at $n=3$. (iii) $\Delta_t(1/s)=-4\pi\delta^3(t)$. (iv) $s^2(\partial_s u)^2
+=(\partial_sw)^2-\partial_s(w^2/s)$, $s^2|\nabla_xu|^2=|\nabla_xw|^2$, and $d^3t=4\pi s^2ds$ on
+isotropic integrands.
+\end{proof}
+
+Items (i)--(iii) are the classical radial reduction, applied to the temporal triple (fixed); the
+kinetic sign in (iv) is the healthy one (fixed). Regular solutions carry one free function, not
+two: the other half of the $3+1$ Cauchy data is a source on the present.
+\checks{rt1-1, rt5-24, rt5-25; exact}
+
+\begin{proposition}[The present and the light cone]\label{prop:radial-light-cone}
+Let $M=0$.
+\begin{enumerate}[label=(\roman*),leftmargin=2.2em]
+\item The regular isotropic solution with $u(0,x)=f(x)$ is the spherical mean
+  $u(t,x)=\mathcal M_{|t|}[f](x)$, the average of $f$ over the sphere of radius $|t|$ about $x$.
+  Its value at elapsed time $s$ is built from the data on that sphere, over all directions.
+\item Every solution of $\Delta_tu=\Delta_xu$ satisfies, for every centre $(t_0,x_0)$ and radius
+  $R$: the mean of $u(t,x_0)$ over $|t-t_0|=R$ equals the mean of $u(t_0,x)$ over $|x-x_0|=R$.
+\item Both statements fail for $M\neq0$. The regular solution then draws on the whole ball of
+  radius $s$, and for $u=\cos(\omega t_1)\cos(kx_1)$ with $\omega^2=k^2+M^2$ the two means in
+  (ii) are $\sin(\omega R)/(\omega R)$ and $\sin(kR)/(kR)$.
+\end{enumerate}
+\end{proposition}
+
+Items (i) and (ii) are inherited: Darboux's equation and Kirchhoff's formula for (i)
+\cite[Ch.~VI]{CourantHilbert62}, and \'Asgeirsson's mean-value theorem for (ii) \cite{Asgeirsson37,John38}. Item (iii) is the
+absence of Huygens' principle for a massive field, together with an explicit mode (fixed). In
+the massless isotropic sector, therefore, the $3+1$ light cone is recovered: what the observer
+meets after time $s$ is what lies now at distance $s$, and no four-plane is selected to obtain it.
+\checks{rt1-2 (exact); rt2-2, rt2-3, rt2-4, rt2-5, rt5-26 (numerical)}
+
+\begin{proposition}[Angular modes]\label{prop:radial-modes}
+For every $\ell$, $u=j_\ell(\omega s)\,Y_{\ell m}(\hat t)\,e^{ik\cdot x}$ with
+$\omega^2=k^2+M^2$ solves $(\Delta_t-\Delta_x+M^2)u=0$, and $|j_\ell|\le1$. However:
+\begin{enumerate}[label=(\roman*),leftmargin=2.2em]
+\item the regular mode grows between two spheres roughly as $(s_1/s_0)^\ell$, so evolution
+  from data on a sphere is unstable in $\ell$;
+\item $u=\cos(k\cdot x)\sin(q\cdot t)$ with $|q|=|k|$ vanishes on the whole plane $t=0$ and is
+  not zero: the present determines the isotropic part of a solution, not the solution.
+\end{enumerate}
+\end{proposition}
+
+With a Cartesian clock a surplus momentum $q$ gives $\omega^2=k^2+M^2-q^2$ and exponential growth
+(Proposition~\ref{prop:toy}); in the radial reading the corresponding quantity is the
+angular momentum $\ell$ on the clock sphere, and every mode is bounded. Outside the isotropic
+sector the equation is well behaved only on bounded solutions, which is the nonlocal constraint of
+\cite{CraigWeinstein09} in another form. The modes are fixed; (i) and (ii) are arguments.
+\checks{rt2-1, rt2-6; numerical, $\ell\le4$}
+
+\begin{proposition}[No invariant cone]\label{prop:radial-no-cone}
+\begin{enumerate}[label=(\roman*),leftmargin=2.2em]
+\item No closed, pointed, convex cone of $\mathbb R^{3,3}$ other than $\{0\}$ is invariant under
+  $SO(3)_+\times SO(3)_-$, nor under the diagonal rotations.
+\item The centraliser of $\mathfrak{so}(3)_+$ in $\mathfrak{so}(3,3)$ is $\mathfrak{so}(3)_-$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) A linear functional positive on the cone minus the origin stays positive on the average of a
+nonzero cone vector over the compact group, so that average is a nonzero fixed vector; neither
+group fixes one. (ii) is a computation on the fifteen bivectors.
+\end{proof}
+
+The order past--present--future of this section is therefore not a cone order. It comes from the
+function $s$, which singles out the present and is not translation invariant (obstructed as a
+cone order). By (ii) the boosts that leave the reduced equation invariant, which mix $s$ and $x$,
+are not elements of $\mathfrak{so}(3,3)$: they change $|t|$ and keep $\hat t$, acting nonlinearly
+on $V^+$. The Lorentz symmetry of the reduced theory is emergent, not the algebra of
+\cref{ch:ch02_lorentz}. Regular solutions are odd in $s$, which such a boost does not preserve, so the present
+is a preferred frame unless sources are included.
+\checks{rt3-4, rt3-5; exact}
+
+\paragraph{Effect on the obstructions of this chapter (argument).}
+\begin{center}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.42\textwidth}>{\raggedright\arraybackslash}p{0.5\textwidth}@{}}
+\toprule
+obstruction & in the radial reading\\
+\midrule
+Proposition~\ref{prop:orient}: the timelike set is connected, so there is no past and future & bypassed: the time function is $s=|t|$, and the past is not a region of $V^+$\\
+Proposition~\ref{prop:toy}: ill-posed, tachyonic band, energy unbounded below & absent in the isotropic sector; outside it, confined to high $\ell$ (Proposition~\ref{prop:radial-modes})\\
+Proposition~\ref{prop:isometryonly}: gauging the rotation of the surplus plane is not enough & for scalars, imposing the full $SO(3)_+$ removes every surplus mode\\
+Theorems~\ref{thm:selector}--\ref{thm:flat}: no adjoint scalar selects the four-plane & not needed: at the future point $s\hat t$ the four-plane is $\mathbb R\hat t\oplus V^-$\\
+Theorem~\ref{thm:wlgauge}: a translation gauge symmetry chosen by hand & replaced by a compact isotropy group with a geometric meaning, still imposed\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Spinors at one constituent}
+
+\begin{proposition}[No isotropic spinor at one constituent]\label{prop:radial-spinor-n1}
+\begin{enumerate}[label=(\roman*),leftmargin=2.2em]
+\item Under the lift of $\mathfrak{so}(3)_+$ every element of $S$ has spin $\tfrac12$:
+  $-\sum_k\bigl(\tfrac12e_ie_j\bigr)^2=\tfrac34$ on $S$.
+\item The commutant of that lift in $\operatorname{End}_{\mathbb R}(S)$ has dimension $16$, and
+  the only elements commuting with all six generators are the scalars. No internal operator
+  therefore commutes with the Dirac operator and compensates a temporal rotation.
+\item On the lowest sector $\psi=A/s+\hat t\,B/s$, with $A,B$ spinor-valued functions of
+  $(s,x)$, $D\psi=0$ is equivalent to
+  $(\partial_s-\tfrac1s)A=D_xB$ and $(\partial_s+\tfrac1s)B=-D_xA$, $D_x=\sum_ie_{3+i}\partial_{x_i}$.
+  For one spatial Fourier mode, $D_x^2\alpha=k^2\alpha$, a solution is
+  $\psi=k\,j_0(ks)\,\alpha-j_1(ks)\,\hat t\,D_x\alpha$.
+\item No common rescaling $\psi=s^{-a}(A+\hat t B)$ removes both terms $\pm1/s$. The solution in
+  (iii) differs from the clock-$\hat n$ Dirac solution at relative order $|\sin(ks)/(ks)|$.
+\end{enumerate}
+\end{proposition}
+
+The terms $\pm1/s$ are the $\kappa=\pm1$ terms of a three-dimensional radial Dirac operator. They
+are not removable, but they act only within a few periods of the present: their relative size is
+the wavelength divided by the elapsed time. Items (i)--(iv) are fixed; (iii) is checked by finite
+differences.
+\checks{rt3-6, rt5-4, rt5-5, rt3-1, rt3-2, rt3-3, rt5-3 (exact); rt5-2 (numerical)}
+
+\subsection{Locking temporal rotations to weak isospin}
+
+At three constituents write $u_k=-\tfrac12e^{(1)}_ie^{(1)}_j$ for cyclic $(i,j,k)$, so that
+$[u_1,u_2]=u_3$; these are the rotations of the temporal triple of constituent one, and
+$u_1=-\tfrac12q_A$ rotates about the clock $e^{(1)}_1$. Let $t^L_k$ be the weak generators of
+Theorem~\ref{thm:PSalg}, built on the temporal directions of constituents two and
+three, and set $G_k=u_k+t^L_k$.
+
+\begin{theorem}[Locking]\label{thm:radial-locking}
+\begin{enumerate}[label=(\roman*),leftmargin=2.2em]
+\item The $t^L_k$ commute with $E_1,\dots,E_6$, hence with the six-dimensional Dirac operator of
+  constituent one, with $P_*$ and with the $u_k$.
+\item $u_1$ commutes with $P_*$, and $u_2$, $u_3$ do not. Hence
+  $P_*(\hat t):=\mathcal U(R)\,P_*\,\mathcal U(R)^{-1}$, with $Re_1=\hat t$, is well defined:
+  the chiral block turns with the clock.
+\item $\ker u_1\cap\operatorname{im}P_*=0$. The kernel
+  $V_0:=\ker(u_1+t^L_1)\cap\operatorname{im}P_*$ has real dimension $16$ and lies in $P_L$; with
+  $t^R_k$ in place of $t^L_k$ the kernel has dimension $16$ and lies in $P_R$.
+\item On $\operatorname{im}P_*$, $q_A=J$. Locking $u_1$ to $T^3_L$, every element of the kernel
+  has $-J\,T^3_L=+\tfrac12$: the upper members of the left doublets, $u_L$ in three colours and
+  $\nu_L$, four internal Weyl components.
+\end{enumerate}
+\end{theorem}
+
+The theorem is fixed, computed exactly on the $512$-dimensional module after reproducing
+Theorems~\ref{thm:PS} and~\ref{thm:PSalg} in the same code. Without
+locking, temporal isotropy empties the chiral block; with locking it leaves exactly one chirality
+and one member of each doublet. Which member is a choice of the locking map, the conjugate choice
+giving the lower ones. On the whole module the constant spinors invariant under all three $G_k$
+form a space of dimension $64$.
+\checks{rt5-6 to rt5-23; exact}
+
+\begin{theorem}[Dynamics of the locked sector]\label{thm:radial-dynamics}
+Let $\psi(t,x)\in\operatorname{im}P_*(\hat t)$ be invariant under the locked rotation,
+$\psi(Rt,x)=\mathcal U(R)\psi(t,x)$, and satisfy the block equation
+$P_*(\hat t)\,\hat t\,D\psi=0$, the Euler--Lagrange equation of the block Lagrangian with
+$\gamma^0$ replaced by the clock $\hat t$ and $D=\sum_{a=1}^6E_a\partial_a$. Write
+$\psi_0(s,x)=\psi(se_1,x)\in V_0$.
+\begin{enumerate}[label=(\roman*),leftmargin=2.2em]
+\item On the ray, $s\partial_{t_2}\psi=G_3\psi_0$ and $s\partial_{t_3}\psi=-G_2\psi_0$, and the
+  block equation reduces to
+  $\partial_s\psi_0+B^i\partial_i\psi_0+\tfrac1s A\psi_0=0$ with $B^i=P_*E_1E_{3+i}$ and
+  $A=P_*E_1(E_2G_3-E_3G_2)$; both preserve $V_0$.
+\item On $V_0$, $B^iB^j+B^jB^i=2\delta^{ij}$ and $A=1$. Hence $\psi_0=\varphi/s$ with
+  $\partial_s\varphi+B^i\partial_i\varphi=0$: a free massless $3+1$ Weyl field in $(s,x)$.
+\item The unprojected operator leaves the turning block. $E_1,E_4,E_5,E_6$ map $V_0$ into
+  $\operatorname{im}P_*'$, $P_*'=E_1P_*E_1$, but $(1-P_*')(E_2G_3-E_3G_2)$ is injective on $V_0$,
+  so $D\psi=0$ has no nonzero locked solution in the block.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(i) follows from the locked invariance, since $G_3$ and $-G_2$ generate the rotations taking $e_1$
+towards $e_2$ and $e_3$. The block equation commutes with the locked rotation, so its value on the
+ray lies in $\ker G_1\cap\operatorname{im}P_*'=E_1V_0$, and multiplication by $E_1$ gives the
+reduced equation on $V_0$. (ii) and (iii) are exact computations on $V_0$.
+\end{proof}
+
+The theorem is fixed. Item (i) was also checked off the ray by finite differences, to a relative
+error of $7\cdot10^{-11}$, and an explicit Weyl wave $\varphi$ satisfies the block equation off
+the ray to $10^{-9}$. The $1/s$ in $\psi_0=\varphi/s$ is the Jacobian of the clock sphere, as for
+the scalar $w/s$; the $\kappa$ terms of Proposition~\ref{prop:radial-spinor-n1} are absent. The
+locked sector is consistent only as a projected field, which is how block matter is defined in
+\cref{ch:ch06_chiral}; the leak in (iii) is the gradient of the turning projector, of relative size $1/(ks)$,
+and if $P_*$ is a dynamical field (\cref{ch:ch08_photon}) it is the coupling of the locked matter to it.
+\checks{rt6-1 to rt6-10, rt6-13 (exact); rt6-11, rt6-12 (numerical)}
+
+\begin{remark}[A temporal spin from isospin]\label{rem:radial-spin-isospin}
+In the monopole problems of Jackiw and Rebbi \cite{JackiwRebbi76} and of Hasenfratz and 't~Hooft \cite{HasenfratzTHooft76},
+spatial rotations become a symmetry only when combined with isospin, in the background of a
+hedgehog, and the states with $J+T=0$ feel no centrifugal term. Here the turning block
+$P_*(\hat t)$ plays the hedgehog, the clock $\hat t$ plays $\hat r$, and $A=1$ is the absence of
+the centrifugal term (interpretive). The selection resembles an electroweak orientation, a
+direction in isospin tied to the direction of time, but it produces no mass, hypercharge or
+electric charge; the residual generator $-\tfrac12J+T^L$ is not $Q$.
+\end{remark}
+
+\begin{remark}[What the radial reading does not do]\label{rem:radial-limits}
+\begin{enumerate}[label=(\alph*),leftmargin=2.2em]
+\item \emph{One quarter of a family.} The locked sector contains one chirality and one member of
+  each doublet. A Dirac mass needs the other chirality, so there is none inside the locked sector
+  (obstructed). If physical matter had to be temporally isotropic, $e_L$, $d_L$ and every
+  right-handed state would be excluded, against observation. The other states must carry temporal
+  angular momentum, where the $\kappa$ terms of Proposition~\ref{prop:radial-spinor-n1} return
+  (open).
+\item \emph{Imposed, not derived.} The locking, like Assumption~\ref{assum:clockred}, is a choice;
+  whether a field whose vacuum is the turning block can supply it is open.
+\item \emph{Whose present.} The origin of $V^+$ is distinguished, and time translation is not a
+  symmetry outside $\ell=0$. Either each observer has an origin, and descriptions with different
+  origins must be related, or the origin is one event and the $1/s$ terms are cosmological (open).
+\item \emph{Interactions.} By symmetric criticality the isotropic scalar sector survives every
+  $SO(3)_+$-invariant interaction; the spinor sectors are not covered by that argument.
+\item \emph{The frame of \cref{ch:ch04_rigidbody}.} The binding root $G$ commutes with a rotation $\mathrm{diag}(A,B)$
+  of $V^+\oplus V^-$ only when $A=B$ (Remark~\ref{rem:G-not-isotropic}): the interior frame
+  dynamics is not temporally isotropic, and is compatible only with temporal rotations locked to
+  the matching spatial ones.
+\end{enumerate}
+\end{remark}
+
+\paragraph{Related work.}
+The reduction uses classical results: the radial reduction, Darboux's equation and Kirchhoff's
+formula \cite[Ch.~VI]{CourantHilbert62}, and \'Asgeirsson's theorem with John's converse \cite{Asgeirsson37,John38}; well-posedness
+with several times is the subject of \cite{CraigWeinstein09}. That a time--time bivector can act as the
+complex unit or as the charge has precedents, in signature $(3,3)$ \cite{Carroll04} and with one extra
+time \cite{ArcodiaBellini19}. Physical time as the magnitude of a temporal three-vector, with the direction of
+time on a two-sphere, is proposed by Oliveira \cite{Oliveira26}. There the direction is a unit-quaternion
+field transported along worldlines, and causal order is that of a projected four-dimensional
+sector. What this section adds is the isotropic reading: the reduction of the six-dimensional
+equation by $u=w/s$ and spherical means, the spinor obstruction at one constituent, and the
+locking to weak isospin with its dynamics. Three-dimensional time with a temporal sphere also
+appears in \cite{Chen05}, where the clock remains a Cartesian axis. We have not found temporal
+rotations locked to weak isospin in the literature we searched.
+
 \section{What the causal analysis establishes}
 \label{sec:causalverdict}
 
@@ -619,6 +887,10 @@ universal $\tau_U$ & prior art (Horwitz--Piron); no mechanism in this arena; req
 \caption{The causal analysis against the failure conditions fixed in advance (\cref{sec:baseline,sec:selector,sec:typesel,sec:constraints,sec:tau,sec:universaltau}).}
 \label{tab:causal}
 \end{table}
+
+\Cref{sec:radial-time} (exploratory): a radial time recovers the $3+1$ light cone for massless isotropic fields without selecting a
+four-plane; locked to weak isospin, one chirality and one member of each doublet propagate as free Weyl fermions; the rest of a family needs
+temporal angular momentum.
 
 Weak emergence holds for scalar matter, conditionally on a gauge principle, local translations along the normal plane, that is consistent but chosen rather than derived.
 Strong emergence through an unconstrained $SO(3,3)$-invariant adjoint scalar order parameter is excluded; whether the quantum dynamics of the

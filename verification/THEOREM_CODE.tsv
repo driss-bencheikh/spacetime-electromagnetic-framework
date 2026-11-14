@@ -9,7 +9,7 @@ prop:6plus8plus1	01_clifford_geometry	proposition	yes				proof in text
 r3:prop:octants	01_clifford_geometry	proposition	yes	r3-1 r3-2 r3-3			exact	r3_octants.py
 r3:prop:octgroup	01_clifford_geometry	proposition	yes	r3-4 r3-5			exact	r3_octants.py
 r3:prop:clock	01_clifford_geometry	proposition	yes	r3-6			exact	r3_octants.py
-r3:prop:fock	01_clifford_geometry	proposition	yes				proof in text	
+r3:prop:fock	01_clifford_geometry	proposition	yes	r3-7			exact	r3_octants.py
 r3:prop:gl3	01_clifford_geometry	proposition	yes	r3-8			exact	r3_octants.py
 thm:ghost	01_clifford_geometry	theorem	yes				proof in text	
 prop:KC	02_lorentz_structures	proposition	no		a1-3		exact	a1_audit_clifford_lorentz.py
@@ -20,7 +20,7 @@ prop:clock	02_lorentz_structures	proposition	no		a1-5		exact	a1_audit_clifford_l
 thm:spectrumBC	02_lorentz_structures	theorem	yes		a1-6	r3-6	exact	a1_audit_clifford_lorentz.py r3_octants.py
 cor:rankclock	02_lorentz_structures	corollary	no		a1-6		exact	a1_audit_clifford_lorentz.py
 ex:blindclock	02_lorentz_structures	example	no		a1-6		exact	a1_audit_clifford_lorentz.py
-r2:prop:planes	02_lorentz_structures	proposition	yes	r2-1a r2-1b			exact	r2_fourmomentum.py
+r2:prop:planes	02_lorentz_structures	proposition	yes	r2-1a r2-1b r2-5a			exact	r2_fourmomentum.py
 r2:prop:cov	02_lorentz_structures	proposition	yes	r2-2a r2-2b r2-2c			exact	r2_fourmomentum.py
 r2:prop:J	02_lorentz_structures	proposition	yes	r2-3a r2-3b r2-3c r2-3d			exact	r2_fourmomentum.py
 r2:thm:i	02_lorentz_structures	theorem	yes	r2-4a r2-4c r2-4d			exact	r2_fourmomentum.py
@@ -30,7 +30,7 @@ cor:nopredict	02_lorentz_structures	corollary	no		a1-7		exact	a1_audit_clifford_
 prop:kernels1	02_lorentz_structures	proposition	no		a1-8	r1-14	exact	a1_audit_clifford_lorentz.py r1_lagrangians.py
 prop:massangle	02_lorentz_structures	proposition	no		a1-9		exact	a1_audit_clifford_lorentz.py
 ex:Hp	02_lorentz_structures	example	no		a1-10		exact	a1_audit_clifford_lorentz.py
-r1:prop:dirac	02_lorentz_structures	proposition	yes	r1-15 r1-16 r1-17 r1-18 r1-19			exact	r1_lagrangians.py
+r1:prop:dirac	02_lorentz_structures	proposition	yes	r1-15 r1-16 r1-17 r1-18 r1-19 r1-37			exact	r1_lagrangians.py
 thm:C	02_lorentz_structures	theorem	yes		a1-11		exact	a1_audit_clifford_lorentz.py
 thm:PT	02_lorentz_structures	theorem	no		a1-12	r4-9	exact	a1_audit_clifford_lorentz.py r4_bridge.py
 thm:CPT	02_lorentz_structures	theorem	no		a1-13		exact	a1_audit_clifford_lorentz.py
@@ -50,8 +50,8 @@ cor:maxwellform	03_readings_of_x	corollary	no		a2-4		exact	a2_audit_readings.py
 prop:RS	03_readings_of_x	proposition	no		a2-4		exact	a2_audit_readings.py
 ex:circular	03_readings_of_x	example	no		a2-5		exact	a2_audit_readings.py
 prop:planes	03_readings_of_x	proposition	no		a2-6		exact	a2_audit_readings.py
-r1:thm:type	03_readings_of_x	theorem	yes	r1-3 r1-4			exact	r1_lagrangians.py
-r1:prop:free	03_readings_of_x	proposition	yes				proof in text	
+r1:thm:type	03_readings_of_x	theorem	yes	r1-3 r1-31 r1-4 r1-5 r1-6			exact	r1_lagrangians.py
+r1:prop:free	03_readings_of_x	proposition	yes	r1-2 r1-36 r1-7 r1-8 r1-9			exact	r1_lagrangians.py
 r1:prop:shift	03_readings_of_x	proposition	yes	r1-10 r1-11 r1-12			exact	r1_lagrangians.py
 r1:prop:mix	03_readings_of_x	proposition	yes	r1-13			exact	r1_lagrangians.py
 r1:prop:maxwell	03_readings_of_x	proposition	yes	r1-20 r1-21 r1-22 r1-23			exact	r1_lagrangians.py
@@ -76,17 +76,17 @@ r2:prop:twoalg	03_readings_of_x	proposition	no	r2-12b r2-20			exact	r2_fourmomen
 r3:lem:rot	03_readings_of_x	lemma	yes	r3-9			exact	r3_octants.py
 r3:thm:phi	03_readings_of_x	theorem	yes	r3-10 r3-11			exact	r3_octants.py
 r3:prop:parity	03_readings_of_x	proposition	yes	r3-12			exact	r3_octants.py
-r3:prop:poles	03_readings_of_x	proposition	yes				proof in text	
+r3:prop:poles	03_readings_of_x	proposition	yes	r3-13			exact	r3_octants.py
 r3:thm:noeven	03_readings_of_x	theorem	yes	r3-14 r3-15 r4-13			exact	r3_octants.py r4_bridge.py
 r3:prop:odd	03_readings_of_x	proposition	yes	r3-15 r3-16			exact	r3_octants.py
 r3:cor:carries	03_readings_of_x	corollary	no				argument in text	
 r3:prop:energies	03_readings_of_x	proposition	yes	r3-17 r3-18			exact	r3_octants.py
 r3:prop:dk	03_readings_of_x	proposition	yes	r3-19			exact	r3_octants.py
-r3:thm:maxwell	03_readings_of_x	theorem	yes				proof in text	
+r3:thm:maxwell	03_readings_of_x	theorem	yes	r3-20 r3-21 r3-23 r3-24			exact	r3_octants.py
 r3:prop:maxunique	03_readings_of_x	proposition	yes	r3-22			exact	r3_octants.py
 r4:prop:identity	03_readings_of_x	proposition	yes	r4-2			exact	r4_bridge.py
 r4:prop:rot	03_readings_of_x	proposition	yes	r4-3 r4-4			exact	r4_bridge.py
-r4:prop:perm	03_readings_of_x	proposition	yes	r4-5 r4-6 r4-7			exact	r4_bridge.py
+r4:prop:perm	03_readings_of_x	proposition	yes	r4-3 r4-5 r4-6 r4-7 r4-8			exact	r4_bridge.py
 r4:cor:senses	03_readings_of_x	corollary	yes	r4-8			exact	r4_bridge.py
 r4:thm:roles	03_readings_of_x	theorem	yes	r4-9			exact	r4_bridge.py
 r4:prop:Jdec	03_readings_of_x	proposition	yes	r4-10 r4-11			exact	r4_bridge.py
@@ -172,14 +172,14 @@ cl:nogen	04_rigid_body	corollary	yes				proof in text
 cl:omega	04_rigid_body	proposition	yes				proof in text	
 cl:flat	04_rigid_body	corollary	yes				proof in text	
 cl:budget	04_rigid_body	proposition	yes				proof in text	
-mb:restflow	04_rigid_body	proposition	yes				proof in text	
+mb:restflow	04_rigid_body	proposition	yes	rt7-1 rt7-2 rt7-3			exact	rt7_chapter4_remarks.py
 cl:norel	04_rigid_body	proposition	yes			rb2-10	exact	rb2_es_map.py
 cl:scalings	04_rigid_body	proposition	yes				proof in text	
 cl:noscale	04_rigid_body	proposition	yes				proof in text	
 cl:halfturn	04_rigid_body	proposition	yes				proof in text	
 cl:ladder	04_rigid_body	proposition	yes				proof in text	
-thm:esmap	04_rigid_body	theorem	yes	rb2-1 rb2-13 rb2-14 rb2-2 rb2-3 rb2-4 rb2-5 rb2-6 rb2-7 rb2-8			exact	rb2_es_map.py
-prop:hooke	04_rigid_body	proposition	yes	rb3-1 rb3-2 rb3-3 rb3-4 rb3-5 rb3-6			exact	rb3_orbital.py
+thm:esmap	04_rigid_body	theorem	yes	rb2-1 rb2-13 rb2-14 rb2-15 rb2-2 rb2-3 rb2-4 rb2-5 rb2-6 rb2-7 rb2-8			exact+numerical	rb2_es_map.py
+prop:hooke	04_rigid_body	proposition	yes	rb3-1 rb3-11 rb3-2 rb3-3 rb3-4 rb3-5 rb3-6			exact+numerical	rb3_orbital.py
 prop:spinmap	04_rigid_body	proposition	yes	rb3-12 rb3-13 rb3-7 rb3-8 rb3-9			exact+numerical	rb3_orbital.py
 thm:centraliser	05_clifford_tower	theorem	yes				proof in text	
 cor:photon1	05_clifford_tower	corollary	no				argument in text	
@@ -208,11 +208,11 @@ d5:prop:so6C	05_clifford_tower	proposition	no	d5-4a d5-4c			exact	d5_duplication
 d5:prop:balance	05_clifford_tower	proposition	no	d5-9f			exact	d5_duplication_math.py
 d5:prop:spin	05_clifford_tower	proposition	no	d5-6a d5-6b d5-6c			exact	d5_duplication_math.py
 d5:prop:vacuum	05_clifford_tower	proposition	no	d5-7a d5-7c d5-7d d5-8			exact	d5_duplication_math.py
-d5:thm:bfield2	05_clifford_tower	theorem	yes	d5-9c d5-9e d5-9g			exact+numerical	d5_duplication_math.py
+d5:thm:bfield2	05_clifford_tower	theorem	yes	d5-9a d5-9c d5-9d d5-9e d5-9g			exact+numerical	d5_duplication_math.py
 e1:prop:copies	05_clifford_tower	proposition	yes	e1-1a e1-1d			exact	e1_two_from_one.py
 e1:prop:rest	05_clifford_tower	proposition	yes	e1-2a e1-2g			exact	e1_two_from_one.py
 e1:prop:W	05_clifford_tower	proposition	yes	e1-3a e1-3b e1-3f			exact	e1_two_from_one.py
-e1:prop:select	05_clifford_tower	proposition	yes				proof in text	
+e1:prop:select	05_clifford_tower	proposition	yes	e1-3c e1-3e e1-3g e1-3h			exact+numerical	e1_two_from_one.py
 e1:cor:nocx	05_clifford_tower	corollary	no				argument in text	
 e1:prop:Nbiv	05_clifford_tower	proposition	yes	e1-4a e1-4b e1-4g			exact	e1_two_from_one.py
 e1:thm:Nrule	05_clifford_tower	theorem	yes	e1-4c e1-4d			exact	e1_two_from_one.py
@@ -235,15 +235,15 @@ d6:prop:covariant	05_clifford_tower	proposition	yes	d6-5a			exact	d6_pair_balanc
 d6:thm:pair	05_clifford_tower	theorem	yes	d6-6a			exact	d6_pair_balance.py
 d6:ex:bw	05_clifford_tower	example	no	d6-7			exact	d6_pair_balance.py
 d6:ex:R1	05_clifford_tower	example	no	d6-8 x6-8a			exact	d6_pair_balance.py x6_pair_balance_referee.py
-d6:prop:gauge	05_clifford_tower	proposition	yes	d6-10 d6-9a d6-9b d6-9c			exact	d6_pair_balance.py
+d6:prop:gauge	05_clifford_tower	proposition	yes	d6-10 d6-11 d6-9a d6-9b d6-9c			exact	d6_pair_balance.py
 d6:prop:dirac	05_clifford_tower	proposition	yes	d6-13a			exact	d6_pair_balance.py
 d6:prop:zpe	05_clifford_tower	proposition	yes	d6-14a d6-14c			exact	d6_pair_balance.py
 e3:prop:rung	05_clifford_tower	proposition	yes	e3-1a e3-1b e3-1c e3-6c			exact+numerical	e3_ladder.py
 e3:prop:mass	05_clifford_tower	proposition	yes	e3-2a e3-2b e3-6c			numerical	e3_ladder.py
 e3:prop:spin	05_clifford_tower	proposition	yes	e3-3a e3-3b e3-3c			numerical	e3_ladder.py
-e3:thm:dual	05_clifford_tower	theorem	yes	e3-4a e3-4b e3-4f			exact	e3_ladder.py
+e3:thm:dual	05_clifford_tower	theorem	yes	e3-4a e3-4b e3-4c e3-4d e3-4e e3-4f			exact+numerical	e3_ladder.py
 e3:prop:joint	05_clifford_tower	proposition	yes	e3-4d			numerical	e3_ladder.py
-e3:prop:koszul	05_clifford_tower	proposition	yes	e3-5a e3-5e			exact	e3_ladder.py
+e3:prop:koszul	05_clifford_tower	proposition	yes	e3-5a e3-5b e3-5c e3-5e			exact+numerical	e3_ladder.py
 e3:prop:ungraded	05_clifford_tower	proposition	yes	e3-5d			exact	e3_ladder.py
 prop:commutantsn	05_clifford_tower	proposition	no				argument in text	
 thm:copyparity	05_clifford_tower	theorem	yes			e3-6b	exact	e3_ladder.py
@@ -285,21 +285,21 @@ thm:twophases	07_mass_vacuum	theorem	no			z3-4	numerical	z3_core_structures.py
 thm:subfs	07_mass_vacuum	theorem	no			d2-18 d6-14a	exact	d2_symmetry_breaking.py d6_pair_balance.py
 thm:subfock	07_mass_vacuum	theorem	yes				proof in text	
 ex:subC	07_mass_vacuum	example	no				argument in text	
-thm:kernelspace	07_mass_vacuum	theorem	yes			z3-8	numerical	z3_core_structures.py
+thm:kernelspace	07_mass_vacuum	theorem	yes	a11-1 a14-1 v2-1 v2-3 z3-8	a14-1	z3-8	exact+numerical	a11_kernel_structure.py a14_second_variation_certificates.py v2_kernel_hessian.py z3_core_structures.py
 thm:symcrit	07_mass_vacuum	theorem	yes				proof in text	
 prop:fermionnumber	07_mass_vacuum	proposition	no		a5-3		exact	a5_audit_vacuum_photon.py
-prop:coupled3	07_mass_vacuum	proposition	no		a6-3		exact	a6_kernels_cp_certificates.py
+prop:coupled3	07_mass_vacuum	proposition	no	a6-3	a6-3		exact	a6_kernels_cp_certificates.py
 prop:tensor	07_mass_vacuum	proposition	no	a13-2 a8-1	a13-2 a8-1		exact+numerical	a13_tensor_certificates.py a8_electroweak_numerical.py
-thm:potential	07_mass_vacuum	theorem	no		a13-1	z4-4	exact	a13_tensor_certificates.py z4_invariant_counts.py
+thm:potential	07_mass_vacuum	theorem	no	a13-1 v1-5 v1-6 v1-7 z4-4	a13-1	z4-4	exact+numerical	a13_tensor_certificates.py v1_tensor_model.py z4_invariant_counts.py
 lem:hw	07_mass_vacuum	lemma	no	v1-3			numerical	v1_tensor_model.py
 thm:select0	07_mass_vacuum	theorem	yes	v1-4			numerical	v1_tensor_model.py
 thm:selectk	07_mass_vacuum	theorem	no	v3-1			numerical	v3_minimisation.py
-thm:secondvar	07_mass_vacuum	theorem	no				argument in text	
+thm:secondvar	07_mass_vacuum	theorem	no	v1-11 v1-9			numerical	v1_tensor_model.py
 ex:sumrule	07_mass_vacuum	example	no		a5-4		exact	a5_audit_vacuum_photon.py
 thm:tracepot	07_mass_vacuum	theorem	no		a5-4		exact	a5_audit_vacuum_photon.py
 thm:oneloop1013	07_mass_vacuum	theorem	no	v1-12 v1-13 v1-14 v3-2		E3e	exact+numerical	errata_review_2026_10_17.py v1_tensor_model.py v3_minimisation.py
 prop:LR	07_mass_vacuum	proposition	no	v2-10			numerical	v2_kernel_hessian.py
-thm:fullsecond	07_mass_vacuum	theorem	no	v2-4 v2-8 v2-9			exact+numerical	v2_kernel_hessian.py
+thm:fullsecond	07_mass_vacuum	theorem	no	a14-2 a14-6 v2-4 v2-8 v2-9	a14-3 a14-4 a14-6		exact+numerical	a14_second_variation_certificates.py v2_kernel_hessian.py
 prop:randomstart	07_mass_vacuum	proposition	no	v3-3 v3-7			numerical	v3_minimisation.py
 thm:compat	07_mass_vacuum	theorem	no			z3-5	numerical	z3_core_structures.py
 prop:EW	07_mass_vacuum	proposition	no	a8-2 a8-3 a8-4 a8-5	a8-2 a8-3 a8-4 a8-5		numerical	a8_electroweak_numerical.py
@@ -387,31 +387,31 @@ bf:transmute	09_b_field	conjecture	no				conjecture
 en:transport	09_b_field	proposition	yes				proof in text	
 d7:prop:exist	09_b_field	proposition	no	d7-1a d7-1d			exact+numerical	d7_bfield_between.py
 d7:prop:rotor	09_b_field	proposition	no	d7-2a d7-2b			exact+numerical	d7_bfield_between.py
-d7:thm:schr	09_b_field	theorem	yes	d7-3a d7-3b d7-3c d7-3d d7-3e x7-3d			exact	d7_bfield_between.py x7_bfield_between_referee.py
+d7:thm:schr	09_b_field	theorem	yes	d7-3a d7-3b d7-3c d7-3d d7-3e d7-3f x7-3d			exact	d7_bfield_between.py x7_bfield_between_referee.py
 d7:prop:boost	09_b_field	proposition	no	d7-4a d7-4b d7-4c			exact	d7_bfield_between.py
 d7:thm:three	09_b_field	theorem	yes	d7-5a d7-5b d7-5c d7-5d d7-5e d7-5f			exact	d7_bfield_between.py
 d7:prop:isospin	09_b_field	proposition	no	d7-6a d7-6c			exact	d7_bfield_between.py
 d7:prop:so4unequal	09_b_field	proposition	no	d7-7a d7-7b			exact	d7_bfield_between.py
-e4:thm:fock	09_b_field	theorem	yes	e4-1b e4-3a			exact	e4_bfield_ladder.py
+e4:thm:fock	09_b_field	theorem	yes	e4-1b e4-1c e4-1d e4-1e e4-1f e4-3a			exact+numerical	e4_bfield_ladder.py
 e4:cor:transfer	09_b_field	corollary	yes				proof in text	
 e4:thm:cycles	09_b_field	theorem	yes	e4-2a e4-2b e4-2c e4-2d			exact	e4_bfield_ladder.py
 e4:prop:jarlskog	09_b_field	proposition	yes	e4-2e			exact	e4_bfield_ladder.py
-e4:thm:so4	09_b_field	theorem	yes	e4-3c			numerical	e4_bfield_ladder.py
+e4:thm:so4	09_b_field	theorem	yes	e4-3a e4-3b e4-3c e4-3d			exact+numerical	e4_bfield_ladder.py
 e4:cor:nospinor	09_b_field	corollary	yes	e4-3a e4-3e			exact	e4_bfield_ladder.py
 e4:prop:rates	09_b_field	proposition	yes	e4-4a e4-4b			exact	e4_bfield_ladder.py
 e4:prop:rotor	09_b_field	proposition	yes	a12-3 e4-5a e4-5b e4-5c e4-5d e4-5e			exact+numerical	a12_review_boundary_cases.py e4_bfield_ladder.py
 e5:prop:so6C	09_b_field	proposition	no	e5-1a			exact	e5_closure_two.py
 e5:prop:quad	09_b_field	proposition	yes	e5-1b			exact	e5_closure_two.py
-e5:thm:pair	09_b_field	theorem	yes	e5-1c e5-1e z1-5b			exact+numerical	e5_closure_two.py z1_emergence_adjudication.py
+e5:thm:pair	09_b_field	theorem	yes	e5-1c e5-1d e5-1e z1-5b			exact+numerical	e5_closure_two.py z1_emergence_adjudication.py
 e5:prop:nocommon	09_b_field	proposition	yes	e5-2a e5-2b e5-2c			exact+numerical	e5_closure_two.py
 e5:prop:noPS	09_b_field	proposition	no	e5-3a e5-3e e5-3h e5-3i			exact	e5_closure_two.py
-e5:prop:spectator	09_b_field	proposition	yes	e5-3a e5-3b e5-3c e5-3d			exact+numerical	e5_closure_two.py
+e5:prop:spectator	09_b_field	proposition	yes	e5-3a e5-3b e5-3c e5-3d e5-3j			exact+numerical	e5_closure_two.py
 e5:prop:diagonal	09_b_field	proposition	yes	e5-3e e5-3f e5-3g			exact	e5_closure_two.py
 e5:prop:mixed	09_b_field	proposition	yes	e5-3h e5-3i			exact	e5_closure_two.py
 e5:thm:inertia	09_b_field	theorem	yes	e5-4a e5-4b			exact	e5_closure_two.py
 e5:prop:rotorlaw	09_b_field	proposition	yes	e5-5a			exact	e5_closure_two.py
 e5:prop:Bgeom	09_b_field	proposition	yes	e5-5f			exact	e5_closure_two.py
-e5:thm:stab	09_b_field	theorem	yes				proof in text	
+e5:thm:stab	09_b_field	theorem	yes	e5-5b e5-5e e5-5i			exact+numerical	e5_closure_two.py
 e5:prop:exchange	09_b_field	proposition	yes	e5-5g e5-5j			exact	e5_closure_two.py
 e5:prop:carry	09_b_field	proposition	yes	a12-1 e5-5h			exact	a12_review_boundary_cases.py e5_closure_two.py
 e6:prop:Tform	09_b_field	proposition	yes	e6-1a e6-1c			exact	e6_bfield_triples.py
@@ -424,12 +424,12 @@ e6:prop:copyrot	09_b_field	proposition	yes	e6-6a e6-6c e6-6e			exact	e6_bfield_t
 e6:prop:transfer	09_b_field	proposition	yes	e6-6b e6-6d e6-6f			exact	e6_bfield_triples.py
 e6:thm:ladder	09_b_field	theorem	yes	e6-7a e6-7e			exact	e6_bfield_triples.py
 e7:prop:stress	10_classical_consistency	proposition	yes	e7-3 e7-4			exact	e7_classical.py
-e7:cor:dm	10_classical_consistency	corollary	yes	e7-10 e7-26 e7-5 z5-1			exact	e7_classical.py z5_classical_adjudication.py
-e7:prop:gauss	10_classical_consistency	proposition	yes	e7-7 e7-8 e7-9 z5-2			exact+numerical	e7_classical.py z5_classical_adjudication.py
+e7:cor:dm	10_classical_consistency	corollary	yes	e7-10 e7-26 e7-5 e7-6 z5-1			exact	e7_classical.py z5_classical_adjudication.py
+e7:prop:gauss	10_classical_consistency	proposition	yes	e7-10 e7-7 e7-8 e7-9 z5-2			exact+numerical	e7_classical.py z5_classical_adjudication.py
 e7:prop:canon	10_classical_consistency	proposition	yes	e7-13 e7-14 e7-27			exact+numerical	e7_classical.py
 e7:prop:sixmass	10_classical_consistency	proposition	yes	e7-15			numerical	e7_classical.py
-e7:prop:uphill	10_classical_consistency	proposition	yes	e7-16 e7-17 e7-18			exact	e7_classical.py
-e7:prop:dualrot	10_classical_consistency	proposition	yes	e7-20 e7-21 z5-4			exact	e7_classical.py z5_classical_adjudication.py
+e7:prop:uphill	10_classical_consistency	proposition	yes	e7-16 e7-17 e7-18 z5-3			exact	e7_classical.py z5_classical_adjudication.py
+e7:prop:dualrot	10_classical_consistency	proposition	yes	e7-20 e7-21 e7-22 z5-4			exact	e7_classical.py z5_classical_adjudication.py
 prop:parahermitian	11_curvature_gravity	proposition	no	g3-1			exact	g3_projector_transport.py
 lem:JN	11_curvature_gravity	lemma	yes	g3-2			exact	g3_projector_transport.py
 prop:kk	11_curvature_gravity	proposition	no	g2-1			exact	g2_metric_models.py
@@ -447,7 +447,7 @@ prop:holst	11_curvature_gravity	proposition	no	g1-7 g1-8			exact	g1_curvature_op
 prop:obstruct	11_curvature_gravity	proposition	yes	g3-4			exact	g3_projector_transport.py
 prop:adapted	11_curvature_gravity	proposition	yes	g3-5 g3-6			exact	g3_projector_transport.py
 ex:stueckelberg	11_curvature_gravity	example	no	g3-7			exact	g3_projector_transport.py
-prop:toy	12_causality	proposition	no				inherited	
+prop:toy	12_causality	proposition	no	c2-1			exact	c2_dynamics_brackets.py
 prop:orient	12_causality	proposition	no	c2-2		r1-9	exact	c2_dynamics_brackets.py r1_lagrangians.py
 ex:tachyons	12_causality	example	no	c2-3 c2-4			exact	c2_dynamics_brackets.py
 thm:selector	12_causality	theorem	yes	c1-1 c1-12			exact	c1_selector_types.py
@@ -463,3 +463,10 @@ prop:isometryonly	12_causality	proposition	no	c2-9			exact	c2_dynamics_brackets.
 cor:weak	12_causality	corollary	no				inherited	
 thm:ghostvec	12_causality	theorem	no	g2-7			exact	g2_metric_models.py
 prop:wltau	12_causality	proposition	yes	c2-8			exact	c2_dynamics_brackets.py
+prop:radial-reduction	12_causality	proposition	yes	rt1-1 rt5-24 rt5-25			exact	rt1_radial_reduction.py rt5_locking.py
+prop:radial-light-cone	12_causality	proposition	no	rt1-2 rt2-2 rt2-3 rt2-4 rt2-5 rt5-26			exact+numerical	rt1_radial_reduction.py rt2_spherical_means.py rt5_locking.py
+prop:radial-modes	12_causality	proposition	no	rt2-1 rt2-6			numerical	rt2_spherical_means.py
+prop:radial-no-cone	12_causality	proposition	yes	rt3-4 rt3-5			exact	rt3_isotropic_spinors.py
+prop:radial-spinor-n1	12_causality	proposition	no	rt3-1 rt3-2 rt3-3 rt3-6 rt5-2 rt5-3 rt5-4 rt5-5			exact+numerical	rt3_isotropic_spinors.py rt5_locking.py
+thm:radial-locking	12_causality	theorem	no	rt5-23 rt5-6			exact	rt5_locking.py
+thm:radial-dynamics	12_causality	theorem	yes	rt6-1 rt6-10 rt6-11 rt6-12 rt6-13			exact+numerical	rt6_locked_dynamics.py

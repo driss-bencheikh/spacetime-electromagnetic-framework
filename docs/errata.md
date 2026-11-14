@@ -1,4 +1,178 @@
-# Errata for version 1.0.0
+# Errata
+
+Known issues of the released versions and their status, numbered in one sequence. Items are marked **Error** (a statement false as
+written), **Hypothesis** (a missing condition or domain restriction), **Wording** (imprecise or misleading phrasing), **Attribution** (a
+missing or incomplete reference, or a source cited for something it does not state) or **Evidence** (a proof or check weaker than the
+statement it supports). To report a new issue, see [`CONTRIBUTING.md`](../CONTRIBUTING.md).
+
+## Issues of version 1.0.1, corrected in version 1.0.2
+
+Found by independent AI-assisted reviews of the 326 references of version 1.0.1 against the cited sources (what each source states, and
+where), by the two presentation requests left open by the reviews of the prepared version 1.0.1, and by the author, and checked by the
+author. Page numbers are the printed page numbers of version 1.0.1 (DOI
+[10.5281/zenodo.24087606](https://doi.org/10.5281/zenodo.24087606)); statement numbers are those of version 1.0.1. References are named by
+author, since the bibliography of version 1.0.2 is sorted alphabetically and its numbers differ.
+
+**Status (14 November 2026):** every item is corrected in version 1.0.2 (`release/manuscript-v1.0.2.pdf`, DOI
+[10.5281/zenodo.24233257](https://doi.org/10.5281/zenodo.24233257)). Where a page or section could not be
+confirmed against the source, the citation is given without it.
+
+**None of these issues invalidates a theorem.** Most are attributions: a source cited for more than it states, or a precedent not cited.
+The errors (items 200, 202, 210, 211, 212, 231, 236, 241, 243, 245) are in remarks and comparisons with the literature; the hypothesis
+added to the axion exclusion (item 219) changes the status of a phenomenological consequence, not of Theorem 7.42, which counts vacuum
+strata.
+
+### Introduction, Chapters 1 and 2
+
+192. **Attribution. Introduction (p. 12).** Chamseddine and Connes's spectral-geometry programme was listed among the programmes that
+     extract Standard-Model structure from division and Clifford algebras; it is now cited separately, as deriving it from spectral
+     geometry.
+193. **Attribution. Chapter 1 (p. 22).** Mosna, Miralles and Vaz classify Z₂-gradings of Clifford algebras only; the finer Z₂ⁿ grading
+     comes from the description of Clifford algebras as twisted group algebras of Z₂ⁿ (Albuquerque and Majid 2002), now cited.
+194. **Attribution. Remark 2.18 (p. 34); Sections 14.2, 14.5, 14.6 (pp. 384–391); Introduction and Chapter 16.** That a time–time bivector
+     can act as the imaginary unit, or as the charge, of relativistic field equations has precedents not cited in version 1.0.1: J. E.
+     Carroll (arXiv:math-ph/0404033, 2004), in the geometric algebra of signature (3,3), and M. R. A. Arcodía and M. Bellini (Eur. Phys. J. C
+     79 (2019) 796). J. M. Oliveira (Authorea preprint, 2026) also works in Cl(3,3) with time a three-vector. They are cited, and the wording
+     states that what is fixed here is the selection under the stated commutation requirements (Theorem 2.17), not the use of a temporal
+     bivector as the complex unit.
+195. **Evidence. Proposition 2.24(v).** The weight of the antisymmetrisation is now stated (unit weight), and the Belinfante identity has
+     an analytic proof (Clifford identities for Γ^{ρμν}, on-shell cancellation, coefficient ¼); the check r1-19 is kept as a cross-check.
+
+### Chapter 3
+
+196. **Attribution. p. 60.** Finite propagation speed is cited from its own source; von Laue gives the conclusion only.
+197. **Attribution. pp. 70, 85 and p. 382.** The single Maxwell equation ∇F = J of space-time algebra is cited with its page, and Hestenes
+     attributes it to M. Riesz; the formalism was systematised, not originated, in Hestenes's space-time algebra (Dirac, Sauter and Riesz
+     came earlier).
+198. **Attribution. p. 87.** The null direction of a nonzero null field: Robinson (1961) is added to Synge.
+199. **Hypothesis. p. 88.** Spin(3,3) ≅ SL(4,ℝ) holds for the identity component: Spin⁺(3,3) ≅ SL(4,ℝ) (Porteous, Thm 17.9).
+200. **Error. p. 92.** Podolsky's higher-derivative extension has the additional massive mode but no ghost, and his static energy is
+     positive; the pole with opposite residue is the ghost reading of Pais and Uhlenbeck, now cited for it.
+201. **Attribution. p. 91.** The criterion of Schindler, Hesse and Birn concerns global reconnection in a localised nonideal region with
+     nonvanishing B (their Theorem 1); the generalised Ohm law is kept with its source (Priest and Forbes), cited without a page.
+202. **Error. p. 93.** For a timelike Carroll–Field–Jackiw background, ω² = k(k ± m): both branches vanish at k = 0, but one is imaginary
+     for 0 < k < m (runaway modes); version 1.0.1 said both remain gapless.
+203. **Wording. p. 93.** "In every known mechanism" becomes "in each of the mechanisms below", and the Schwinger model is cited for the
+     photon mass e/√π, which Schwinger obtains from exact Green functions, not through the anomaly.
+204. **Attribution. pp. 95, 98; Table 7.2 (p. 211).** The stabiliser statements for a field point and for null fields are not stated in
+     the cited sources (Silberstein; Penrose and Rindler); they are computed here (Theorem 3.79, Example 3.82), and the sources are cited for
+     the Riemann–Silberstein vector and the bivector structure. The row of Table 7.2 is "fixed (Theorem 3.79)", not "inherited".
+205. **Attribution. pp. 60, 98 and others.** Weinberg's *Quantum Theory of Fields* I is cited with §2.5 for the Wigner little group;
+     the other uses are cited without a section.
+
+### Chapter 4
+
+206. **Attribution. p. 105.** For antisymmetric g, the Lagrangian (4.5) is that of a free particle in a frame rotating with angular velocity
+     κg, and (4.7) contains the Coriolis and centrifugal terms (Landau and Lifshitz, *Mechanics*, §39).
+207. **Attribution. p. 104.** Kirchhoff treats a body of revolution in three dimensions; the motion here is the planar case of Kirchhoff's
+     equations for a rigid body in an ideal fluid, as in Lamb (cited without a chapter).
+208. **Hypothesis. p. 120.** Zeitlin's finite truncation of two-dimensional Euler flow uses his basis, which exists for odd N; the cases
+     N = 2, 4 used here are su(N) without that reading.
+209. **Attribution. pp. 117, 122, 127, 310.** The Digital Library of Mathematical Functions is cited with section pinpoints (§§19.2, 28.2,
+     28.8) and its release (1.2.7 of 15 June 2026).
+
+### Chapter 5
+
+210. **Error. p. 141.** Wilczek and Zee's count is 2^{2N−1} families and as many mirror families for SO(10+4N) → SO(10) × SO(4N). Two
+     families and two mirror families is N = 1: the spinor of so(14) under so(10) ⊕ so(4), not of so(18).
+211. **Error. p. 144.** Klein introduced his factor to make the fields of two subsystems commute; here it is used in the inverse direction,
+     to make them anticommute.
+212. **Error. p. 155.** Breit's two-body equation is a single equation with one time; the simultaneous imposition used here is that of
+     relativistic two-body constraint dynamics (Crater and Van Alstine, Ann. Phys. (N.Y.) 148 (1983) 57), now cited.
+213. **Attribution. p. 151.** The seesaw formula cites both sources, as on p. 231.
+214. **Attribution. p. 177.** The comparison is with Kaiser's incoherence function F(x)·F(y) (his Definition 1), the same complex bilinear
+     as z₁·z₂ but between two events of one field, and with Thompson's results.
+215. **Attribution. pp. 13, 186.** The skew setting and the dual pairs are in Howe (1989); the explicit multiplicity-free O(n) × so(2m)
+     decomposition is cited from Howe's Schur lectures (Israel Math. Conf. Proc. 8, 1995).
+
+### Chapters 6 and 7
+
+216. **Attribution. p. 202.** The mixed U(1) anomaly is cited with its QED precedent and with Bilal's lectures.
+217. **Attribution. p. 224.** The free-neutron oscillation limit is 8.6 × 10⁷ s (90% CL, 1994); 4.7 × 10⁸ s is inferred from neutrons
+     bound in ¹⁶O through a nuclear suppression factor, and is not a lifetime of bound neutrons.
+218. **Attribution. p. 224.** The (10,1,3) vacuum is not documented in Pati and Salam (1974, §IVA, a different scalar construction) or in
+     the left–right model cited with it (SU(2)_R triplets); the model source is Mohapatra and Marshak (1980), and Pati–Salam is cited for the framework.
+219. **Hypothesis. p. 234; mirrors on p. 389 and in Chapter 16.** The exclusion of an axion with an electroweak-scale decay constant holds
+     for the standard Peccei–Quinn–Weinberg–Wilczek couplings (Particle Data Group; Konaka et al.); Peccei, Wu and Yanagida show that it
+     rests on those couplings. The couplings of the candidate after Theorem 7.42 are not derived, so the exclusion, and the obstruction
+     drawn from it (the electroweak-stage potential must break U(1)₁₋Γ explicitly), are stated as conditional on them.
+220. **Wording. pp. 226, 383, 389.** Bertolini, Di Luzio and Malinský analyse the minimal non-supersymmetric SO(10) vacuum at one loop
+     (2010) and through a leading non-logarithmic correction (2012); the approximation of Chapter 7 is the leading logarithm.
+221. **Attribution. p. 227.** Gildener and Weinberg's pseudo-Goldstone boson is the scalon of scale invariance; they are cited for the
+     radiatively generated masses.
+222. **Attribution. p. 230.** Georgi, Quinn and Weinberg derive 3/8 for SU(5); it is cited as the SU(5) value, which the trace gives for the
+     Pati–Salam block, not as a value of the Pati–Salam and so(10) embeddings.
+223. **Attribution. p. 232.** Li computes SU(n) cases, not a general theorem ("cf."); Vafa and Witten's parity paper is added to their
+     paper on vector-like global symmetries.
+224. **Wording. p. 233.** Vacuum alignment (Peskin; Preskill) selects the vacuum that minimises a gauge-induced energy, a weighted trace of
+     the vector-boson masses, not one chosen only by the amount of symmetry kept.
+225. **Evidence. Table 7.5.** The invariant blocks of the second variation on the whole 272-dimensional kernel space were computed in
+     floating point; they are now certified exactly by the new check a14 (rational arithmetic), from the kernel basis to the joint
+     eigenspaces and the threshold x = 27.
+
+### Chapter 8
+
+226. **Hypothesis. p. 242.** Narasimhan and Ramanan's universal connections are for vector bundles with compact structure group.
+227. **Hypothesis. p. 243.** Linear confinement of the constituents holds for nonzero bare quark mass; it is screened in the massless case.
+228. **Attribution. pp. 249, 256.** The gravitational anomaly conditions cite Alvarez-Gaumé and Witten.
+229. **Attribution. p. 262.** That the invariant vectors are those killed by ad h is elementary Lie theory; Michel is no longer cited for it,
+     and Palais's invariant-gradient theorem is kept.
+
+### Chapter 9
+
+230. **Attribution. p. 276.** For compact b the statement is the exact analogue of Larmor's theorem, which Larmor states to first order in
+     the field.
+231. **Error. p. 279.** In Thomson and Tait's two-degree-of-freedom example rotation stabilises two unstable directions, not a saddle; the
+     relation to gyroscopic stabilisation is an analogy.
+232. **Evidence. p. 280.** That the quantisation has continuous spectrum had no source (Williamson's normal forms are classical). It is
+     now proved in the text and classed as fixed: the confining term commutes with the angular momentum and acts on each angular sector
+     as multiplication by r²/2, so the spectrum is purely absolutely continuous, all of ℝ for ω ≠ 0.
+233. **Attribution. p. 282.** Each source is attached to its clause (the contact gap equation, the group theory, the ladder coupling).
+234. **Attribution. p. 288.** Bender and Boettcher have no dimer and no exceptional point; the spectral pattern is cited from its source.
+235. **Attribution. p. 290.** The SO(3) model with triplets is Georgi and Glashow, Phys. Rev. Lett. 28 (1972) 1494, now cited; their
+     anomaly paper is kept elsewhere.
+236. **Error. p. 291; mirrors on p. 324 (§9.6.8) and in Chapter 13.** The rate matrix is a symmetric rank-two tensor of the copy so(n) (as
+     Remark 9.35 says), not an adjoint vacuum value; the commutator form alone is not a dynamical Higgs mechanism.
+237. **Attribution. p. 295.** Kobayashi and Maskawa treat two and three families; the general count (n − 1)(n − 2)/2 is cited from its own
+     source.
+238. **Hypothesis. pp. 304, 309.** Witt's theorem gives transitivity for O; a reflection in the stabiliser passes it to SO, and isotropic
+     vectors need the extension theorem.
+
+### Chapter 10
+
+239. **Wording. p. 332.** The range 0.2 to 0.56 GeV cm⁻³ in Read's review is that of the rotation-curve extrapolation.
+240. **Attribution. p. 334.** Heaviside–Lorentz units: Schwinger's eq. (6.41) is the pure-electric case, and the parallel E/B series follows
+     from his general constant-field action, eq. (3.49).
+241. **Error. p. 335.** Goldreich and Julian's magnetosphere is not force-free; E · B = 0 follows from charges flowing freely along the field
+     lines.
+242. **Wording. p. 335.** In the polar-gap model of Ruderman and Sutherland, primaries are accelerated in gaps and secondary pairs form
+     beyond them, where E · B = 0.
+243. **Error. p. 339; mirror on p. 389.** Van Tilburg et al. searched for oscillating constants with dysprosium spectroscopy, not with atomic
+     clocks.
+244. **Wording. p. 337.** "The proton mean life exceeds 10²⁹ years in every mode searched" is removed: the Particle Data Group gives
+     partial lifetimes τ/B per channel. The text keeps the best-constrained channel, τ/B(p → e⁺π⁰) > 2.4 × 10³⁴ years at 90% CL.
+245. **Error. p. 338.** The Jarlskog invariant requires at least three generations; it is not restricted to three.
+
+### Chapters 11, 12 and 14
+
+246. **Attribution. p. 344.** Besse's submersion formulas are Riemannian; O'Neill (1966) allows the pseudo-Riemannian case.
+247. **Attribution. p. 346.** Cao's flow is the complex (Kähler) Monge–Ampère flow; the real flow here is its counterpart.
+248. **Attribution. p. 356.** Craig and Weinstein (Theorem 2.2), who treat this ultrahyperbolic problem, are added to Hadamard.
+249. **Attribution. p. 363.** Fewster and Verch use the Klein–Gordon field only as an example; Wald (1994) is cited, with Fewster and Verch as "see also".
+250. **Attribution. p. 383.** The limits of embedding the Standard Model in a single exceptional group concern E₈, under the hypotheses
+     stated there; Nesti and Percacci developed SO(3,11) and Maraner preferred SO(7,7), among the same four candidate groups.
+
+### Bibliography
+
+251. **Attribution.** The title of Klein (1938) is corrected ("approximatif"); duplicate entries are merged (Lawson–Michelsohn; Li 1974);
+     the entries are sorted alphabetically, so reference numbers differ from version 1.0.1. New entries: Georgi and Glashow (1972), Carroll
+     (2004), Arcodía and Bellini (2019), Oliveira (2026), Albuquerque and Majid (2002), Crater and Van Alstine (1983), Howe (1995), Wald
+     (1994), and the sources of the new Section 12.7. Rainich's identity is cited with Penrose and Rindler (vol. 1, pp. 329–330), with
+     Rainich (1925) as the historical source; Olver's Helmholtz conditions are cited from the first edition (1986, Theorem 5.68); Synge
+     (1956) and O'Neill (1983) are cited without pages; the page range of Ásgeirsson (1937), the chapter of Courant and Hilbert II (Ch. VI)
+     and the journal reference of Diego-Palazuelos and Komatsu (Phys. Rev. D 113 (2026) L101302) are added.
+
+## Issues of version 1.0.0, corrected in version 1.0.1
 
 Known issues in `release/manuscript-v1.0.0.pdf` (DOI [10.5281/zenodo.23900465](https://doi.org/10.5281/zenodo.23900465)), found by
 independent AI-assisted reviews of the abstract, the Introduction and Chapters 1 to 14 and 16, and by an AI-assisted chapter-by-chapter
@@ -18,7 +192,7 @@ Items are numbered in the order in which they were recorded and listed by chapte
 (imprecise or misleading phrasing), **Attribution** (a missing or incomplete reference) or **Evidence** (a proof or check weaker
 than the statement it supports).
 
-## Abstract and Introduction
+### Abstract and Introduction
 
 153. **Wording. Abstract.** Several statements need their scope: the imaginary unit is fixed up to sign under stated commutation requirements
      with the chosen gamma matrices; "no equivariant map joins" the two readings means no nonzero Lorentz-equivariant linear intertwiner between
@@ -58,7 +232,7 @@ than the statement it supports).
      prominence without saying at once what survived the tests (Chapter 13, §13.5); its dictionary entries (c² as a symmetric component, b as the
      Yang–Mills field) are conjectural readings. It will be retitled as historical motivation and shortened.
 
-## Chapter 1 — Split-Signature Clifford Geometry
+### Chapter 1 — Split-Signature Clifford Geometry
 
 65. **Error. Corollary 1.4 and the paragraph after it (p. 18).** That exp(θB) = cosh θ·1 + sinh θ·B generates ℝ and not U(1) is correct. The
     paragraph's inference, that a positive-definite kinetic metric on the gauge algebra excludes a gauge field along a boost, fails for an
@@ -98,7 +272,7 @@ than the statement it supports).
     Proposition 1.11; T is e₁e₂e₃ in the proof of Proposition 1.9 (defined only in Chapter 2), the commutator [B, P] in Theorem 1.13 and the
     boosts T_a. In Proposition 1.8(v), the antecedent of "which is the chirality γ₅" should be made explicit.
 
-## Chapter 2 — Lorentz Structures, Complex Units and Observational Spacetime
+### Chapter 2 — Lorentz Structures, Complex Units and Observational Spacetime
 
 1. **Error. Theorem 2.7 (p. 26).** "Four values, each of multiplicity two" holds only when the four values are distinct. When values
    coincide their multiplicities add: for C = I₃ the spectrum of B_C² is 9 (twice) and 1 (six times). Correct statement: the characteristic
@@ -128,7 +302,7 @@ Added from the derivation check (5 November 2026):
 75. **Wording. Theorems 2.27 and 2.28.** T denotes both the temporal trivector e₁e₂e₃ and the time-reversal operator; in P = γ⁰J the two
     meanings meet in one formula.
 
-## Chapter 3 — Classical and Electromagnetic Readings of X
+### Chapter 3 — Classical and Electromagnetic Readings of X
 
 11. **Error. Lemma 3.43 (p. 61).** A single Lᵢ does not annihilate exactly the two pole states: its kernel is four-dimensional,
     span{vac, full, fᵢ, gᵢ}. The joint kernel of L₁, L₂, L₃ is span{vac, full}. The representation decomposition that follows is unaffected.
@@ -150,7 +324,7 @@ Added from the derivation check (5 November 2026):
 21. **Attribution. §3.9.** The local invariant u₀ = ½|z·z| with an inertia and rest-energy interpretation, energy-flow velocity and
     standing-wave examples appears in G. Kaiser, *J. Phys. A* 44 (2011) 345206, which should be cited and compared directly.
 
-## Chapter 4 — Classical Rigid-Body Realization
+### Chapter 4 — Classical Rigid-Body Realization
 
 22. **Error. Proposition 4.9 (p. 104).** False as stated: an eigenvector pair of an η-self-adjoint G need not span a plane of signature
     (1,1) (it can be totally null), and for non-diagonalisable G the bounded oscillating subspace need not have signature (k,k). Counterexample:
@@ -195,7 +369,7 @@ Added from the derivation check (5 November 2026):
 172. **Attribution. After Theorem 4.53 (p. 124).** The conserved total momentum J_s is the momentum map of semidirect-product mechanics (Holm,
      Marsden and Ratiu 1998); "new" should read "computed here for this closure".
 
-## Chapter 5 — The Clifford Tower and Constituent Duplication
+### Chapter 5 — The Clifford Tower and Constituent Duplication
 
 33. **Attribution. Theorem 5.11 (p. 134) and Theorem 5.68(iii) (p. 180).** The constants n(n+2)/2 and 3n(n+4)/4, and the general form
     nd(d+n−2)/8, are special cases of the relation C_o(d) + C_o(2k) = ¼kd(d+2k−2) between the Casimirs of the o(d)–o(2k) dual pair on a
@@ -228,7 +402,7 @@ Added from the derivation check (5 November 2026):
     interpretations or spin-parity statements under the stated assumptions, as the chapter's closing synthesis says. "No interacting
     theory is constructed" means no derived quantum theory of tower-changing processes; Theorem 5.77 constructs a classical interacting model.
 
-## Chapter 6 — Chiral Matter and Internal Symmetries
+### Chapter 6 — Chiral Matter and Internal Symmetries
 
 43. **Error. Figure 6.1, caption (p. 194).** "Every rotation inside each group survives the projection" is false for the auxiliary group:
     it enters P_* through the two-plane volume q_A = e₂⁽¹⁾e₃⁽¹⁾, not through the volume of its four directions, and only the plane rotations
@@ -265,7 +439,7 @@ Added from the derivation check (5 November 2026):
     with each of the three involutions), the centre and derived-algebra dimensions for each row of Theorem 6.5, and the colour-volume sign
     rather than the quadratic Casimir to tell 4 from 4̄. The statements themselves have been confirmed by an independent exact computation.
 
-## Chapter 7 — Mass Kernels and Conditional Vacuum Selection
+### Chapter 7 — Mass Kernels and Conditional Vacuum Selection
 
 53. **Error. Theorem 7.17(ii) and the paragraph after it (pp. 212–213).** With the complex structure 𝒞(M) = JM on Majorana-type and JMΓ on
     Dirac-type kernels, the two colour tens carry the same conjugation, so the complex representation is not the Pati–Salam branching of
@@ -308,7 +482,7 @@ Added from the derivation check (5 November 2026):
     H (a Hamiltonian and the colour generator, both in Theorem 7.34); T (the mass form e₁e₂e₃ and T(û) in §7.6); K (kinetic kernels,
     bidoublet kernels K_{1u}, K_{1d}, frame boosts).
 
-## Chapter 8 — Gauge Geometry and Photon Identification
+### Chapter 8 — Gauge Geometry and Photon Identification
 
 76. **Error. Proposition 8.25 (p. 245).** V_𝔥 = Σ_a g_a²‖[t_a, Π]‖² is invariant under the group generated by 𝔥 only when the couplings form
     an Ad(H)-invariant quadratic form: one coupling on each simple ideal (the abelian centre may carry its own). For arbitrary positive g_a the
@@ -349,7 +523,7 @@ Added from the derivation check (5 November 2026):
     the colour group and an element of the Klein group; D the duality map and the covariant derivative; T the tangents T_i, T_aw and the
     trivector.
 
-## Chapter 9 — Inter-Constituent Dynamics and the b-Field
+### Chapter 9 — Inter-Constituent Dynamics and the b-Field
 
 86. **Error. Proposition 9.22 (pp. 279–280).** With the nonnegative rates allowed in §9.2, item (i) fails at (κ₁, κ₂, β′) = (0, 1, 0), which
     is below the threshold although the first copy is free and M is not semisimple, and item (ii) fails at (1, 1, 0), which is at the
@@ -395,7 +569,7 @@ Added from the derivation check (5 November 2026):
 178. **Wording. §9.3.5 (p. 281).** The plaquette is the holonomy of the copy connection around a triangle in copy space, the copy-space
      analogue of a Wilson loop, not the Wilson loop of a spacetime connection, as §9.4 already says.
 
-## Chapter 10 — Classical and Astrophysical Consistency
+### Chapter 10 — Classical and Astrophysical Consistency
 
 96. **Error. "The analogy with the tower" (p. 325).** The paragraph says that every element outside the centraliser of K_n, "every boost
     included", creates quanta in pairs, and that "one algebraic dichotomy, compact against non-compact, decides both questions". The dichotomy
@@ -432,7 +606,7 @@ Added from the derivation check (5 November 2026):
 106. **Attribution. Proposition 10.3 (p. 323).** The law f(t) = 2t is the eigenvalue law of a real Wishart matrix (N = 2, K = 3): Życzkowski and
      Sommers, *J. Phys. A* 34 (2001) 7111, eq. (4.5). It should be presented as inherited; the electromagnetic reading is the arena's.
 
-## Chapter 11 — Curvature, Geometry and Gravitational Obstructions
+### Chapter 11 — Curvature, Geometry and Gravitational Obstructions
 
 107. **Error. p. 339.** "In (11.1) every mixed Christoffel symbol vanishes on Σ" is false: on Σ, Γ^u_{zv} = A_z and Γ^v_{zu} = −A_z (for A = bx dz,
      Γ^u_{zv} = bx); these are the normal connection coefficients. What vanishes are the symbols that mix E with N, so the conclusion that the
@@ -463,7 +637,7 @@ Added from the derivation check (5 November 2026):
      star, the shift of Theorem 4.2 and G_N; Ω the para-Hermitian two-form and the spin connection; 𝒱 the volume element and the space of
      curvature operators; T a tangent vector and the stress tensor; Q the Gauss–Bonnet functional.
 
-## Chapter 12 — Three Temporal Directions and Causal Reduction
+### Chapter 12 — Three Temporal Directions and Causal Reduction
 
 117. **Error. Theorem 12.12 (p. 350) and Proposition 12.16 (p. 352).** With the action ∫dτ (p·ẋ − NH − λ₁p_u − λ₂p_v), varying N gives H = 0, not
      the mass shell 2H = m². The action should read ∫dτ (p·ẋ − N(H − m²/2) − λ₁p_u − λ₂p_v); the brackets and the gauge symmetry are unchanged.
@@ -512,7 +686,7 @@ Added from the derivation check (5 November 2026):
 167. **Wording. Table 12.1 (p. 354), row "universal τ_U".** "No proposal" repeats the claim withdrawn in item 118. It should read: prior art
      (Horwitz–Piron); no mechanism in this arena; requirements listed.
 
-## Chapter 13 — Compatibility of the Mathematical Constructions
+### Chapter 13 — Compatibility of the Mathematical Constructions
 
 130. **Error. §13.5 (pp. 363, 365–366) and Table 13.4.** "The minimum of E₆ over boosts, attained exactly in the rest frame" fails for nonzero null
      fields, which have no rest frame: for E = (1,0,0), B = (0,1,0), E₀ = 0 while a boost along the propagation direction gives E₆ = e^{−2r} > 0 for
@@ -544,7 +718,7 @@ Added from the derivation check (5 November 2026):
 138. **Wording. Tables 13.2 and 13.3.** "The gauge action (45)" refers to equation (7.4). In the field-octant row of Table 13.3 the complex
      structure entry "none" should say whether it means no additional choice, since the duality lift of Chapter 3 exists.
 
-## Chapter 14 — Comparison with Related Geometric Approaches
+### Chapter 14 — Comparison with Related Geometric Approaches
 
 139. **Error. §14.2 (p. 369).** An intertwiner between V_* and Krasnov's even forms does not require identifying a block of Cl(9,9) with Cl(7,7):
      Cl(7,7) ≅ M₁₂₈(ℝ) has no nonzero module of dimension below 128, and the 64-dimensional half-spin space carries only the even part
@@ -593,7 +767,7 @@ Added from the derivation check (5 November 2026):
      It has the same family, (2,1,4) ⊕ (1,2,4), so the Pati–Salam content is shared prior art there as well. The distinguishing questions are
      realisation, selection and bosonic dynamics.
 
-## Chapter 15 — AI-Assisted Research and Verification Methodology
+### Chapter 15 — AI-Assisted Research and Verification Methodology
 
 144. **Wording. §15.2 (p. 373).** "Exits with status zero only if every check passes" is not true of `p2_alignment.py` until the fix of item 84.
 145. **Wording. §15.2 (p. 374).** "Fifty referee findings … none rejected, and no theorem refuted" describes the internal review step of the rest-energy
@@ -601,7 +775,7 @@ Added from the derivation check (5 November 2026):
 146. **Wording. §15.2.3 (p. 375).** "The review adjudications of Chapter 13": Chapter 13 contains no review adjudications; the reference should be
      replaced (see item 127).
 
-## Chapter 16 — Conclusions and Open Mathematical Problems
+### Chapter 16 — Conclusions and Open Mathematical Problems
 
 147. **Error. §16.4 (p. 379).** sin²θ_W = 3/8 does not follow from the charge content: with the same charges, g_Y = g₂ gives 1/2. The value 3/8
      needs g_Y² = (3/5)g₂² (equal normalised couplings g₁ = g₂) at a stated scale; the traces Tr Y² = 10/3 and Tr (T³_L)² = 2 per family give the
@@ -626,7 +800,7 @@ Added from the derivation check (5 November 2026):
      one-generator ansatz. The opening of Appendix A should distinguish the integer realisation of the generators from parameter-dependent
      spectral, variational and numerical statements, as §I.1.2 does (item 154).
 
-## Corrections from the reviews of the prepared version 1.0.1
+### Corrections from the reviews of the prepared version 1.0.1
 
 These were found in independent reviews of the prepared version 1.0.1 (8–9 November 2026) and corrected before its release; where the same
 text stood in version 1.0.0 it is affected as well. Statement numbers are those of both versions.
@@ -688,7 +862,7 @@ text stood in version 1.0.0 it is affected as well. Statement numbers are those 
      points to §10.1.5; the vacuum-selection status separates the conjecture of Chapter 7 from the conditional global result of Theorem 8.48;
      the worldline gauge removal is an input of the selected model, not "rather than by fiat".
 
-## Related work to be added (all chapters)
+### Related work to be added (all chapters)
 
 The comparison of Chapter 14 will be extended to: two-time physics (I. Bars and collaborators); an SO(3,3) BF gauge theory on a
 six-dimensional spacetime of signature (3,3) (arXiv:2602.19151, 2026); three-dimensional time (quant-ph/0510010); real Clifford algebras

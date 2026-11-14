@@ -18,7 +18,7 @@ bound states (\cref{mb:noground}). The gravitational potential of \cref{sec:orbi
 This section recalls the mechanics of a rigid body in the form in which it will be compared with the arena: the inertia tensor, angular
 velocity and momentum, Euler's equations as an Euler--Arnold equation, the Lie--Poisson structure and its conservation laws, and the planar
 body that rotates and translates. Everything here is inherited \cite{Euler1765,Arnold66,ArnoldMMCM,LandauLifshitz1,MarsdenRatiu99}; the
-checks rb1-1 to rb1-8 only fix the signs and conventions used later.
+checks (Appendix~D) only fix the signs and conventions used later.
 
 \subsection{Configuration, angular velocity and inertia}
 \label{sec:rb:config}
@@ -32,7 +32,7 @@ inertia tensor is
 \mathbb I=\int\rho(\mathbf X)\bigl(|\mathbf X|^2\,\id-\mathbf X\mathbf X^{\!\top}\bigr)\,d^3X ,
 \end{equation}
 symmetric and positive definite unless the body lies on a line. In principal axes its moments satisfy $I_j+I_k-I_i=2\int\rho X_i^2\,d^3X\ge0$, the
-triangle inequalities (rb1-4). The kinetic energy is $T=\tfrac12\boldsymbol\Omega\cdot\mathbb I\boldsymbol\Omega$, the body angular momentum is
+triangle inequalities. The kinetic energy is $T=\tfrac12\boldsymbol\Omega\cdot\mathbb I\boldsymbol\Omega$, the body angular momentum is
 $\mathbf M=\mathbb I\boldsymbol\Omega$ and the spatial one is $\mathbf m=R\mathbf M$. The units are $[\mathbb I]=\mathsf{ML}^2$,
 $[\boldsymbol\Omega]=\mathsf T^{-1}$ and $[\mathbf M]=\mathsf{ML}^2\mathsf T^{-1}$; the evolution parameter is the Newtonian time $t$, and the action of the
 free body is $\int\tfrac12\boldsymbol\Omega\cdot\mathbb I\boldsymbol\Omega\,dt$.
@@ -47,12 +47,12 @@ Hamilton's principle becomes Euler's equations
 \label{eq:rb:euler}
 \dot{\mathbf M}=\mathbf M\times\boldsymbol\Omega,\qquad\text{that is}\qquad I_1\dot\Omega_1=(I_2-I_3)\,\Omega_2\Omega_3\quad\text{and cyclically}
 \end{equation}
-(rb1-2). This is the case $G=SO(3)$ of Arnold's description of a left-invariant Lagrangian $\tfrac12\langle\xi,A\xi\rangle$ on a Lie group: with
+. This is the case $G=SO(3)$ of Arnold's description of a left-invariant Lagrangian $\tfrac12\langle\xi,A\xi\rangle$ on a Lie group: with
 $\mu=A\xi$ the motion obeys $\dot\mu=\ad_\xi^{\!\top}\mu$, and the solutions are the geodesics of the left-invariant metric $A$
 \cite{Arnold66,ArnoldKhesin98}. The variations $\delta\xi=\dot\Sigma+[\xi,\Sigma]$ are those of Euler--Poincar\'e reduction \cite{MarsdenRatiu99,HolmMarsdenRatiu98}.
 The steady rotations about the axes of largest and smallest moment are stable, and those about the intermediate axis are unstable: for
 $(I_1,I_2,I_3)=(1,2,3)$ the linearisations have characteristic polynomials $\lambda(\lambda^2+\tfrac13\Omega^2)$, $\lambda(\lambda^2-\tfrac13\Omega^2)$ and
-$\lambda(\lambda^2+\Omega^2)$ (rb1-5).
+$\lambda(\lambda^2+\Omega^2)$.
 
 \subsection{Lie--Poisson structure and conservation laws}
 \label{sec:rb:lp}
@@ -62,7 +62,7 @@ On $\so3^*\cong\R^3$ the Lie--Poisson bracket and the Hamiltonian are
 \label{eq:rb:lp}
 \{F,K\}(\mathbf M)=-\mathbf M\cdot(\nabla F\times\nabla K),\qquad H=\tfrac12\,\mathbf M\cdot\mathbb I^{-1}\mathbf M ,
 \end{equation}
-and $\dot{\mathbf M}=\{\mathbf M,H\}$ is \eqref{eq:rb:euler} (rb1-1, rb1-2). Three conservation laws follow, of three different kinds (rb1-3). The
+and $\dot{\mathbf M}=\{\mathbf M,H\}$ is \eqref{eq:rb:euler}. Three conservation laws follow, of three different kinds. The
 energy $H$ is conserved because it generates the flow. The Casimir $|\mathbf M|^2$ Poisson-commutes with every function, whatever the Hamiltonian;
 its level sets, the spheres, are the symplectic leaves. The spatial angular momentum $\mathbf m=R\mathbf M$ is the Noether charge of the left
 action $R\mapsto QR$. Reduction thus takes the six-dimensional $T^*SO(3)$ to the three-dimensional $\so3^*$ and then to two-dimensional
@@ -75,17 +75,18 @@ A body that also moves has the group of rigid motions as its configuration space
 product $(\theta,\mathbf x)(\theta',\mathbf x')=(\theta+\theta',\mathbf x+e^{\theta J}\mathbf x')$, $J=\bigl(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\bigr)$, and
 the Lie algebra $\R\hat g\ltimes_J\R^2$ with $[\hat g,X]=JX$. For the Lagrangian $\tfrac12I\dot\theta^2+\tfrac12\,\mathbf u^{\!\top}N^{-1}\mathbf u$ in the
 body velocity $\mathbf u=e^{-\theta J}\dot{\mathbf x}$, with $I>0$ and $N^{-1}$ a positive translational inertia, the coordinates $(h,p)$ of
-$\mathfrak{se}(2)^*$ have the brackets $\{h,p_1\}=-p_2$, $\{h,p_2\}=p_1$, $\{p_1,p_2\}=0$ and the Casimir $|p|^2$ (rb1-6). With
+$\mathfrak{se}(2)^*$ have the brackets $\{h,p_1\}=-p_2$, $\{h,p_2\}=p_1$, $\{p_1,p_2\}=0$ and the Casimir $|p|^2$. With
 $H=h^2/(2I)+\tfrac12p^{\!\top}Np$,
 \begin{equation}
 \label{eq:rb:se2}
 \dot p=\frac hI\,J^{\!\top}p,\qquad \dot h=-\,p^{\!\top}JNp,\qquad \dot\theta=\frac hI,\qquad \dot{\mathbf x}=e^{\theta J}Np .
 \end{equation}
 On a leaf $p=e^{-\theta J}p_0$. With $N=\operatorname{diag}(a,b)$ and $p_0=(|p_0|,0)$ the rotation obeys $I\ddot\theta=\tfrac12(a-b)|p_0|^2\sin2\theta$, a
-pendulum in the doubled angle; with $a=b$ the body rotates uniformly and translates uniformly, the two motions decoupled (rb1-7). The spatial
+pendulum in the doubled angle; with $a=b$ the body rotates uniformly and translates uniformly, the two motions decoupled. The spatial
 momentum $p_s=e^{\theta J}p$ and the quantity $J_s=h+p_s^{\!\top}J\mathbf x$, the total angular momentum about the origin, are conserved for every
-$N$ (rb1-8). For a body symmetric about two perpendicular axes this is Kirchhoff's description of planar motion through an ideal fluid at rest at
-infinity, with the mass of the body and the added masses of the fluid in $N^{-1}$ \cite{Kirchhoff1870,Lamb1932}. It is the benchmark that \cref{sec:esmap} needs: the closure of \cref{sec:closure} has the same form, with three
+$N$. For a body symmetric about two perpendicular axes this is the planar case of Kirchhoff's equations for a rigid body in an ideal fluid at rest at
+infinity \cite[\S1]{Kirchhoff1870}, as treated by Lamb \cite{Lamb1932}, with the mass of the body and the added masses of the fluid in $N^{-1}$.
+It is the benchmark that \cref{sec:esmap} needs: the closure of \cref{sec:closure} has the same form, with three
 planes in place of one.
 
 In this chapter a system is \emph{of rigid-body type} when it is the Lie--Poisson system of a left-invariant Lagrangian on a group of rotations,
@@ -114,7 +115,10 @@ Let $X(\tau)\in\R^N$ be an interior configuration, $g$ a constant real $N\times 
 \alpha_\pm:=\partial_\tau\pm\kappa g,\qquad \mathcal L=\frac m2\,\bigl|\alpha_+X\bigr|^2=\frac m2\,\bigl|\dot X+\kappa gX\bigr|^2 .
 \end{equation}
 Only the product $\kappa g$ appears: $\kappa=c/\ell$ carries the conversion of \eqref{eq:kappa} and $g$ its direction. The Lagrangian is the
-square of a single first-order operator, which is what makes it the natural object to ask Clifford questions of.
+square of a single first-order operator, which is what makes it the natural object to ask Clifford questions of. For antisymmetric $g$,
+\eqref{eq:alpha} is the Lagrangian of a free particle in a frame rotating with angular velocity $\kappa g$, and \eqref{eq:Eg} contains the
+Coriolis and centrifugal terms \cite[\S39]{LandauLifshitz1}; the solutions \eqref{eq:gensol} with $p_0\neq0$ are then straight lines seen from
+that frame.
 
 \begin{proposition}[Momentum and force]
 \label{prop:force}
@@ -348,11 +352,12 @@ the frequencies are commensurate). Zero eigenvalues give constant solutions and 
 nonzero solution bounded for all times. On Minkowski space $\R^{1,3}$ at most a single two-plane can bind; on $\R^{3,3}$ all six directions can,
 simultaneously and at one frequency.
 \end{proposition}
+\checks{a3-11}
 
 A non-real spectrum is not enough. For $\eta=\operatorname{diag}(1,-1)$ the operator $G=\bigl(\begin{smallmatrix}1&-1\\1&1\end{smallmatrix}\bigr)$ is
 $\eta$-self-adjoint and diagonalisable with eigenvalues $1\pm i$, and $X(\tau)=e^{\kappa\tau}(\cos\kappa\tau,\sin\kappa\tau)$ solves $\ddot X=\kappa^2G^2X$:
 the oscillation is exponentially modulated, and no nonzero solution of this block is bounded on $\R$. Hence the restriction to the purely
-imaginary spectrum, $\operatorname{spec}G\subset\R\cup i\R$ being the case in which the two subspaces agree (a3-11, exact).
+imaginary spectrum, $\operatorname{spec}G\subset\R\cup i\R$ being the case in which the two subspaces agree (exact).
 
 The statement concerns the whole subspace $V_{\rm osc}$. Let $\eta=\bigl(\begin{smallmatrix}0&K\\K&0\end{smallmatrix}\bigr)$ on $\R^4$, with
 $K=\operatorname{diag}(1,-1)$. For the diagonalisable $G=\operatorname{diag}(J_2,J_2)$, which is $\eta$-self-adjoint, the plane of one conjugate
@@ -868,7 +873,7 @@ $(1-2s)/\sqrt{1+2s}=2/\sqrt{1+2s}-\sqrt{1+2s}$ with $s=\sin^2\theta$, the displa
 \Delta x=\bigl(8K(-2)-4E(-2)\bigr)e_1\approx0.6336081022\,e_1 ,
 \]
 with $K(m)=\int_0^{\pi/2}(1-m\sin^2t)^{-1/2}dt$ and $E(m)=\int_0^{\pi/2}(1-m\sin^2t)^{1/2}dt$ the complete elliptic integrals in the parameter $m$
-\cite{DLMF}. A numerical integration of the full system, frame included, reproduces this value to ten digits and returns $h$ and $p$ to their
+\cite[\S19.2]{DLMF}. A numerical integration of the full system, frame included, reproduces this value to ten digits and returns $h$ and $p$ to their
 initial values after each turn.
 \end{example}
 
@@ -1039,8 +1044,9 @@ $\dot\bB=0$, $\dot\bE=\tfrac2m\bE\times\bB$: the magnetic half is frozen and the
 $G^{\!\top}A^{-1}G=-A^{-1}$ form a twelve-dimensional family of holomorphic Euler tops $\dot Z=Z\times MZ$ with $M$ complex symmetric; they are Liouville
 integrable and never positive definite.
 
-At the rungs $n=(N^2-1)/3$ with $3\nmid N$, that is $(N,n)=(2,1),(4,5),(5,8),\dots$, the compact half of the balanced form $\slr{N,\C}_\R$ is $\su N$,
-which is Zeitlin's finite truncation of two-dimensional incompressible Euler flow \cite{Zeitlin91}. Giving the 't~Hooft clock--shift modes the
+At the rungs $n=(N^2-1)/3$ with $3\nmid N$, that is $(N,n)=(2,1),(4,5),(5,8),\dots$, the compact half of the balanced form $\slr{N,\C}_\R$ is $\su N$;
+for odd $N$, with Zeitlin's basis, it is his finite truncation of two-dimensional incompressible Euler flow \cite{Zeitlin91}, and for even $N$, such
+as $N=2$ and $N=4$, it is the same Lie--Poisson system without that identification. Giving the 't~Hooft clock--shift modes the
 discrete-Laplacian inertia, numerical integration at $N=4$ and $N=5$ conserves energy and enstrophy to $10^{-12}$ and moves up to $37\%$ of the
 energy and $54\%$ of the enstrophy between Laplacian shells: transfer between scales inside the frame. With either of the arena's own inertias the same
 data are exact equilibria, because both $\id$ and $\eta$ restrict to multiples of the invariant form on $\su N$. What the frame lacks for a fluid is
@@ -1179,7 +1185,7 @@ the substitution $\sin(\xi/2)=\sin(\xi_0/2)\sin t$.
 \end{proof}
 
 The proposition is fixed, as a corollary of \cref{thm:pendulum}, which it linearises; the period is the inherited one of the pendulum
-\cite{DLMF}. By \cref{cor:constrate}, with Lorentz-class inertia the rate is constant and nonzero exactly when $R_0=0$, that is when $\nu=0$ or
+\cite[\S19.2]{DLMF}. By \cref{cor:constrate}, with Lorentz-class inertia the rate is constant and nonzero exactly when $R_0=0$, that is when $\nu=0$ or
 the momentum field is null, and $h(0)\neq0$; then $U\equiv0$ and $\theta=h\tau/I_0$ is an exact flat direction. For duality-class inertia, $[N,G]=0$, the rate is constant for all data
 (\cref{thm:inertiareq}(iii), \cref{thm:drift}), and the potential $U(\theta)=\tfrac12p_0^{\!\top}e^{\theta G}Ne^{-\theta G}p_0=\tfrac12p_0^{\!\top}Np_0$ is
 constant, in general not zero. The remaining case is the following.
@@ -1300,7 +1306,14 @@ exponential, and $-TJ=-e_1J^2=e_1$.
 \end{proof}
 
 The proposition is inherited: it is the realification of $\psi=e^{\mp im\lambda}\psi_0$ on $\beta=\pm1$, at angular frequency $mc^2/\hbar$
-in restored units, de Broglie's internal clock \cite{deBroglie1925}. The second rotation belongs to the frame: the
+in restored units, de Broglie's internal clock \cite{deBroglie1925}. The generator $T=e_1e_2e_3$ is the volume of the temporal
+triple and commutes with its rotations. For every unit clock $\hat n\in V^+$, $T=\hat n\,J(\hat n)$ with $J(\hat n):=\hat nT$ the unit bivector
+of $V^+$ about $\hat n$, which commutes with $\hat n$ and squares to $-1$; on the eigenspaces $\hat n=\pm1$ the rest flow is therefore
+$e^{\mp m\lambda J(\hat n)}$, the rotation about the time direction, whichever clock is chosen (fixed; \cref{sec:radial-time}). At $\hat n=e_1$,
+$J(e_1)=e_2e_3=J$.
+\checks{rt7-1, rt7-2, rt7-3; exact}
+
+The second rotation belongs to the frame: the
 orbits without momentum of the split-form interior are the duality rotations $z\mapsto e^{-i\kappa\tau}z$ of angular frequency $\kappa=c/\ell$,
 along which $q$ turns at $2\kappa$, and the duality rotations of the other sense carry all the momentum (\cref{prop:orbitsEM}(i)--(ii),
 \cref{en:interior}(iii)); the sense without momentum is singled out by the momentum, not by duality.
@@ -1433,7 +1446,7 @@ Under \cref{cl:quant}:
 \item $h$ has spectrum $\hbar(\Z+\delta)$. On the leaves on which $U$ is constant ($R_0=0$, or duality-class inertia) the levels are
 $E^{\rm rot}_n=\hbar^2(n+\delta)^2/(2I_0)$, plus the constant $\tfrac12p_0^{\!\top}Np_0$ in the duality class, the rates are
 $\kappa_n=(n+\delta)\hbar/I_0$, and $E^{\rm rot}_{n+1}-E^{\rm rot}_n=\tfrac\hbar2(\kappa_n+\kappa_{n+1})$.
-\item If $R_0>0$ the Hamiltonian is a Mathieu operator \cite{Mathieu,DLMF} whose potential couples $e^{i(n+\delta)\theta}$ only to
+\item If $R_0>0$ the Hamiltonian is a Mathieu operator \cite{Mathieu}, \cite[\S28.2]{DLMF} whose potential couples $e^{i(n+\delta)\theta}$ only to
 $e^{i(n\pm2+\delta)\theta}$, so for every $\delta$ the parity of $n$ is conserved; it labels the eigenvalues $\pm e^{i\pi\delta}$ of the half-turn
 translation $\theta\mapsto\theta+\pi$. For $q_{\rm M}:=I_0R_0/(2m\hbar^2)\gg1$ the lowest gap in either parity sector is
 $\hbar\Omega-\hbar^2/(2I_0)+O(q_{\rm M}^{-1/2}\hbar^2/I_0)$, and the two sectors are degenerate up to tunnelling.
@@ -1466,7 +1479,7 @@ factor $\tfrac12$ is built in, and $mc^2$ appears only as $\hbar$ times the rate
 
 The preceding sections speak of a rotor, an inertia, a Lie--Poisson system and Euler--Arnold equations. This section states the
 identification with a rigid body as a map, and tests whether the map preserves equations, brackets, conserved quantities and degrees of freedom.
-The checks are rb2-1 to rb2-15.
+The checks are listed in Appendix~D.
 
 \subsection{The map}
 \label{sec:esmap:map}
@@ -1476,9 +1489,10 @@ form of \cref{prop:groupred}: its configuration is $(\theta,x)$ in the group $S$
 where $\theta$ is the rotor angle and $x\in V=\R^{3,3}$ the frame, with body form $X=e^{-\theta G}x$. Its Lagrangian is
 $\tfrac12I_0\dot\theta^2+\tfrac m2\,\eta(u,u)$ in the body velocity $u=e^{-\theta G}\dot x$, or $\tfrac m2|u|^2$ for the positive form. The evolution
 parameter is the interior parameter $\tau$, with the dimension of a time; this chapter does not relate it to the time read by a clock
-(\cref{assum:clockred}).
+(\cref{assum:clockred}); nor does the radial reading of \cref{sec:radial-time}, in which the time read by a clock is the radius of the
+temporal triple.
 With $X$ a length, the convention of \cref{cl:scalings}(i), the units are those of \cref{tab:esmap}, and both equations of \eqref{eq:LProtor}
-are dimensionally consistent (rb2-12): $h$ is an angular momentum, $p$ a linear momentum and $I_0$ a moment of inertia.
+are dimensionally consistent: $h$ is an angular momentum, $p$ a linear momentum and $I_0$ a moment of inertia.
 
 \begin{table}[t]
 \centering\small
@@ -1497,7 +1511,7 @@ bracket & \eqref{eq:rb:lp} & \cref{sec:rb:se2} & \eqref{eq:restLPgen}\\
 \bottomrule
 \end{tabular}
 \caption{The identification as a map: the closure of \cref{sec:closure} beside the free rigid body and the planar body of \cref{sec:rigidbody}.
-Units with $X$ a length (\cref{cl:scalings}); checks rb2-12.}
+Units with $X$ a length (\cref{cl:scalings}); checks: Appendix~D.}
 \label{tab:esmap}
 \end{table}
 
@@ -1535,22 +1549,23 @@ $-|\nu w(p_0)|/(2m)$.
 \begin{proof}
 (i) For $\mu=(h,p)$ and $\nabla F=(F_h,\nabla_pF)\in\mathfrak s$, $[\nabla F_1,\nabla F_2]=F_{1,h}G\nabla_pF_2-F_{2,h}G\nabla_pF_1$, and
 $-\langle\mu,[\nabla F_1,\nabla F_2]\rangle$ is \eqref{eq:restLPgen}; the equations are \cref{prop:LP}, for general $N$. On $(e_1,e_4)$, $G$ is
-$\bigl(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\bigr)$ and $\{h,p_1\}=-p_4$, $\{h,p_4\}=p_1$ (rb2-1, rb2-2, rb2-4). $G^{\!\top}=-G$, so
+$\bigl(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\bigr)$ and $\{h,p_1\}=-p_4$, $\{h,p_4\}=p_1$. $G^{\!\top}=-G$, so
 $e^{\theta G}\in SO(6)$ rotates each pairing plane by $\theta$. (ii) The rank is that of $\{h,p_j\}=(Gp)_j$, $\{p_i,p_j\}=0$; the five Casimirs are
-\cref{cl:frozen}(ii) (rb2-3). $[\mathfrak s,\mathfrak s]=V$ and $[V,V]=0$. A homomorphism from the simple $\so3$ has kernel $0$ or $\so3$, and
+\cref{cl:frozen}(ii). $[\mathfrak s,\mathfrak s]=V$ and $[V,V]=0$. A homomorphism from the simple $\so3$ has kernel $0$ or $\so3$, and
 its image cannot be a copy of $\so3$ inside the solvable $\mathfrak s$. The image of $\mathfrak s$ in $\so3$ is solvable, and $\so3$ has no
-two-dimensional subalgebra, since for independent $\mathbf a,\mathbf b$ the vector $\mathbf a\times\mathbf b$ is nonzero and orthogonal to both (rb2-14).
+two-dimensional subalgebra, since for independent $\mathbf a,\mathbf b$ the vector $\mathbf a\times\mathbf b$ is nonzero and orthogonal to both.
 (iii) $\dot p=-\dot\theta Gp$ gives $\tfrac{d}{d\tau}(e^{\theta G}p)=0$. With $\dot x=e^{\theta G}Np$ and $p_s^{\!\top}Ge^{\theta G}=p^{\!\top}G$, since $G$
-commutes with $e^{\theta G}$ and $(e^{\theta G})^{\!\top}=e^{-\theta G}$, one has $\dot J_s=-p^{\!\top}GNp+p^{\!\top}GNp=0$ (rb2-5). (iv) Count from (ii)
-(rb2-13). (v) If $[N,G]=0$ then $GN$ is antisymmetric and $p^{\!\top}GNp=0$. For the Lorentz class, $-p^{\!\top}GNp=\Im(\nu w(p))/m$ and
-$\tfrac12p^{\!\top}Np=\Re(\nu w(p))/(2m)$, and the characteristic polynomial of $N$ is $(\lambda^2-|\nu|^2/m^2)^3$ (rb2-6, rb2-7). (vi) For $\nu\neq0$, along an
-eigenvector of $-|\nu|/m$, $H\to-\infty$ (at $\nu=0$, $H=h^2/(2I_0)$). On a leaf $w(p)=e^{2i\theta}w(p_0)$, and $\Re(\nu w)\ge-|\nu w(p_0)|$ (rb2-8).
+commutes with $e^{\theta G}$ and $(e^{\theta G})^{\!\top}=e^{-\theta G}$, one has $\dot J_s=-p^{\!\top}GNp+p^{\!\top}GNp=0$. (iv) Count from (ii)
+. (v) If $[N,G]=0$ then $GN$ is antisymmetric and $p^{\!\top}GNp=0$. For the Lorentz class, $-p^{\!\top}GNp=\Im(\nu w(p))/m$ and
+$\tfrac12p^{\!\top}Np=\Re(\nu w(p))/(2m)$, and the characteristic polynomial of $N$ is $(\lambda^2-|\nu|^2/m^2)^3$. (vi) For $\nu\neq0$, along an
+eigenvector of $-|\nu|/m$, $H\to-\infty$ (at $\nu=0$, $H=h^2/(2I_0)$). On a leaf $w(p)=e^{2i\theta}w(p_0)$, and $\Re(\nu w)\ge-|\nu w(p_0)|$.
+\checks{rb2-1, rb2-2, rb2-4, rb2-3, rb2-14, rb2-5, rb2-13, rb2-6, rb2-7, rb2-8, rb2-15}
 \end{proof}
 
 The theorem is fixed. Items (i) and (iii) restate \cref{prop:LP,prop:groupred,thm:drift} in the language of \cref{sec:rigidbody}. The conserved $J_s$ is the momentum map
 of semidirect-product mechanics \cite{HolmMarsdenRatiu98,MarsdenRatiu99}; it and items (ii), (iv), (v) and (vi) are computed here for this closure. A numerical integration of the full closure, rotor, momentum and
 frame, with Lorentz-class inertia keeps $H$, $|p|^2$, $|w(p)|$, $p_s$ and $J_s$ to $2.4\times10^{-10}$ or better over $\tau\in[0,200]$, while $h$
-varies over a range $0.737$: the rotor and the frame exchange angular momentum, and their total is conserved (rb2-15; \cref{tab:numerics}).
+varies over a range $0.737$: the rotor and the frame exchange angular momentum, and their total is conserved (\cref{tab:numerics}).
 
 The verdict is therefore two-sided. As a structure the identification holds. The closure is a Lie--Poisson system of a left-invariant
 Lagrangian on a group of rotations and translations, its reduced motion on every leaf is one rotation angle, and on each pairing plane its
@@ -1569,13 +1584,12 @@ Five pairs of notions must be kept apart by a rigid-body reading. In the arena t
 \begin{enumerate}[label=(\arabic*),leftmargin=2.2em]
 \item \emph{An internal rotation and the orientation of a body.} The rotor group $e^{\theta G}$ commutes with the whole of
 $\mathfrak{gl}(3,\C)=\{A:[A,G]=0\}$: it is the centre $U(1)$ of $U(3)$ acting on $\C^3=\R^6$. It fixes no nonzero vector unless
-$\theta\in2\pi\Z$, since $\det(e^{\theta G}-\id)=(2-2\cos\theta)^3$, and it is an isometry of $\eta$ only for $\theta\in\pi\Z$ (rb2-9, rb2-10;
-\cref{cl:norel}(ii)). In the field-strength reading it is the duality rotation $z\mapsto e^{i\theta}z$ (\cref{thm:pendulum}). The orientation of a
+$\theta\in2\pi\Z$, since $\det(e^{\theta G}-\id)=(2-2\cos\theta)^3$, and it is an isometry of $\eta$ only for $\theta\in\pi\Z$ (\cref{cl:norel}(ii)). In the field-strength reading it is the duality rotation $z\mapsto e^{i\theta}z$ (\cref{thm:pendulum}). The orientation of a
 body is an element of $SO(3)$ acting on the directions of space, and every such element fixes its axis. The rotor angle is a phase: it has no
 axis, so it can point nowhere and precess about nothing.
 \item \emph{A full dynamical rotor and a rate-clamped reduction.} The clamped interiors of \cref{sec:shifted,sec:neutral} are the reductions
 $\theta=\kappa\tau$ of the closure (\cref{prop:groupred}). A clamped motion solves the closure exactly when $\dot h$ vanishes along it: always with
-duality-class inertia, and with Lorentz-class inertia only when $\nu w(p_0)=0$, that is for a null momentum field (rb2-11; \cref{cor:constrate}).
+duality-class inertia, and with Lorentz-class inertia only when $\nu w(p_0)=0$, that is for a null momentum field (\cref{cor:constrate}).
 Otherwise the clamped rate is the limit $\varepsilon\to0$ of a heavy rotor (\cref{cor:multiscale}), and the free rotor drifts the frame
 (\cref{thm:freedrift}).
 \item \emph{Bounded solutions and a Hamiltonian bounded below.} Every solution of the split-form interior is periodic (\cref{thm:neutral}), while
@@ -1589,6 +1603,14 @@ would be a binding energy. On the tower the analogous comparison is \cref{e2:pro
 the free threshold $m_1+m_2$, and the inequality is not a bound-state condition.
 \end{enumerate}
 
+\begin{remark}[The rotor is not a temporal rotation]
+\label{rem:G-not-isotropic}
+The binding root $G$ commutes with a rotation $\mathrm{diag}(A,B)$ of $V^+\oplus V^-$, $A,B\in\mathfrak{so}(3)$, exactly when $A=B$. No rotation
+of the temporal triple alone preserves $G$, so the interior frame dynamics of this chapter is not invariant under the temporal isotropy of
+\cref{sec:radial-time}; it is invariant under the diagonal rotations, which turn the temporal and spatial triples together (fixed).
+\checks{rt7-4, rt7-5, rt7-6; exact}
+\end{remark}
+
 Item (1) fixes how far a rigid-body vocabulary carries in this chapter. ``Rotor'' and ``inertia'' name the structure of \cref{thm:esmap}, and
 ``rotation'' names the internal phase of item (1); none of them refers to a body in space.
 
@@ -1598,7 +1620,7 @@ Item (1) fixes how far a rigid-body vocabulary carries in this chapter. ``Rotor'
 This section is a bounded extension. Rigid-body rotation and the orbital motion of a centre of mass are different systems. The first lives on
 $SO(3)$, the second in $\R^3$, and in the Newtonian two-body problem they separate exactly for spherically symmetric bodies and are coupled by a
 gravitational torque otherwise. A comparison with the arena therefore needs a map, which is stated first. The benchmark is Newtonian, and its
-potential is assumed. The checks are rb3-1 to rb3-13, and the numerical runs are collected in \cref{tab:numerics}.
+potential is assumed. The checks are listed in Appendix~D, and the numerical runs are collected in \cref{tab:numerics}.
 
 \subsection{Two maps}
 \label{sec:orbital:maps}
@@ -1679,16 +1701,17 @@ $c_-=e_1$ and $c_+=e_2$ the image $q=2\cos2\kappa\tau$ passes through the origin
 
 \begin{proof}
 (i) The Euler--Lagrange equations of $\tfrac m2[(\dot x^2-\dot y^2)-\kappa^2(x^2-y^2)]-m\kappa\,\tfrac{d}{d\tau}(xy)$, which is \eqref{eq:splitL}
-on the plane by \cref{thm:EBsplit} (rb3-1). Periodicity and the half-period identity are read off the general solution, and Kepler's third law
-scales as stated (rb3-2). (ii) Under $(\delta x,\delta y)=(y,x)$ the Lagrangian changes by $\tfrac{d}{d\tau}\bigl(-m\kappa(x^2+y^2)\bigr)$, and Noether's
+on the plane by \cref{thm:EBsplit}. Periodicity and the half-period identity are read off the general solution, and Kepler's third law
+scales as stated. (ii) Under $(\delta x,\delta y)=(y,x)$ the Lagrangian changes by $\tfrac{d}{d\tau}\bigl(-m\kappa(x^2+y^2)\bigr)$, and Noether's
 theorem gives the charge. Under $(\delta x,\delta y)=(-y,x)$ the change has the nonzero Euler--Lagrange expression $2m(\ddot y+\kappa^2y)$ in
-$x$, so it is not a total derivative (rb3-1). (iii) $z^2-4c_-c_+=(c_-e^{-i\kappa\tau}-c_+e^{i\kappa\tau})^2$, so
-$|q|+|q-4c_-c_+|=|z|^2+|c_-e^{-i\kappa\tau}-c_+e^{i\kappa\tau}|^2=2(|c_-|^2+|c_+|^2)$ (rb3-3); this is Bohlin's observation \cite{Bohlin1911}. The equation
+$x$, so it is not a total derivative. (iii) $z^2-4c_-c_+=(c_-e^{-i\kappa\tau}-c_+e^{i\kappa\tau})^2$, so
+$|q|+|q-4c_-c_+|=|z|^2+|c_-e^{-i\kappa\tau}-c_+e^{i\kappa\tau}|^2=2(|c_-|^2+|c_+|^2)$; this is Bohlin's observation \cite{Bohlin1911}. The equation
 for $Q$ is the Levi-Civita transformation \cite{LeviCivita1920}. One checks it directly, using $|\dot z|^2+\kappa^2|z|^2=2\kappa^2a_K$ along the orbit
-(rb3-4). (iv) $\mu_K\propto a_K$ by (iii); for instance $(c_-,c_+)=(1,\tfrac25)$ and $(1,\tfrac45)$ give $\mu_K=\tfrac{116}{25}$ and $\tfrac{164}{25}$ at
-$\kappa=\lambda=1$ (rb3-5). With $\alpha_-=c_-\cdot c_-$, $\alpha_+=c_+\cdot c_+$, $\alpha_0=2c_-\cdot c_+$ and $u_-=\sqrt{\alpha_-}e^{-i\kappa\tau}$,
+. (iv) $\mu_K\propto a_K$ by (iii); for instance $(c_-,c_+)=(1,\tfrac25)$ and $(1,\tfrac45)$ give $\mu_K=\tfrac{116}{25}$ and $\tfrac{164}{25}$ at
+$\kappa=\lambda=1$. With $\alpha_-=c_-\cdot c_-$, $\alpha_+=c_+\cdot c_+$, $\alpha_0=2c_-\cdot c_+$ and $u_-=\sqrt{\alpha_-}e^{-i\kappa\tau}$,
 $u_+=\sqrt{\alpha_+}e^{i\kappa\tau}$, the image is $q=\alpha_0+u_-^2+u_+^2$ with $u_-u_+$ constant. So $q-\alpha_0\mp2u_-u_+=(u_-\mp u_+)^2$, and
-$|q-F_+|+|q-F_-|=2(|\alpha_-|+|\alpha_+|)$ for $F_\pm=\alpha_0\pm2\sqrt{\alpha_-\alpha_+}$ (rb3-6).
+$|q-F_+|+|q-F_-|=2(|\alpha_-|+|\alpha_+|)$ for $F_\pm=\alpha_0\pm2\sqrt{\alpha_-\alpha_+}$.
+\checks{rb3-1, rb3-2, rb3-3, rb3-4, rb3-5, rb3-6, rb3-11}
 \end{proof}
 
 Items (i), (ii) and (iv) are fixed; (iii) is inherited and applied to the arena's own $q$ \cite{Bohlin1911,LeviCivita1920,ArnoldHuygens}.
@@ -1696,7 +1719,7 @@ In Bertrand's dichotomy the interior realises the Hooke family, not the Kepler f
 arena's invariant $q$, but the inverse-square law does not follow. The time change, with its free scale $\lambda$, is put in by hand. The coupling
 $\mu_K$ is a property of each orbit, not of the force. And the map works plane by plane. In three dimensions the Kepler problem is regularised
 through the Kustaanheimo--Stiefel map $\R^4\to\R^3$ under a bilinear constraint \cite{KustaanheimoStiefel65}; the arena's
-$q\colon\C^3\to\C$ is not that map. The numerical test rb3-11 integrates an interior orbit with the new time and, independently, the
+$q\colon\C^3\to\C$ is not that map. A numerical test (Appendix~D) integrates an interior orbit with the new time and, independently, the
 Kepler orbit of its image. They agree to $2.5\times10^{-9}$ over ten Kepler periods (\cref{tab:numerics}): the equivalence is exact, and it is
 an equivalence of orbits, not of laws.
 
@@ -1720,11 +1743,12 @@ duality pendulum is autonomous and has one family of equilibria.
 \end{proposition}
 
 \begin{proof}
-(i) Substitution, with $\sin(2\gamma+\pi)=-\sin2\gamma$ and $\Omega^2=2R_0/(mI_0)$ (rb3-7). (ii) The torque is proportional to $B-A$ (rb3-8); for the
+(i) Substitution, with $\sin(2\gamma+\pi)=-\sin2\gamma$ and $\Omega^2=2R_0/(mI_0)$. (ii) The torque is proportional to $B-A$; for the
 closure see \cref{thm:esmap}(iii) and (v). (iii)
 $H_j(e)=\tfrac1{2\pi}\int_0^{2\pi}(a/r)^3\cos(2f-2jnt)\,d(nt)$, with $t$ measured from pericentre, computed by quadrature; at $e=0.05$ it
 agrees with the series $H_{1/2}(e)=-\tfrac e2+\tfrac{e^3}{16}$, $H_1(e)=1-\tfrac52e^2+\tfrac{13}{16}e^4$ and $H_{3/2}(e)=\tfrac72e-\tfrac{123}{16}e^3$
-to $1.2\times10^{-6}$ (rb3-9).
+to $1.2\times10^{-6}$.
+\checks{rb3-7, rb3-8, rb3-9, rb3-12, rb3-13}
 \end{proof}
 
 Items (i) and (ii) are fixed; the spin--orbit facts in (iii) are inherited \cite{GoldreichPeale66,MurrayDermott99}. The equivalence in (i) is one of
@@ -1733,10 +1757,10 @@ the closure from the inertia and the rest energy of the momentum field, $R_0=2|\
 orbit. In the closure the angular momentum $h$ is exchanged with the frame, whose motion is the drift of \cref{thm:freedrift}, a translation in
 $\R^{3,3}$ and not an orbit. Two numerical runs make the boundary visible (\cref{tab:numerics}, \cref{fig:orbital}). On a circular orbit the
 spin--orbit angle and the rotor of the closure, integrated independently from corresponding data, agree to $5.1\times10^{-10}$ rad over $50$ orbits
-(rb3-12). On an orbit of eccentricity $0.2$, a body started at pericentre with spin rate $1.52\,n$ librates in the $3{:}2$ resonance for these
+. On an orbit of eccentricity $0.2$, a body started at pericentre with spin rate $1.52\,n$ librates in the $3{:}2$ resonance for these
 initial data, with mean spin rate $1.49988\,n$ over orbits $200$ to $1000$; the model has no tidal dissipation, so this is libration, not
 capture. The duality pendulum with the same initial data keeps its own mean rate $1.51855\,n$, which is the
-closed-form value for the circular orbit (rb3-13).
+closed-form value for the circular orbit.
 
 \subsection{Numerical examples}
 \label{sec:orbital:numerics}
@@ -1744,8 +1768,8 @@ closed-form value for the circular orbit (rb3-13).
 \Cref{tab:numerics} collects the numerical runs of this chapter: each tests an equivalence or its failure. Units are dimensionless. The orbital
 runs take $GM=a=1$, so that the mean motion is $n=1$ and the orbital period $2\pi$; the closure takes $m=I_0=1$. The solver is the explicit
 Runge--Kutta method DOP853 of order eight \cite{HairerNorsettWanner93}, as implemented in SciPy \cite{Virtanen2020}, with the tolerances shown.
-The environment is recorded with the run outputs in \path{reproducibility/selected-results/v1.0.1/} (Python 3.13, NumPy 2.5, SciPy 1.18), and the
-checks are listed in \cref{app:manifest}. The commands are
+The environment is recorded with the run outputs in \path{reproducibility/selected-results/v1.0.2/} (Python 3.13, NumPy 2.5, SciPy 1.18), and the
+checks are listed in \cref{app:repro}. The commands are
 \texttt{python3} \path{verification/ch04_rigid_body/rb2_es_map.py} and \texttt{python3} \path{verification/ch04_rigid_body/rb3_orbital.py} \texttt{-{}-write-data}, which also writes
 the data of \cref{fig:orbital}(b).
 
@@ -1755,11 +1779,11 @@ the data of \cref{fig:orbital}(b).
 \toprule
 check & system and initial data & tolerance & invariant drift & result\\
 \midrule
-rb2-15 & closure, $\nu=1+\tfrac i2$; $\theta=0$, $h=1.1$, $p=(1,0.3,-0.2,0.1,0.4,-0.5)$, $x=0$; $\tau\le200$ & $10^{-12}$ & $H$, $|p|^2$, $|w|$, $p_s$: $\le7.4\times10^{-11}$; $J_s$: $2.4\times10^{-10}$ & $h$ varies by $0.737$; rotor and frame exchange angular momentum\\
-rb3-10 & Kepler, $\mu=a=1$, $e=0.5$, pericentre; $100$ periods & $10^{-12}$ & $E$: $4.5\times10^{-10}$; $|\mathbf L|$: $1.6\times10^{-10}$; $\mathbf A$: $1.9\times10^{-10}$ & return to pericentre within $3.3\times10^{-7}$; no apsidal precession\\
-rb3-11 & interior orbit $(c_-,c_+)=(1,\tfrac25)$, $\kappa=\lambda=1$, with $dt=\lambda|z|^2d\tau$; Kepler orbit, $\mu_K=4.64$, of its image; $10$ periods & $10^{-12}$ & -- & images agree to $2.5\times10^{-9}$; $\tau=10\pi$ is $t=10\times2\pi(a_K^3/\mu_K)^{1/2}$\\
-rb3-12 & spin--orbit, $e=0$, $(B-A)/C=0.01$, $\gamma(0)=0.5$, $\dot\gamma(0)=0$; closure, $N=0.015\,\eta^{-1}$, $p_0=e^1$; $50$ orbits & $10^{-11}$ & closure $H$: $1.1\times10^{-12}$ & angles agree to $5.1\times10^{-10}$ rad (libration)\\
-rb3-13 & spin--orbit, $e=0.2$, $(B-A)/C=10^{-3}$, $\theta(0)=f(0)=0$, $\dot\theta(0)=1.52\,n$; closure from the same data; $1000$ orbits & $10^{-11}$ & orbital energy: $4.0\times10^{-8}$ & spin--orbit librates in $3{:}2$, mean rate $1.49988\,n$; closure $1.51855\,n$ (closed form $1.51855\,n$)\\
+\chk{rb2-15} & closure, $\nu=1+\tfrac i2$; $\theta=0$, $h=1.1$, $p=(1,0.3,-0.2,0.1,0.4,-0.5)$, $x=0$; $\tau\le200$ & $10^{-12}$ & $H$, $|p|^2$, $|w|$, $p_s$: $\le7.4\times10^{-11}$; $J_s$: $2.4\times10^{-10}$ & $h$ varies by $0.737$; rotor and frame exchange angular momentum\\
+\chk{rb3-10} & Kepler, $\mu=a=1$, $e=0.5$, pericentre; $100$ periods & $10^{-12}$ & $E$: $4.5\times10^{-10}$; $|\mathbf L|$: $1.6\times10^{-10}$; $\mathbf A$: $1.9\times10^{-10}$ & return to pericentre within $3.3\times10^{-7}$; no apsidal precession\\
+\chk{rb3-11} & interior orbit $(c_-,c_+)=(1,\tfrac25)$, $\kappa=\lambda=1$, with $dt=\lambda|z|^2d\tau$; Kepler orbit, $\mu_K=4.64$, of its image; $10$ periods & $10^{-12}$ & -- & images agree to $2.5\times10^{-9}$; $\tau=10\pi$ is $t=10\times2\pi(a_K^3/\mu_K)^{1/2}$\\
+\chk{rb3-12} & spin--orbit, $e=0$, $(B-A)/C=0.01$, $\gamma(0)=0.5$, $\dot\gamma(0)=0$; closure, $N=0.015\,\eta^{-1}$, $p_0=e^1$; $50$ orbits & $10^{-11}$ & closure $H$: $1.1\times10^{-12}$ & angles agree to $5.1\times10^{-10}$ rad (libration)\\
+\chk{rb3-13} & spin--orbit, $e=0.2$, $(B-A)/C=10^{-3}$, $\theta(0)=f(0)=0$, $\dot\theta(0)=1.52\,n$; closure from the same data; $1000$ orbits & $10^{-11}$ & orbital energy: $4.0\times10^{-8}$ & spin--orbit librates in $3{:}2$, mean rate $1.49988\,n$; closure $1.51855\,n$ (closed form $1.51855\,n$)\\
 \bottomrule
 \end{tabular}
 \caption{Numerical runs of \cref{sec:esmap,sec:orbital}: DOP853, relative and absolute tolerance as shown, dimensionless units with $GM=a=1$ for the
@@ -1792,7 +1816,7 @@ orbits and $m=I_0=1$ for the closure. Drifts are maximal deviations over the run
 \end{tikzpicture}
 \caption{(a) Analytical. The interior orbit $z=e^{-i\varphi}+\tfrac25e^{i\varphi}$ in one pairing plane (blue), an ellipse centred on the centre of
 force, and its image $q=z^2$ (red), an ellipse with one focus at the origin and the other at $4c_-c_+=\tfrac85$ (\cref{prop:hooke}). (b) Numerical,
-check rb3-13. The spin rate averaged over each orbit, $(\theta(t+2\pi)-\theta(t))/2\pi$, of a body with $(B-A)/C=10^{-3}$ on an orbit of
+check (Appendix~D). The spin rate averaged over each orbit, $(\theta(t+2\pi)-\theta(t))/2\pi$, of a body with $(B-A)/C=10^{-3}$ on an orbit of
 eccentricity $0.2$, started at pericentre at $1.52\,n$, over the first $200$ orbits: it librates about the $3{:}2$ resonance (red), between
 $1.481\,n$ and $1.519\,n$, with a period of about $24$ orbits. The duality pendulum, which is the circular-orbit problem, keeps the rate
 $1.5186\,n$ (blue). Data: \texttt{manuscript/figures/ch04/spinrate\_\{so,es\}.dat},

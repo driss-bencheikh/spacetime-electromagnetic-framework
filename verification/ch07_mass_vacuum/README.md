@@ -71,3 +71,14 @@ python3 verification/ch07_mass_vacuum/a13_tensor_certificates.py
 
 a13-1 and a13-2, exact (rational arithmetic, about three minutes): the constant 3/8 of thm:potential (ii) on an integer basis of the (20',1)
 component, and the explicit isomorphism iota of prop:tensor with its norm and spectral identities (errata items 59 and 60).
+
+## Second variation, exact (v1.0.2)
+
+```bash
+python3 verification/ch07_mass_vacuum/a14_second_variation_certificates.py
+```
+
+a14-1 to a14-6, exact (rational matrices and exact modular ranks, about twenty seconds): the kernel basis of thm:kernelspace and its
+dimension 272; Phi_0, Q = 1/4 and T = 528 rebuilt exactly; H_F = -8(1 - Pi_nu) with rank 240; the invariant blocks of the second
+variation in tab:271 (thm:fullsecond), with the dimensions of the joint eigenspaces; and the threshold x = 27.
+

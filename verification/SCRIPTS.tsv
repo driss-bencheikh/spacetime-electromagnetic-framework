@@ -32,6 +32,7 @@ verification/ch06_chiral_matter/a4_audit_tower_chiral.py	7	2
 verification/ch06_chiral_matter/z3_core_structures.py	4	5
 verification/ch07_mass_vacuum/a11_kernel_structure.py	0	3
 verification/ch07_mass_vacuum/a13_tensor_certificates.py	2	0
+verification/ch07_mass_vacuum/a14_second_variation_certificates.py	6	0
 verification/ch07_mass_vacuum/a5_audit_vacuum_photon.py	5	2
 verification/ch07_mass_vacuum/a6_kernels_cp_certificates.py	5	0
 verification/ch07_mass_vacuum/a8_electroweak_numerical.py	0	9
@@ -64,4 +65,11 @@ verification/ch11_curvature_gravity/g2_metric_models.py	8	0
 verification/ch11_curvature_gravity/g3_projector_transport.py	7	0
 verification/ch12_causality/c1_selector_types.py	9	3
 verification/ch12_causality/c2_dynamics_brackets.py	9	0
+verification/ch12_causality/rt1_radial_reduction.py	2	0
+verification/ch12_causality/rt2_spherical_means.py	0	6
+verification/ch12_causality/rt3_isotropic_spinors.py	7	0
+verification/ch12_causality/rt4_null_directions.py	0	2
+verification/ch12_causality/rt5_locking.py	24	2
+verification/ch12_causality/rt6_locked_dynamics.py	11	2
+verification/ch12_causality/rt7_chapter4_remarks.py	6	0
 verification/ch15_ai_methodology/errata_review_2026_10_17.py	22	0

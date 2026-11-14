@@ -1,0 +1,1275 @@
+check	file	line	statement	environment	section	location	nearest_label_v101	sentence	in_manifest
+r3-1	01_clifford_geometry	334	r3:prop:octants	proposition	1.2 The octants and the octant group}	statement	r3:prop:octants		yes
+r3-2	01_clifford_geometry	334	r3:prop:octants	proposition	1.2 The octants and the octant group}	statement	r3:prop:octants		yes
+r3-3	01_clifford_geometry	334	r3:prop:octants	proposition	1.2 The octants and the octant group}	statement	r3:prop:octants		yes
+r3-4	01_clifford_geometry	353	r3:prop:octgroup	proposition	1.2 The octants and the octant group}	statement	r3:prop:octgroup		yes
+r3-5	01_clifford_geometry	353	r3:prop:octgroup	proposition	1.2 The octants and the octant group}	statement	r3:prop:octgroup		yes
+r3-6	01_clifford_geometry	375	r3:prop:clock	proposition	1.2 The octants and the octant group}	statement	r3:prop:clock		yes
+r3-7	01_clifford_geometry	406	r3:prop:fock	proposition	1.2 The exterior-algebra structure}	statement	r3:eq:Xfock		yes
+r3-8	01_clifford_geometry	433	r3:prop:gl3	proposition	1.2 The exterior-algebra structure}	statement	r3:prop:gl3		yes
+r2-1a	02_lorentz_structures	296	r2:prop:planes	proposition	2.2 Configuration, clock and the selected four-plane}	statement	r2:prop:planes		yes
+r2-1b	02_lorentz_structures	296	r2:prop:planes	proposition	2.2 Configuration, clock and the selected four-plane}	statement	r2:prop:planes		yes
+r2-5a	02_lorentz_structures	309	r2:prop:planes	proposition	2.2 Configuration, clock and the selected four-plane}	statement	r2:eq:K		yes
+r2-2a	02_lorentz_structures	337	r2:prop:cov	proposition	2.2 Configuration, clock and the selected four-plane}	statement	r2:prop:cov		yes
+r2-2b	02_lorentz_structures	337	r2:prop:cov	proposition	2.2 Configuration, clock and the selected four-plane}	statement	r2:prop:cov		yes
+r2-2c	02_lorentz_structures	338	r2:prop:cov	proposition	2.2 Configuration, clock and the selected four-plane}	statement	r2:prop:cov		yes
+r2-3a	02_lorentz_structures	362	r2:prop:J	proposition	2.2 Configuration, clock and the selected four-plane}	statement	r2:prop:J		yes
+r2-3c	02_lorentz_structures	362	r2:prop:J	proposition	2.2 Configuration, clock and the selected four-plane}	statement	r2:prop:J		yes
+r2-3b	02_lorentz_structures	362	r2:prop:J	proposition	2.2 Configuration, clock and the selected four-plane}	statement	r2:prop:J		yes
+r2-3d	02_lorentz_structures	363	r2:prop:J	proposition	2.2 Configuration, clock and the selected four-plane}	statement	r2:prop:J		yes
+r2-4a	02_lorentz_structures	385	r2:thm:i	theorem	2.2 Configuration, clock and the selected four-plane}	statement	r2:thm:i		yes
+r2-4c	02_lorentz_structures	386	r2:thm:i	theorem	2.2 Configuration, clock and the selected four-plane}	statement	r2:thm:i		yes
+r2-4d	02_lorentz_structures	386	r2:thm:i	theorem	2.2 Configuration, clock and the selected four-plane}	statement	r2:thm:i		yes
+r2-0b	02_lorentz_structures	397	r2:rem:minus	remark	2.2 Configuration, clock and the selected four-plane}	statement	r2:rem:minus		yes
+r1-14	02_lorentz_structures	589	none		2.4 The Dirac Lagrangian}	prose	r1:sec:dirac	\cref{sec:dirac} fixes the kernels and the conditions they must meet, not a normalised Lagrangian: the mass form $T=\gam	yes
+r1-36	02_lorentz_structures	599	none		2.4 The Dirac Lagrangian}	prose	r1:eq:LD	For a real Grassmann field $\psi:\R^{1,3}\to S\otimes\Lambda$, in Heaviside--Lorentz units with $\hbar=c=1$, \begin{equa	yes
+r1-15	02_lorentz_structures	628	r1:prop:dirac	proposition	2.4 The Dirac Lagrangian}	statement	r1:prop:dirac		yes
+r1-16	02_lorentz_structures	628	r1:prop:dirac	proposition	2.4 The Dirac Lagrangian}	statement	r1:prop:dirac		yes
+r1-17	02_lorentz_structures	630	r1:prop:dirac	proposition	2.4 The Dirac Lagrangian}	statement	r1:prop:dirac		yes
+r1-18	02_lorentz_structures	631	r1:prop:dirac	proposition	2.4 The Dirac Lagrangian}	statement	r1:prop:dirac		yes
+r1-19	02_lorentz_structures	654	r1:prop:dirac	proposition	2.4 The Dirac Lagrangian}	statement			yes
+r1-16	02_lorentz_structures	664	r1:prop:dirac	proposition	2.4 The Dirac Lagrangian}	statement			yes
+r1-37	02_lorentz_structures	667	r1:prop:dirac	proposition	2.4 The Dirac Lagrangian}	statement			yes
+r1-1	03_readings_of_x	358	none		3.3 Two readings of \texorpdfstring{$X$}{X} and their Lagrangian	prose	r1:sec:main	Conventions are those of \cref{sec:conventions}: $V=\R^{3,3}$ with $\eta=\operatorname{diag}(1,1,1,\allowbreak-1,-1,-1)$	yes
+r1-2	03_readings_of_x	386	r1:def:cl	definition	3.3.1 The two readings, typed}	statement	r1:eq:GC		yes
+r1-3	03_readings_of_x	431	r1:thm:type	theorem	3.3.1 The two readings, typed}	statement	r1:thm:type		yes
+r1-4	03_readings_of_x	435	r1:thm:type	theorem	3.3.1 The two readings, typed}	statement	r1:thm:type		yes
+r1-4	03_readings_of_x	437	r1:thm:type	theorem	3.3.1 The two readings, typed}	statement	r1:thm:type		yes
+r1-5	03_readings_of_x	443	r1:thm:type	theorem	3.3.1 The two readings, typed}	statement			yes
+r1-5	03_readings_of_x	445	r1:thm:type	theorem	3.3.1 The two readings, typed}	statement			yes
+r1-6	03_readings_of_x	447	r1:thm:type	theorem	3.3.1 The two readings, typed}	statement			yes
+r1-31	03_readings_of_x	449	r1:thm:type	theorem	3.3.1 The two readings, typed}	statement			yes
+r1-3	03_readings_of_x	454	r1:thm:type	theorem	3.3.1 The two readings, typed}	statement			yes
+r1-4	03_readings_of_x	456	r1:thm:type	theorem	3.3.1 The two readings, typed}	statement			yes
+r1-7	03_readings_of_x	492	r1:prop:free	proposition	3.3.2 Lagrangians for the classical reading}	statement	r1:eq:Lfree		yes
+r1-8	03_readings_of_x	493	r1:prop:free	proposition	3.3.2 Lagrangians for the classical reading}	statement	r1:eq:Lfree		yes
+r1-9	03_readings_of_x	497	r1:prop:free	proposition	3.3.2 Lagrangians for the classical reading}	statement	r1:eq:Lfree		yes
+r1-2	03_readings_of_x	509	r1:prop:free	proposition	3.3.2 Lagrangians for the classical reading}	statement	r1:eq:Lkappa		yes
+r1-36	03_readings_of_x	509	r1:prop:free	proposition	3.3.2 Lagrangians for the classical reading}	statement	r1:eq:Lkappa		yes
+r1-10	03_readings_of_x	527	r1:prop:shift	proposition	3.3.2 Lagrangians for the classical reading}	statement	r1:prop:shift		yes
+r1-11	03_readings_of_x	528	r1:prop:shift	proposition	3.3.2 Lagrangians for the classical reading}	statement	r1:prop:shift		yes
+r1-12	03_readings_of_x	529	r1:prop:shift	proposition	3.3.2 Lagrangians for the classical reading}	statement	r1:prop:shift		yes
+r1-13	03_readings_of_x	559	r1:prop:mix	proposition	3.3.2 Lagrangians for the classical reading}	statement	r1:prop:mix		yes
+r1-36	03_readings_of_x	574	none		3.3.3 Lagrangians for the energies}	prose	r1:sec:energies	In SI every density below is multiplied by $\varepsilon_0$ with $\bB\to c\bB$, which makes it a density in $\mathrm{J\,m	yes
+r1-20	03_readings_of_x	597	r1:prop:maxwell	proposition	3.3.3 Lagrangians for the energies}	statement	r1:prop:maxwell		yes
+r1-21	03_readings_of_x	597	r1:prop:maxwell	proposition	3.3.3 Lagrangians for the energies}	statement	r1:prop:maxwell		yes
+r1-23	03_readings_of_x	597	r1:prop:maxwell	proposition	3.3.3 Lagrangians for the energies}	statement	r1:prop:maxwell		yes
+r1-22	03_readings_of_x	597	r1:prop:maxwell	proposition	3.3.3 Lagrangians for the energies}	statement	r1:prop:maxwell		yes
+r1-24	03_readings_of_x	633	r1:thm:L0	theorem	3.3.3 Lagrangians for the energies}	statement	r1:thm:L0		yes
+r1-25	03_readings_of_x	635	r1:thm:L0	theorem	3.3.3 Lagrangians for the energies}	statement	r1:thm:L0		yes
+r1-27	03_readings_of_x	638	r1:thm:L0	theorem	3.3.3 Lagrangians for the energies}	statement	r1:thm:L0		yes
+r1-25	03_readings_of_x	638	r1:thm:L0	theorem	3.3.3 Lagrangians for the energies}	statement	r1:thm:L0		yes
+r1-26	03_readings_of_x	638	r1:thm:L0	theorem	3.3.3 Lagrangians for the energies}	statement	r1:thm:L0		yes
+r1-26	03_readings_of_x	640	r1:thm:L0	theorem	3.3.3 Lagrangians for the energies}	statement	r1:thm:L0		yes
+r1-28	03_readings_of_x	640	r1:thm:L0	theorem	3.3.3 Lagrangians for the energies}	statement	r1:thm:L0		yes
+r1-29	03_readings_of_x	673	r1:prop:ham	proposition	3.3.3 Lagrangians for the energies}	statement	r1:prop:ham		yes
+r1-30	03_readings_of_x	700	r1:prop:E6	proposition	3.3.3 Lagrangians for the energies}	statement	r1:prop:E6		yes
+r1-31	03_readings_of_x	700	r1:prop:E6	proposition	3.3.3 Lagrangians for the energies}	statement	r1:prop:E6		yes
+r1-32	03_readings_of_x	700	r1:prop:E6	proposition	3.3.3 Lagrangians for the energies}	statement	r1:prop:E6		yes
+r1-33	03_readings_of_x	739	r1:prop:total	proposition	3.3.4 The total Lagrangian}	statement	r1:prop:total		yes
+r1-34	03_readings_of_x	739	r1:prop:total	proposition	3.3.4 The total Lagrangian}	statement	r1:prop:total		yes
+r1-35	03_readings_of_x	739	r1:prop:total	proposition	3.3.4 The total Lagrangian}	statement	r1:prop:total		yes
+r2-0a	03_readings_of_x	845	none		3.4 \texorpdfstring{The four-momentum with $X$ on the spatial tr	prose	r2:sec:main	Identifiers r2-$\hat n$ refer to \texttt{r2\_fourmomentum.py}; r2-0a--c check these conventions, the Fo	yes
+r2-5c	03_readings_of_x	875	r2:prop:cons	proposition	3.4.1 The four-momentum of a particle}	statement	r2:prop:cons		yes
+r2-5b	03_readings_of_x	875	r2:prop:cons	proposition	3.4.1 The four-momentum of a particle}	statement	r2:prop:cons		yes
+r2-6	03_readings_of_x	893	r2:prop:shellI	proposition	3.4.1 The four-momentum of a particle}	statement	r2:prop:shellI		yes
+r2-7	03_readings_of_x	913	r2:prop:RE	proposition	3.4.1 The four-momentum of a particle}	statement	r2:prop:RE		yes
+r2-8a	03_readings_of_x	936	r2:prop:shellII	proposition	3.4.1 The four-momentum of a particle}	statement	r2:prop:shellII		yes
+r2-8b	03_readings_of_x	936	r2:prop:shellII	proposition	3.4.1 The four-momentum of a particle}	statement	r2:prop:shellII		yes
+r2-9a	03_readings_of_x	959	r2:prop:shellIII	proposition	3.4.1 The four-momentum of a particle}	statement	r2:prop:shellIII		yes
+r2-9b	03_readings_of_x	960	r2:prop:shellIII	proposition	3.4.1 The four-momentum of a particle}	statement	r2:prop:shellIII		yes
+r2-8a	03_readings_of_x	966	r2:rem:prefer	remark	3.4.1 The four-momentum of a particle}	statement	r2:rem:prefer		yes
+r2-10a	03_readings_of_x	1008	r2:prop:rotate	proposition	3.4.2 Rotating the clock}	statement	r2:prop:rotate		yes
+r2-10c	03_readings_of_x	1008	r2:prop:rotate	proposition	3.4.2 Rotating the clock}	statement	r2:prop:rotate		yes
+r2-10d	03_readings_of_x	1009	r2:prop:rotate	proposition	3.4.2 Rotating the clock}	statement	r2:prop:rotate		yes
+r2-10b	03_readings_of_x	1009	r2:prop:rotate	proposition	3.4.2 Rotating the clock}	statement	r2:prop:rotate		yes
+r2-12a	03_readings_of_x	1038	r2:prop:dict	proposition	3.4.3 The four-momentum of the field}	statement	r2:prop:dict		yes
+r2-12b	03_readings_of_x	1038	r2:prop:dict	proposition	3.4.3 The four-momentum of the field}	statement	r2:prop:dict		yes
+r2-11a	03_readings_of_x	1057	r2:prop:nolinear	proposition	3.4.3 The four-momentum of the field}	statement	r2:prop:nolinear		yes
+r2-11b	03_readings_of_x	1059	r2:prop:nolinear	proposition	3.4.3 The four-momentum of the field}	statement	r2:prop:nolinear		yes
+r2-13	03_readings_of_x	1077	r2:prop:stress	proposition	3.4.3 The four-momentum of the field}	statement	r2:prop:stress		yes
+r2-14a	03_readings_of_x	1077	r2:prop:stress	proposition	3.4.3 The four-momentum of the field}	statement	r2:prop:stress		yes
+r2-16	03_readings_of_x	1108	r2:prop:whole	proposition	3.4.3 The four-momentum of the field}	statement	r2:prop:whole		yes
+r2-15	03_readings_of_x	1109	r2:prop:whole	proposition	3.4.3 The four-momentum of the field}	statement	r2:prop:whole		yes
+r2-17	03_readings_of_x	1117	r2:rem:photon	remark	3.4.3 The four-momentum of the field}	statement	r2:rem:photon		yes
+r2-0b	03_readings_of_x	1118	r2:rem:photon	remark	3.4.3 The four-momentum of the field}	statement	r2:rem:photon		yes
+r2-17	03_readings_of_x	1118	r2:rem:photon	remark	3.4.3 The four-momentum of the field}	statement	r2:rem:photon		yes
+r2-11b	03_readings_of_x	1127	r2:rem:base	remark	3.4.3 The four-momentum of the field}	statement	r2:rem:base		yes
+r2-0a	03_readings_of_x	1146	r2:lem:anti	lemma	3.4.4 The no-go in its scope}	statement	r2:lem:anti		yes
+r2-18	03_readings_of_x	1146	r2:lem:anti	lemma	3.4.4 The no-go in its scope}	statement	r2:lem:anti		yes
+r2-18	03_readings_of_x	1160	r2:prop:nogo	proposition	3.4.4 The no-go in its scope}	statement	r2:prop:nogo		yes
+r2-19a	03_readings_of_x	1185	r2:prop:leak	proposition	3.4.4 The no-go in its scope}	statement	r2:prop:leak		yes
+r2-19b	03_readings_of_x	1185	r2:prop:leak	proposition	3.4.4 The no-go in its scope}	statement	r2:prop:leak		yes
+r2-19c	03_readings_of_x	1185	r2:prop:leak	proposition	3.4.4 The no-go in its scope}	statement	r2:prop:leak		yes
+r2-20	03_readings_of_x	1197	r2:prop:twoalg	proposition	3.4.4 The no-go in its scope}	statement	r2:prop:twoalg		yes
+r2-12b	03_readings_of_x	1205	r2:prop:twoalg	proposition	3.4.4 The no-go in its scope}	statement	r2:prop:twoalg		yes
+r2-1a	03_readings_of_x	1228	none		3.4.5 Answer}	prose	r2:sec:answer	\ \midrule \endhead four-planes containing $V^-$ are the $E_{\hat n}$ (\cref{r2:prop:planes}) & fixed & r2-1a,b\\ $\pr_{	yes
+r2-2a	03_readings_of_x	1229	none		3.4.5 Answer}	prose	r2:sec:answer	\ $\pr_{\hat n}$ covariant under $SO^+(1,3)\times SO(2)$ only (\cref{r2:prop:cov}) & restated & r2-2a--c\\ $J(\hat n)=I_	yes
+r2-3a	03_readings_of_x	1230	none		3.4.5 Answer}	prose	r2:sec:answer	\ $J(\hat n)=I_T\hat n$, $J(\hat n)=u_1u_2$, $J(-\hat n)=-J(\hat n)$ (\cref{r2:prop:J}) & restated & r2-3a--d\\ \cref{th	yes
+r2-4a	03_readings_of_x	1231	none		3.4.5 Answer}	prose	r2:sec:answer	\ \cref{thm:i} at every clock; mass form $I_T$ clock-independent (\cref{r2:thm:i}) & fixed & r2-4a--d\\ $P_{\hat n}$ fou	yes
+r2-5a	03_readings_of_x	1232	none		3.4.5 Answer}	prose	r2:sec:answer	\ $P_{\hat n}$ four-vector, Noether charge of translations (\cref{r2:prop:cons}) & fixed & r2-5a--c\\ ambient shell, tac	yes
+r2-6	03_readings_of_x	1233	none		3.4.5 Answer}	prose	r2:sec:answer	\ ambient shell, tachyonic for $|\mathbf q|>M_6c$ (\cref{r2:prop:shellI}) & fixed & r2-6\\ Option I is the momentum read	yes
+r2-7	03_readings_of_x	1234	none		3.4.5 Answer}	prose	r2:sec:answer	\ Option I is the momentum reading of the undivided energy (\cref{r2:prop:RE}) & restated & r2-7\\ first-class reduction	yes
+r2-8a	03_readings_of_x	1235	none		3.4.5 Answer}	prose	r2:sec:answer	\ first-class reduction $=$ \cref{thm:wlgauge} at $A=0$ (\cref{r2:prop:shellII}) & restated & r2-8a,b\\ internal mass fu	yes
+r2-9a	03_readings_of_x	1236	none		3.4.5 Answer}	prose	r2:sec:answer	\ internal mass functional; toy has signature $(1,5)$ (\cref{r2:prop:shellIII}) & constructed; sign fixed & r2-9a,b\\ th	yes
+r2-10a	03_readings_of_x	1238	none		3.4.5 Answer}	prose	r2:sec:answer	\ $m_4(\hat n)^2\le\mu^2$, equality iff $\hat n\parallel\boldsymbol{\mathsf E}$; octant maximum (\cref{r2:prop:rotate}) 	yes
+r2-12a	03_readings_of_x	1240	none		3.4.5 Answer}	prose	r2:sec:answer	\ dictionary equivariant, $\star$ on a neutral module (\cref{r2:prop:dict}) & restated & r2-12a,b\\ no linear map to a f	yes
+r2-11a	03_readings_of_x	1241	none		3.4.5 Answer}	prose	r2:sec:answer	\ no linear map to a four-vector (\cref{r2:prop:nolinear}(i)) & inherited & r2-11a,b\\ no quadratic map to a four-ve	yes
+r2-11b	03_readings_of_x	1242	none		3.4.5 Answer}	prose	r2:sec:answer	\ no quadratic map to a four-vector (\cref{r2:prop:nolinear}(ii)) & inherited & r2-11b\\ pointwise $(E_6,-\mathbf S)$ is	yes
+r2-13	03_readings_of_x	1243	none		3.4.5 Answer}	prose	r2:sec:answer	\ pointwise $(E_6,-\mathbf S)$ is a tensor row (\cref{r2:prop:stress}) & restated & r2-13, r2-14a,b\\ von Laue four-vect	yes
+r2-14a	03_readings_of_x	1243	none		3.4.5 Answer}	prose	r2:sec:answer	\ pointwise $(E_6,-\mathbf S)$ is a tensor row (\cref{r2:prop:stress}) & restated & r2-13, r2-14a,b\\ von Laue four-vect	yes
+r2-15	03_readings_of_x	1245	none		3.4.5 Answer}	prose	r2:sec:answer	\ interference conserved; exact packets (\cref{r2:prop:whole}(ii),(iii)) & fixed & r2-15, r2-16\\ photon $P=\hbar k$, tw	yes
+r2-16	03_readings_of_x	1245	none		3.4.5 Answer}	prose	r2:sec:answer	\ interference conserved; exact packets (\cref{r2:prop:whole}(ii),(iii)) & fixed & r2-15, r2-16\\ photon $P=\hbar k$, tw	yes
+r2-17	03_readings_of_x	1246	none		3.4.5 Answer}	prose	r2:sec:answer	\ photon $P=\hbar k$, two helicities (\cref{r2:rem:photon}) & inherited; open in the arena & r2-17\\ $X_{\rm EM}$ suppli	yes
+r2-11b	03_readings_of_x	1247	none		3.4.5 Answer}	prose	r2:sec:answer	\ $X_{\rm EM}$ supplies no time components (\cref{r2:rem:base}) & constructed & r2-11b\\ no $G$-invariant $(1,3)$ plane	yes
+r2-18	03_readings_of_x	1248	none		3.4.5 Answer}	prose	r2:sec:answer	\ no $G$-invariant $(1,3)$ plane (\cref{r2:prop:nogo}) & restated & r2-18\\ $\rank\pr^{\perp}_{\hat n}G\pr_{	yes
+r2-19a	03_readings_of_x	1249	none		3.4.5 Answer}	prose	r2:sec:answer	\ $\rank\pr^{\perp}_{\hat n}G\pr_{\hat n}=2$ at every clock; $\pi\equiv K^\sharp$ with $q\approx0$ (\cref{r2:prop:leak})	yes
+r2-20	03_readings_of_x	1250	none		3.4.5 Answer}	prose	r2:sec:answer	\ $\lG\cap(\so{E_{\hat n}}\oplus\so{U_{\hat n}})=\R\sum_in_iL_i$ (\cref{r2:prop:twoalg}) & fixed & r2-20\\ $G=\star$ on 	yes
+r2-12b	03_readings_of_x	1251	none		3.4.5 Answer}	prose		\ $G=\star$ on $\Lambda^2E_{\hat n}^*$ not obstructed & restated & r2-12b\\ a principle making the normal t	yes
+r3-9	03_readings_of_x	1322	r3:lem:rot	lemma	3.5.1 The field-octant map}	statement	r3:lem:rot		yes
+r3-9	03_readings_of_x	1325	r3:lem:rot	lemma	3.5.1 The field-octant map}	statement	r3:lem:rot		yes
+r3-10	03_readings_of_x	1353	r3:thm:phi	theorem	3.5.1 The field-octant map}	statement	r3:thm:phi		yes
+r3-11	03_readings_of_x	1353	r3:thm:phi	theorem	3.5.1 The field-octant map}	statement	r3:thm:phi		yes
+r3-12	03_readings_of_x	1380	r3:prop:parity	proposition	3.5.1 The field-octant map}	statement	r3:prop:parity		yes
+r3-12	03_readings_of_x	1382	r3:prop:parity	proposition	3.5.1 The field-octant map}	statement	r3:prop:parity		yes
+r3-13	03_readings_of_x	1432	r3:prop:poles	proposition	3.5.2 Clifford multiplication does not give the pair reading}	statement	r3:eq:eighth		yes
+r3-14	03_readings_of_x	1460	r3:thm:noeven	theorem	3.5.3 Boosts and duality cannot act by even elements}	statement	r3:thm:noeven		yes
+r3-15	03_readings_of_x	1460	r3:thm:noeven	theorem	3.5.3 Boosts and duality cannot act by even elements}	statement	r3:thm:noeven		yes
+r4-13	03_readings_of_x	1468	r3:thm:noeven	theorem	3.5.3 Boosts and duality cannot act by even elements}	statement	r3:thm:noeven		yes
+r3-15	03_readings_of_x	1493	r3:prop:odd	proposition	3.5.3 Boosts and duality cannot act by even elements}	statement	r3:prop:odd		yes
+r3-16	03_readings_of_x	1496	r3:prop:odd	proposition	3.5.3 Boosts and duality cannot act by even elements}	statement	r3:prop:odd		yes
+r3-16	03_readings_of_x	1497	r3:prop:odd	proposition	3.5.3 Boosts and duality cannot act by even elements}	statement	r3:prop:odd		yes
+r3-18	03_readings_of_x	1547	r3:prop:energies	proposition	3.5.4 Energies on the octants}	statement	r3:prop:energies		yes
+r3-17	03_readings_of_x	1550	r3:prop:energies	proposition	3.5.4 Energies on the octants}	statement	r3:prop:energies		yes
+r3-18	03_readings_of_x	1550	r3:prop:energies	proposition	3.5.4 Energies on the octants}	statement	r3:prop:energies		yes
+r3-19	03_readings_of_x	1581	r3:prop:dk	proposition	3.5.5 Maxwell's equations on the octants}	statement	r3:prop:dk		yes
+r3-20	03_readings_of_x	1621	r3:thm:maxwell	theorem	3.5.5 Maxwell's equations on the octants}	statement	r3:eq:maxwell		yes
+r3-21	03_readings_of_x	1622	r3:thm:maxwell	theorem	3.5.5 Maxwell's equations on the octants}	statement	r3:eq:maxwell		yes
+r3-24	03_readings_of_x	1623	r3:thm:maxwell	theorem	3.5.5 Maxwell's equations on the octants}	statement	r3:eq:maxwell		yes
+r3-24	03_readings_of_x	1624	r3:thm:maxwell	theorem	3.5.5 Maxwell's equations on the octants}	statement	r3:eq:maxwell		yes
+r3-21	03_readings_of_x	1625	r3:thm:maxwell	theorem	3.5.5 Maxwell's equations on the octants}	statement	r3:eq:maxwell		yes
+r3-24	03_readings_of_x	1637	r3:thm:maxwell	theorem	3.5.5 Maxwell's equations on the octants}	statement			yes
+r3-23	03_readings_of_x	1638	r3:thm:maxwell	theorem	3.5.5 Maxwell's equations on the octants}	statement			yes
+r3-22	03_readings_of_x	1650	r3:prop:maxunique	proposition	3.5.5 Maxwell's equations on the octants}	statement	r3:prop:maxunique		yes
+r3-25	03_readings_of_x	1663	r3:rem:pooling	remark	3.5.5 Maxwell's equations on the octants}	statement	r3:rem:pooling		yes
+r3-26	03_readings_of_x	1698	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:sec:answer	``Mass'' does not survive as a property of the pole $(-,-,-)$: the mass form treats both poles alike, and the interior L	yes
+r3-1	03_readings_of_x	1719	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:tab:claims	\ \midrule \endhead r3-1 & octants $=$ basis lines, sign tri	yes
+r3-2	03_readings_of_x	1720	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:tab:claims	\ r3-2 & octant $\sigma$ is the pure spino	yes
+r3-3	03_readings_of_x	1721	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:tab:claims	\ r3-3 & $\Gamma=-\omega_1\omega_2\omega_3	yes
+r3-4	03_readings_of_x	1722	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:tab:claims	\ r3-4, 5 & reflections lift to $e_a\omega	yes
+r3-6	03_readings_of_x	1723	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:tab:claims	\ r3-6 & top eigenline of $B_{\operatornam	yes
+r3-7	03_readings_of_x	1724	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:tab:claims	\ r3-7 & $S\cong\Lambda^*(L)\cong\Cl(V^+)|	yes
+r3-8	03_readings_of_x	1725	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:tab:claims	\ r3-8 & commutant of $\cK$ $=\mathfrak{gl	yes
+r3-9	03_readings_of_x	1726	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:tab:claims	\ r3-9 & diagonal rotations $L_i=\tfrac12(	yes
+r3-10	03_readings_of_x	1727	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:tab:claims	\ r3-10 & equivariant maps: dimension $4$;	yes
+r3-11	03_readings_of_x	1728	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:tab:claims	\ r3-11 & premetric $\mathfrak{gl}(3)$ on	yes
+r3-12	03_readings_of_x	1729	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:tab:claims	\ r3-12 & $T$ lifts parity and acts as $-G	yes
+r3-13	03_readings_of_x	1730	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:tab:claims	\ r3-13 & $X|\mathrm{vac}\rangle$, $X|\mat	yes
+r3-14	03_readings_of_x	1731	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:tab:claims	\ r3-14 & no even intertwiner of boosts or	yes
+r3-15	03_readings_of_x	1732	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:tab:claims	\ r3-15, 16 & odd intertwiners $Q_k,-T$; $	yes
+r3-17	03_readings_of_x	1733	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:tab:claims	\ r3-17, 18 & energies; invariant forms; $	yes
+r3-19	03_readings_of_x	1734	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:tab:claims	\ r3-19 & $d,\delta$ on the octants, $d\mp	yes
+r3-20	03_readings_of_x	1735	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:tab:claims	\ r3-20, 21, 23, 24 & Maxwell $\Leftrighta	yes
+r3-22	03_readings_of_x	1736	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:tab:claims	\ r3-22 & Maxwell-compatible equivariant m	yes
+r3-25	03_readings_of_x	1737	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:tab:claims	\ r3-25 & pooling $=$ nearest-neighbour st	yes
+r3-26	03_readings_of_x	1738	none		3.5.6 \texorpdfstring{The answer: $X_{\rm EM}=(\bB;\bE)$ with each	prose	r3:tab:claims	\ r3-26 & $\lint$ distinguishes no octant	yes
+r4-1	03_readings_of_x	1795	none		3.6 \texorpdfstring{The bridge $T=\hat nJ(\hat n)$ between the t	prose		Identifiers r4-$\hat n$ refer to \texttt{r4\_bridge.py}, which checks every finite-dimensional and symbolic claim below 	yes
+r4-2	03_readings_of_x	1812	r4:prop:identity	proposition	3.6.1 The identity and its covariance}	statement	r4:prop:identity		yes
+r4-2	03_readings_of_x	1816	r4:prop:identity	proposition	3.6.1 The identity and its covariance}	statement	r4:prop:identity		yes
+r4-3	03_readings_of_x	1834	r4:prop:rot	proposition	3.6.1 The identity and its covariance}	statement	r4:prop:rot		yes
+r4-4	03_readings_of_x	1834	r4:prop:rot	proposition	3.6.1 The identity and its covariance}	statement	r4:prop:rot		yes
+r4-5	03_readings_of_x	1868	r4:prop:perm	proposition	3.6.1 The identity and its covariance}	statement	r4:prop:perm		yes
+r4-6	03_readings_of_x	1868	r4:prop:perm	proposition	3.6.1 The identity and its covariance}	statement	r4:prop:perm		yes
+r4-7	03_readings_of_x	1868	r4:prop:perm	proposition	3.6.1 The identity and its covariance}	statement	r4:prop:perm		yes
+r4-3	03_readings_of_x	1892	r4:prop:perm	proposition	3.6.1 The identity and its covariance}	statement			yes
+r4-8	03_readings_of_x	1892	r4:prop:perm	proposition	3.6.1 The identity and its covariance}	statement			yes
+r4-8	03_readings_of_x	1908	r4:cor:senses	corollary	3.6.1 The identity and its covariance}	statement	r4:cor:senses		yes
+r4-9	03_readings_of_x	1936	r4:thm:roles	theorem	3.6.2 \texorpdfstring{The three roles of $T$, and $J(\hat n)$ on t	statement	r4:thm:roles		yes
+r4-9	03_readings_of_x	1940	r4:thm:roles	theorem	3.6.2 \texorpdfstring{The three roles of $T$, and $J(\hat n)$ on t	statement	r4:thm:roles		yes
+r4-10	03_readings_of_x	1969	r4:prop:Jdec	proposition	3.6.2 \texorpdfstring{The three roles of $T$, and $J(\hat n)$ on t	statement	r4:prop:Jdec		yes
+r4-11	03_readings_of_x	1969	r4:prop:Jdec	proposition	3.6.2 \texorpdfstring{The three roles of $T$, and $J(\hat n)$ on t	statement	r4:prop:Jdec		yes
+r4-12	03_readings_of_x	2000	r4:prop:comm	proposition	3.6.3 Two Lorentz representations on one module, and their couplin	statement	r4:prop:comm		yes
+r4-13	03_readings_of_x	2018	r4:prop:ineq	proposition	3.6.3 Two Lorentz representations on one module, and their couplin	statement	r4:prop:ineq		yes
+r4-13	03_readings_of_x	2022	r4:prop:ineq	proposition	3.6.3 Two Lorentz representations on one module, and their couplin	statement	r4:prop:ineq		yes
+r4-16	03_readings_of_x	2035	r4:prop:ineq	proposition	3.6.3 Two Lorentz representations on one module, and their couplin	statement	r4:prop:ineq		yes
+r4-14	03_readings_of_x	2060	r4:thm:couplings	theorem	3.6.3 Two Lorentz representations on one module, and their couplin	statement	r4:thm:couplings		yes
+r4-15	03_readings_of_x	2070	r4:thm:couplings	theorem	3.6.3 Two Lorentz representations on one module, and their couplin	statement	r4:thm:couplings		yes
+r4-16	03_readings_of_x	2070	r4:thm:couplings	theorem	3.6.3 Two Lorentz representations on one module, and their couplin	statement	r4:thm:couplings		yes
+r4-17	03_readings_of_x	2071	r4:thm:couplings	theorem	3.6.3 Two Lorentz representations on one module, and their couplin	statement	r4:thm:couplings		yes
+r4-18	03_readings_of_x	2115	r4:prop:coupclock	proposition	3.6.3 Two Lorentz representations on one module, and their couplin	statement	r4:prop:coupclock		yes
+r4-19	03_readings_of_x	2115	r4:prop:coupclock	proposition	3.6.3 Two Lorentz representations on one module, and their couplin	statement	r4:prop:coupclock		yes
+r4-20	03_readings_of_x	2147	r4:prop:triples	proposition	3.6.4 The two first-order operators and the spatial derivatives}	statement	r4:prop:triples		yes
+r4-21	03_readings_of_x	2167	r4:thm:conj	theorem	3.6.4 The two first-order operators and the spatial derivatives}	statement	r4:thm:conj		yes
+r4-22	03_readings_of_x	2178	r4:prop:fockLR	proposition	3.6.4 The two first-order operators and the spatial derivatives}	statement	r4:prop:fockLR		yes
+r4-2	03_readings_of_x	2214	none		3.6.5 Varying and permuting the clock}	prose	r4:sec:clock	\ \bottomrule \end{tabular} \caption{Clock dependence of the objects of the two readings (r4-2, r4-3, r4-18, r4-23).} \l	yes
+r4-3	03_readings_of_x	2214	none		3.6.5 Varying and permuting the clock}	prose	r4:sec:clock	\ \bottomrule \end{tabular} \caption{Clock dependence of the objects of the two readings (r4-2, r4-3, r4-18, r4-23).} \l	yes
+r4-18	03_readings_of_x	2214	none		3.6.5 Varying and permuting the clock}	prose	r4:sec:clock	\ \bottomrule \end{tabular} \caption{Clock dependence of the objects of the two readings (r4-2, r4-3, r4-18, r4-23).} \l	yes
+r4-23	03_readings_of_x	2214	none		3.6.5 Varying and permuting the clock}	prose	r4:sec:clock	\ \bottomrule \end{tabular} \caption{Clock dependence of the objects of the two readings (r4-2, r4-3, r4-18, r4-23).} \l	yes
+r4-1	03_readings_of_x	2257	r4:thm:unique	theorem	3.6.5 Varying and permuting the clock}	statement	r4:thm:unique		yes
+r4-23	03_readings_of_x	2261	r4:thm:unique	theorem	3.6.5 Varying and permuting the clock}	statement	r4:thm:unique		yes
+z1-7c	03_readings_of_x	2267	r4:thm:unique	theorem	3.6.5 Varying and permuting the clock}	statement	r4:thm:unique		yes
+r4-24	03_readings_of_x	2277	r4:rem:V	remark	3.6.5 Varying and permuting the clock}	statement	r4:rem:V		yes
+r4-25	03_readings_of_x	2304	none		3.6.6 Answer}	prose	r4:sec:answer	Couplings of higher order in $X$ exist, for instance $(\psi^{\!\top}T\psi)\,\eta(X,X)$, since $T$ is $\rho_{\hat n}$-inv	yes
+r4-1	03_readings_of_x	2343	none		3.6.6 Answer}	prose	r4:tab:claims	\ \midrule \endhead r4-1 & conventions: Clifford relations,	yes
+r4-2	03_readings_of_x	2344	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-2 & $T=\hat nJ(\hat n)=J(\hat n)\hat	yes
+r4-3	03_readings_of_x	2345	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-3, 4 & $T$ invariant, $J(\hat n)$ cov	yes
+r4-5	03_readings_of_x	2346	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-5, 6 & odd permutations: $T\mapsto-T$	yes
+r4-7	03_readings_of_x	2347	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-7 & clock reversal is a half-turn fix	yes
+r4-8	03_readings_of_x	2348	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-8 & $T=\pm J(\hat n)$ on $\hat n=\pm1	yes
+r4-9	03_readings_of_x	2349	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-9 & three roles of $T$; $T$ is the Di	yes
+r4-10	03_readings_of_x	2350	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-10 & $J(\hat n)=-L(\hat n)+A(\hat n)$	yes
+r4-11	03_readings_of_x	2351	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-11 & $J(\hat n)$ rotates transverse o	yes
+r4-12	03_readings_of_x	2352	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-12 & commutants $M_2(\C)$, $\C\oplus	yes
+r4-13	03_readings_of_x	2353	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-13 & three inequivalent Lorentz repre	yes
+r4-14	03_readings_of_x	2354	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-14 & no invariant bilinear coupling $	yes
+r4-15	03_readings_of_x	2355	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-15, 16 & trilinear couplings: dimensi	yes
+r4-17	03_readings_of_x	2356	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-17 & Pauli term parity-even, dual par	yes
+r4-18	03_readings_of_x	2357	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-18 & couplings conjugated by the cloc	yes
+r4-19	03_readings_of_x	2358	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-19 & odd permutation: Pauli term does	yes
+r4-20	03_readings_of_x	2359	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-20 & two Pauli triples, $J(\hat n)\al	yes
+r4-21	03_readings_of_x	2360	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-21 & intertwiners: dimension $8$, non	yes
+r4-22	03_readings_of_x	2361	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-22 & temporal $=$ left, spatial $=$ t	yes
+r4-23	03_readings_of_x	2362	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-23 & uniqueness of $T$; two-clock exc	yes
+r4-24	03_readings_of_x	2363	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-24 & trivectors anticommuting with $\	yes
+r4-25	03_readings_of_x	2364	none		3.6.6 Answer}	prose	r4:tab:claims	\ r4-25 & a covariant quartic coupling $(\	yes
+rb1-1	04_rigid_body	21	none		4.1 Conventional rigid-body mechanics}	prose	sec:rigidbody	Everything here is inherited \cite{Euler1765,Arnold66,ArnoldMMCM,LandauLifshitz1,MarsdenRatiu99}; the checks rb1-1 to rb	yes
+rb1-8	04_rigid_body	21	none		4.1 Conventional rigid-body mechanics}	prose	sec:rigidbody	Everything here is inherited \cite{Euler1765,Arnold66,ArnoldMMCM,LandauLifshitz1,MarsdenRatiu99}; the checks rb1-1 to rb	yes
+rb1-4	04_rigid_body	35	none		4.1.1 Configuration, angular velocity and inertia}	prose	eq:rb:inertia	In principal axes its moments satisfy $I_j+I_k-I_i=2\int\rho X_i^2\,d^3X\ge0$, the triangle inequalities (rb1-4). The ki	yes
+rb1-2	04_rigid_body	50	none		4.1.2 Euler's equations as an Euler--Arnold equation}	prose	eq:rb:euler	Varying $R$ with $\widehat{\boldsymbol\Sigma}=R^{-1}\delta R$ gives $\delta\boldsymbol\Omega=\dot{\boldsymbol\Sigma}+\bo	yes
+rb1-5	04_rigid_body	55	none		4.1.2 Euler's equations as an Euler--Arnold equation}	prose	eq:rb:euler	The variations $\delta\xi=\dot\Sigma+[\xi,\Sigma]$ are those of Euler--Poincar\'e reduction \cite{MarsdenRatiu99,HolmMar	yes
+rb1-1	04_rigid_body	65	none		4.1.3 Lie--Poisson structure and conservation laws}	prose	eq:rb:lp	On $\so3^*\cong\R^3$ the Lie--Poisson bracket and the Hamiltonian are \begin{equation} \label{eq:rb:lp} \{F,K\}(\mathbf 	yes
+rb1-2	04_rigid_body	65	none		4.1.3 Lie--Poisson structure and conservation laws}	prose	eq:rb:lp	On $\so3^*\cong\R^3$ the Lie--Poisson bracket and the Hamiltonian are \begin{equation} \label{eq:rb:lp} \{F,K\}(\mathbf 	yes
+rb1-3	04_rigid_body	65	none		4.1.3 Lie--Poisson structure and conservation laws}	prose	eq:rb:lp	Three conservation laws follow, of three different kinds (rb1-3). The energy $H$ is conserved beca	yes
+rb1-6	04_rigid_body	78	none		4.1.4 Rotation with translation: the planar body}	prose	sec:rb:se2	For the Lagrangian $\tfrac12I\dot\theta^2+\tfrac12\,\mathbf u^{\!\top}N^{-1}\mathbf u$ in the body velocity $\mathbf u=e	yes
+rb1-7	04_rigid_body	85	none		4.1.4 Rotation with translation: the planar body}	prose	eq:rb:se2	With $N=\operatorname{diag}(a,b)$ and $p_0=(|p_0|,0)$ the rotation obeys $I\ddot\theta=\tfrac12(a-b)|p_0|^2\sin2\theta$,	yes
+rb1-8	04_rigid_body	87	none		4.1.4 Rotation with translation: the planar body}	prose	eq:rb:se2	The spatial momentum $p_s=e^{\theta J}p$ and the quantity $J_s=h+p_s^{\!\top}J\mathbf x$, the total angular momentum abo	yes
+a3-11	04_rigid_body	361	prop:howmuch	proposition	4.8 Binding exactly in neutral signature}	statement	prop:howmuch		yes
+rb2-1	04_rigid_body	1476	none		4.6 The identification tested}	prose	sec:esmap	This section states the identification with a rigid body as a map, and tests whether the map preserves equations, bracke	yes
+rb2-15	04_rigid_body	1476	none		4.6 The identification tested}	prose	sec:esmap	This section states the identification with a rigid body as a map, and tests whether the map preserves equations, bracke	yes
+rb2-12	04_rigid_body	1488	none		4.6.1 The map}	prose	sec:esmap:map	The evolution parameter is the interior parameter $\tau$, with the dimension of a time; this chapter does not relate it 	yes
+rb2-12	04_rigid_body	1507	none		4.6.1 The map}	prose	sec:esmap:map	\ \bottomrule \end{tabular} \caption{The identification as a map: the closure of \cref{sec:closure} beside the free rigi	yes
+rb2-1	04_rigid_body	1545	thm:esmap	theorem	4.6.2 What the map preserves}	statement	thm:esmap		yes
+rb2-2	04_rigid_body	1545	thm:esmap	theorem	4.6.2 What the map preserves}	statement	thm:esmap		yes
+rb2-4	04_rigid_body	1545	thm:esmap	theorem	4.6.2 What the map preserves}	statement	thm:esmap		yes
+rb2-3	04_rigid_body	1547	thm:esmap	theorem	4.6.2 What the map preserves}	statement	thm:esmap		yes
+rb2-14	04_rigid_body	1549	thm:esmap	theorem	4.6.2 What the map preserves}	statement	thm:esmap		yes
+rb2-5	04_rigid_body	1551	thm:esmap	theorem	4.6.2 What the map preserves}	statement	thm:esmap		yes
+rb2-13	04_rigid_body	1552	thm:esmap	theorem	4.6.2 What the map preserves}	statement	thm:esmap		yes
+rb2-6	04_rigid_body	1553	thm:esmap	theorem	4.6.2 What the map preserves}	statement	thm:esmap		yes
+rb2-7	04_rigid_body	1553	thm:esmap	theorem	4.6.2 What the map preserves}	statement	thm:esmap		yes
+rb2-8	04_rigid_body	1554	thm:esmap	theorem	4.6.2 What the map preserves}	statement	thm:esmap		yes
+rb2-15	04_rigid_body	1560	thm:esmap	theorem	4.6.2 What the map preserves}	statement			yes
+rb2-9	04_rigid_body	1579	none		4.6.3 Five distinctions}	prose	sec:esmap:distinctions	It fixes no nonzero vector unless $\theta\in2\pi\Z$, since $\det(e^{\theta G}-\id)=(2-2\cos\theta)^3$, and it is an isom	yes
+rb2-10	04_rigid_body	1579	none		4.6.3 Five distinctions}	prose	sec:esmap:distinctions	It fixes no nonzero vector unless $\theta\in2\pi\Z$, since $\det(e^{\theta G}-\id)=(2-2\cos\theta)^3$, and it is an isom	yes
+rb2-11	04_rigid_body	1585	none		4.6.3 Five distinctions}	prose	sec:esmap:distinctions	A clamped motion solves the closure exactly when $\dot h$ vanishes along it: always with duality-class inertia, and with	yes
+rb3-1	04_rigid_body	1608	none		4.7 From Rigid-Body Rotation to Planetary Orbital Dynamics}	prose	sec:orbital	The checks are rb3-1 to rb3-13, and the numerical runs	yes
+rb3-13	04_rigid_body	1608	none		4.7 From Rigid-Body Rotation to Planetary Orbital Dynamics}	prose	sec:orbital	The checks are rb3-1 to rb3-13, and the numerical runs are colle	yes
+rb3-1	04_rigid_body	1689	prop:hooke	proposition	4.7.3 The orbit map: Hooke, not Kepler}	statement	prop:hooke		yes
+rb3-2	04_rigid_body	1690	prop:hooke	proposition	4.7.3 The orbit map: Hooke, not Kepler}	statement	prop:hooke		yes
+rb3-1	04_rigid_body	1692	prop:hooke	proposition	4.7.3 The orbit map: Hooke, not Kepler}	statement	prop:hooke		yes
+rb3-3	04_rigid_body	1693	prop:hooke	proposition	4.7.3 The orbit map: Hooke, not Kepler}	statement	prop:hooke		yes
+rb3-4	04_rigid_body	1695	prop:hooke	proposition	4.7.3 The orbit map: Hooke, not Kepler}	statement	prop:hooke		yes
+rb3-5	04_rigid_body	1696	prop:hooke	proposition	4.7.3 The orbit map: Hooke, not Kepler}	statement	prop:hooke		yes
+rb3-6	04_rigid_body	1698	prop:hooke	proposition	4.7.3 The orbit map: Hooke, not Kepler}	statement	prop:hooke		yes
+rb3-11	04_rigid_body	1706	prop:hooke	proposition	4.7.3 The orbit map: Hooke, not Kepler}	statement			yes
+rb3-7	04_rigid_body	1730	prop:spinmap	proposition	4.7.4 The spin map: the duality pendulum as spin--orbit coupling}	statement	prop:spinmap		yes
+rb3-8	04_rigid_body	1730	prop:spinmap	proposition	4.7.4 The spin map: the duality pendulum as spin--orbit coupling}	statement	prop:spinmap		yes
+rb3-9	04_rigid_body	1734	prop:spinmap	proposition	4.7.4 The spin map: the duality pendulum as spin--orbit coupling}	statement	prop:spinmap		yes
+rb3-12	04_rigid_body	1743	prop:spinmap	proposition	4.7.4 The spin map: the duality pendulum as spin--orbit coupling}	statement	prop:spinmap		yes
+rb3-13	04_rigid_body	1746	prop:spinmap	proposition	4.7.4 The spin map: the duality pendulum as spin--orbit coupling}	statement	prop:spinmap		yes
+rb2-15	04_rigid_body	1765	none		4.7.5 Numerical examples}	prose	sec:orbital:numerics	\ \midrule rb2-15 & closure, $\nu=1+\tfrac i2$; $\t	yes
+rb3-10	04_rigid_body	1766	none		4.7.5 Numerical examples}	prose	sec:orbital:numerics	\ rb3-10 & Kepler, $\mu=a=1$, $e=0.5$, per	yes
+rb3-11	04_rigid_body	1767	none		4.7.5 Numerical examples}	prose	sec:orbital:numerics	\ rb3-11 & interior orbit $(c_-,c_+)=(1,\t	yes
+rb3-12	04_rigid_body	1768	none		4.7.5 Numerical examples}	prose	sec:orbital:numerics	\ rb3-12 & spin--orbit, $e=0$, $(B-A)/C=0.	yes
+rb3-13	04_rigid_body	1769	none		4.7.5 Numerical examples}	prose	sec:orbital:numerics	\ rb3-13 & spin--orbit, $e=0.2$, $(B-A)/C=	yes
+rb3-13	04_rigid_body	1802	none		4.7.5 Numerical examples}	prose	tab:numerics	(b) Numerical, check rb3-13. The spin rate averaged over each	yes
+a9-1	05_clifford_tower	312	thm:blockgamma	theorem	5.13 Gamma matrices on the Dirac block}	statement	thm:blockgamma		yes
+a9-2	05_clifford_tower	312	thm:blockgamma	theorem	5.13 Gamma matrices on the Dirac block}	statement	thm:blockgamma		yes
+e5-3a	05_clifford_tower	461	prop:spectator	proposition	5.2.7 The compact part of the spectator algebra}	statement	prop:spectator		yes
+e5-3b	05_clifford_tower	461	prop:spectator	proposition	5.2.7 The compact part of the spectator algebra}	statement	prop:spectator		yes
+e5-3c	05_clifford_tower	461	prop:spectator	proposition	5.2.7 The compact part of the spectator algebra}	statement	prop:spectator		yes
+a7-6	05_clifford_tower	461	prop:spectator	proposition	5.2.7 The compact part of the spectator algebra}	statement	prop:spectator		yes
+d5-1a	05_clifford_tower	567	d5:prop:graded	proposition	5.3.1 The duplicated algebra: graded tensor product and Klein fact	statement	d5:prop:graded		yes
+d5-1d	05_clifford_tower	567	d5:prop:graded	proposition	5.3.1 The duplicated algebra: graded tensor product and Klein fact	statement	d5:prop:graded		yes
+d5-1e	05_clifford_tower	583	d5:prop:fock	proposition	5.3.1 The duplicated algebra: graded tensor product and Klein fact	statement	d5:prop:fock		yes
+d5-1f	05_clifford_tower	621	d5:prop:cmrel	proposition	5.3.2 Centre-of-mass and relative halves}	statement	d5:prop:cmrel		yes
+d5-2a	05_clifford_tower	621	d5:prop:cmrel	proposition	5.3.2 Centre-of-mass and relative halves}	statement	d5:prop:cmrel		yes
+d5-2c	05_clifford_tower	621	d5:prop:cmrel	proposition	5.3.2 Centre-of-mass and relative halves}	statement	d5:prop:cmrel		yes
+d5-3a	05_clifford_tower	646	d5:prop:energysym	proposition	5.3.3 Duplicating the undivided energy}	statement	d5:prop:energysym		yes
+d5-3b	05_clifford_tower	646	d5:prop:energysym	proposition	5.3.3 Duplicating the undivided energy}	statement	d5:prop:energysym		yes
+d5-3c	05_clifford_tower	683	d5:thm:dup	theorem	5.3.3 Duplicating the undivided energy}	statement	d5:thm:dup		yes
+d5-3e	05_clifford_tower	683	d5:thm:dup	theorem	5.3.3 Duplicating the undivided energy}	statement	d5:thm:dup		yes
+d5-3f	05_clifford_tower	693	d5:rem:twoE0	remark	5.3.3 Duplicating the undivided energy}	statement	d5:rem:twoE0		yes
+d5-3i	05_clifford_tower	694	d5:rem:twoE0	remark	5.3.3 Duplicating the undivided energy}	statement	d5:rem:twoE0		yes
+d5-3g	05_clifford_tower	719	d5:prop:cx	proposition	5.3.3 Duplicating the undivided energy}	statement	d5:prop:cx		yes
+d5-3h	05_clifford_tower	719	d5:prop:cx	proposition	5.3.3 Duplicating the undivided energy}	statement	d5:prop:cx		yes
+d5-4a	05_clifford_tower	749	d5:prop:so6C	proposition	5.3.4 The duplicated closure symmetry}	statement	d5:prop:so6C		yes
+d5-4c	05_clifford_tower	749	d5:prop:so6C	proposition	5.3.4 The duplicated closure symmetry}	statement	d5:prop:so6C		yes
+d5-9f	05_clifford_tower	764	d5:prop:balance	proposition	5.3.4 The duplicated closure symmetry}	statement	d5:prop:balance		yes
+d5-5a	05_clifford_tower	790	none		5.3.5 The five Lorentz actions at the second rung}	prose	d5:sec:actions	Every entry was computed in the realisation (d5-5a, d5-5b, d5-6b).} \label{d5:tab:act	yes
+d5-5b	05_clifford_tower	790	none		5.3.5 The five Lorentz actions at the second rung}	prose	d5:sec:actions	Every entry was computed in the realisation (d5-5a, d5-5b, d5-6b).} \label{d5:tab:actions} \	yes
+d5-6b	05_clifford_tower	790	none		5.3.5 The five Lorentz actions at the second rung}	prose	d5:sec:actions	Every entry was computed in the realisation (d5-5a, d5-5b, d5-6b).} \label{d5:tab:actions} \end{tab	yes
+d5-5b	05_clifford_tower	798	none		5.3.5 The five Lorentz actions at the second rung}	prose	d5:tab:actions	For the mixed rung we also re-verified the Casimir identity $(C_{\rm mix}-\tfrac32)(C_{\rm mix}-\tfrac{11}2)=0$ with ran	yes
+d5-5c	05_clifford_tower	801	none		5.3.5 The five Lorentz actions at the second rung}	prose	d5:tab:actions	The full space of invariant grade-three elements has dimension four: the other two lie in $\Lambda^3V^{(2)}$, among the 	yes
+d5-6a	05_clifford_tower	823	d5:prop:spin	proposition	5.3.6 Spin and statistics of the duplicate}	statement	d5:prop:spin		yes
+d5-6b	05_clifford_tower	823	d5:prop:spin	proposition	5.3.6 Spin and statistics of the duplicate}	statement	d5:prop:spin		yes
+d5-6c	05_clifford_tower	825	d5:prop:spin	proposition	5.3.6 Spin and statistics of the duplicate}	statement	d5:prop:spin		yes
+d5-7a	05_clifford_tower	852	d5:prop:vacuum	proposition	5.3.7 What the second rung adds: the vacuum and the imaginary unit	statement	d5:prop:vacuum		yes
+d5-7c	05_clifford_tower	852	d5:prop:vacuum	proposition	5.3.7 What the second rung adds: the vacuum and the imaginary unit	statement	d5:prop:vacuum		yes
+d5-8	05_clifford_tower	852	d5:prop:vacuum	proposition	5.3.7 What the second rung adds: the vacuum and the imaginary unit	statement	d5:prop:vacuum		yes
+d5-7d	05_clifford_tower	853	d5:prop:vacuum	proposition	5.3.7 What the second rung adds: the vacuum and the imaginary unit	statement	d5:prop:vacuum		yes
+d5-9c	05_clifford_tower	897	d5:thm:bfield2	theorem	5.3.8 \texorpdfstring{The copy rotation as a $b$-field between two	statement	d5:thm:bfield2		yes
+d5-9e	05_clifford_tower	905	d5:thm:bfield2	theorem	5.3.8 \texorpdfstring{The copy rotation as a $b$-field between two	statement	d5:thm:bfield2		yes
+d5-9g	05_clifford_tower	905	d5:thm:bfield2	theorem	5.3.8 \texorpdfstring{The copy rotation as a $b$-field between two	statement	d5:thm:bfield2		yes
+d5-9a	05_clifford_tower	910	d5:thm:bfield2	theorem	5.3.8 \texorpdfstring{The copy rotation as a $b$-field between two	statement			yes
+d5-9d	05_clifford_tower	910	d5:thm:bfield2	theorem	5.3.8 \texorpdfstring{The copy rotation as a $b$-field between two	statement			yes
+d5-10	05_clifford_tower	939	none		5.3.9 Assessment}	prose	d5:sec:assess	\emph{Added} at $n=2$ (fixed; the copy algebra, the copy charge, the constant-rate closure, the vacuum and the mixed run	yes
+d5-1a	05_clifford_tower	984	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \midrule \cref{d5:prop:graded}: graded tensor product, $\Cl(6,6)=M_{64}(\R)$, Klein factor forced & inherited (restate	yes
+d5-1d	05_clifford_tower	984	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \midrule \cref{d5:prop:graded}: graded tensor product, $\Cl(6,6)=M_{64}(\R)$, Klein factor forced & inherited (restate	yes
+d5-1e	05_clifford_tower	985	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:prop:fock}: Fock space, Jordan--Wigner strings, pole operators $=\id-2N_i$ & inherited (reading of \cref{prop	yes
+d5-1f	05_clifford_tower	986	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:prop:cmrel}: halves, $\pi/4$ copy rotation, $\tau_K=g_1\cdots g_6$, what each half carries & inherited; ident	yes
+d5-2a	05_clifford_tower	986	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:prop:cmrel}: halves, $\pi/4$ copy rotation, $\tau_K=g_1\cdots g_6$, what each half carries & inherited; ident	yes
+d5-2c	05_clifford_tower	986	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:prop:cmrel}: halves, $\pi/4$ copy rotation, $\tau_K=g_1\cdots g_6$, what each half carries & inherited; ident	yes
+d5-3a	05_clifford_tower	987	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:prop:energysym}: $\uu2$, $\so{2,\C}$, $\so2$; dual pair & fixed (restated: \cref{prop:commutantsn}); inherite	yes
+d5-3b	05_clifford_tower	987	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:prop:energysym}: $\uu2$, $\so{2,\C}$, $\so2$; dual pair & fixed (restated: \cref{prop:commutantsn}); inherite	yes
+d5-3c	05_clifford_tower	988	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:thm:dup}: duplication maps, $S^3$ and circle, $q_2$ versus $T$ & inherited; reading fixed & d5-3c to d5-3e\\ 	yes
+d5-3e	05_clifford_tower	988	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:thm:dup}: duplication maps, $S^3$ and circle, $q_2$ versus $T$ & inherited; reading fixed & d5-3c to d5-3e\\ 	yes
+d5-3f	05_clifford_tower	989	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:rem:twoE0}: two rest energies; Gram invariants; pair invariant; no cloning & fixed; inherited; analogies inte	yes
+d5-3i	05_clifford_tower	989	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:rem:twoE0}: two rest energies; Gram invariants; pair invariant; no cloning & fixed; inherited; analogies inte	yes
+d5-3g	05_clifford_tower	990	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:prop:cx}: isometric complex structure only at $n\ge2$; $\so6\supset\uu3'$ & inherited (parity); fixed & d5-3g	yes
+d5-3h	05_clifford_tower	990	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:prop:cx}: isometric complex structure only at $n\ge2$; $\so6\supset\uu3'$ & inherited (parity); fixed & d5-3g	yes
+d5-4a	05_clifford_tower	991	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:prop:so6C}: $\Cent(G_n)=\so{3n,\C}$; $\mathbf1\oplus\mathbf3\oplus\mathbf5$; copy algebra; analogue of \cref{	yes
+d5-4c	05_clifford_tower	991	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:prop:so6C}: $\Cent(G_n)=\so{3n,\C}$; $\mathbf1\oplus\mathbf3\oplus\mathbf5$; copy algebra; analogue of \cref{	yes
+d5-9f	05_clifford_tower	992	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:prop:balance}: closure sees $|q_2(\pi)|$; balance with non-null copies & fixed (restated: \cref{prop:several}	yes
+d5-5a	05_clifford_tower	993	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:tab:actions}: five Lorentz actions; mixed rung; $\Theta_F$ (dimension $2$ within $\Lambda^2(\text{four-plane}	yes
+d5-5c	05_clifford_tower	993	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:tab:actions}: five Lorentz actions; mixed rung; $\Theta_F$ (dimension $2$ within $\Lambda^2(\text{four-plane}	yes
+d5-6a	05_clifford_tower	994	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:prop:spin}: spin and statistics, Casimirs, exchange sectors & fixed (restated: \cref{prop:orthospin}, \cref{t	yes
+d5-6c	05_clifford_tower	994	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:prop:spin}: spin and statistics, Casimirs, exchange sectors & fixed (restated: \cref{prop:orthospin}, \cref{t	yes
+d5-7a	05_clifford_tower	995	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:prop:vacuum}: rigid first rung, $S^4$ vacuum, straddling, $J=J_1\otimes\omega$ & fixed (restated: \cref{prop:	yes
+d5-7d	05_clifford_tower	995	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:prop:vacuum}: rigid first rung, $S^4$ vacuum, straddling, $J=J_1\otimes\omega$ & fixed (restated: \cref{prop:	yes
+d5-8	05_clifford_tower	995	none		5.3.9 Assessment}	prose	d5:tab:processes	\ \cref{d5:prop:vacuum}: rigid first rung, $S^4$ vacuum, straddling, $J=J_1\otimes\omega$ & fixed (restated: \cref{prop:	yes
+d5-9a	05_clifford_tower	996	none		5.3.9 Assessment}	prose		\ \cref{d5:thm:bfield2}: inter-copy $b$-field: uniqueness, spectrum, removability, boundedness criterion, seesaw & fixed	yes
+d5-9e	05_clifford_tower	996	none		5.3.9 Assessment}	prose		\ \cref{d5:thm:bfield2}: inter-copy $b$-field: uniqueness, spectrum, removability, boundedness criterion, seesaw & fixed	yes
+d5-9g	05_clifford_tower	996	none		5.3.9 Assessment}	prose		\ \cref{d5:thm:bfield2}: inter-copy $b$-field: uniqueness, spectrum, removability, boundedness criterion, seesaw & fixed	yes
+d5-10	05_clifford_tower	998	none		5.3.9 Assessment}	prose		\ \cref{d5:sec:assess}: comparison $n=1$ against $n=2$ & fixed; mostly restated (\cref{prop:commutantsn}) & d5-10\\ \bot	yes
+e1-1a	05_clifford_tower	1077	e1:prop:copies	proposition	5.4.1 Two copies of \texorpdfstring{$\Cl(3,3)$}{Cl(3,3)} inside \t	statement	e1:prop:copies		yes
+e1-1d	05_clifford_tower	1077	e1:prop:copies	proposition	5.4.1 Two copies of \texorpdfstring{$\Cl(3,3)$}{Cl(3,3)} inside \t	statement	e1:prop:copies		yes
+e1-2a	05_clifford_tower	1128	e1:prop:rest	proposition	5.4.2 Rest energies: quadrature against addition}	statement	e1:prop:rest		yes
+e1-2g	05_clifford_tower	1128	e1:prop:rest	proposition	5.4.2 Rest energies: quadrature against addition}	statement	e1:prop:rest		yes
+e1-3a	05_clifford_tower	1174	e1:prop:W	proposition	5.4.3 Complex structures: the two-particle space and the selected	statement	e1:prop:W		yes
+e1-3b	05_clifford_tower	1174	e1:prop:W	proposition	5.4.3 Complex structures: the two-particle space and the selected	statement	e1:prop:W		yes
+e1-3f	05_clifford_tower	1174	e1:prop:W	proposition	5.4.3 Complex structures: the two-particle space and the selected	statement	e1:prop:W		yes
+e1-3c	05_clifford_tower	1219	e1:prop:select	proposition	5.4.3 Complex structures: the two-particle space and the selected	statement			yes
+e1-3e	05_clifford_tower	1219	e1:prop:select	proposition	5.4.3 Complex structures: the two-particle space and the selected	statement			yes
+e1-3g	05_clifford_tower	1219	e1:prop:select	proposition	5.4.3 Complex structures: the two-particle space and the selected	statement			yes
+e1-3h	05_clifford_tower	1220	e1:prop:select	proposition	5.4.3 Complex structures: the two-particle space and the selected	statement			yes
+e1-4a	05_clifford_tower	1266	e1:prop:Nbiv	proposition	5.4.4 The Fock reading: quanta, not particles}	statement	e1:prop:Nbiv		yes
+e1-4b	05_clifford_tower	1266	e1:prop:Nbiv	proposition	5.4.4 The Fock reading: quanta, not particles}	statement	e1:prop:Nbiv		yes
+e1-4g	05_clifford_tower	1266	e1:prop:Nbiv	proposition	5.4.4 The Fock reading: quanta, not particles}	statement	e1:prop:Nbiv		yes
+e1-4c	05_clifford_tower	1296	e1:thm:Nrule	theorem	5.4.4 The Fock reading: quanta, not particles}	statement	e1:thm:Nrule		yes
+e1-4d	05_clifford_tower	1297	e1:thm:Nrule	theorem	5.4.4 The Fock reading: quanta, not particles}	statement	e1:thm:Nrule		yes
+e1-4e	05_clifford_tower	1324	e1:prop:Nlorentz	proposition	5.4.4 The Fock reading: quanta, not particles}	statement	e1:prop:Nlorentz		yes
+e1-4f	05_clifford_tower	1324	e1:prop:Nlorentz	proposition	5.4.4 The Fock reading: quanta, not particles}	statement	e1:prop:Nlorentz		yes
+e1-5a	05_clifford_tower	1363	e1:prop:swap	proposition	5.4.5 Exchange and statistics}	statement	e1:prop:swap		yes
+e1-5b	05_clifford_tower	1364	e1:prop:swap	proposition	5.4.5 Exchange and statistics}	statement	e1:prop:swap		yes
+e1-5c	05_clifford_tower	1366	e1:prop:swap	proposition	5.4.5 Exchange and statistics}	statement	e1:prop:swap		yes
+e1-5d	05_clifford_tower	1383	e1:prop:stat	proposition	5.4.5 Exchange and statistics}	statement	e1:prop:stat		yes
+e1-5f	05_clifford_tower	1383	e1:prop:stat	proposition	5.4.5 Exchange and statistics}	statement	e1:prop:stat		yes
+e1-5d	05_clifford_tower	1401	e1:prop:stat	proposition	5.4.5 Exchange and statistics}	statement	e1:prop:stat		yes
+e1-5f	05_clifford_tower	1401	e1:prop:stat	proposition	5.4.5 Exchange and statistics}	statement	e1:prop:stat		yes
+e1-1d	05_clifford_tower	1464	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	On the common subspace it acts as $(-1)^{(n-1)/2}J$, so at odd rungs the selected unit and the common complex structure 	yes
+e1-2f	05_clifford_tower	1464	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	On the common subspace it acts as $(-1)^{(n-1)/2}J$, so at odd rungs the selected unit and the common complex structure 	yes
+e1-3h	05_clifford_tower	1464	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	On the common subspace it acts as $(-1)^{(n-1)/2}J$, so at odd rungs the selected unit and the common complex structure 	yes
+e1-4c	05_clifford_tower	1464	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	On the common subspace it acts as $(-1)^{(n-1)/2}J$, so at odd rungs the selected unit and the common complex structure 	yes
+e1-4d	05_clifford_tower	1464	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	On the common subspace it acts as $(-1)^{(n-1)/2}J$, so at odd rungs the selected unit and the common complex structure 	yes
+e1-1a	05_clifford_tower	1474	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \midrule \cref{e1:prop:copies}: commuting copy, commutant $\id\otimes M_8(\R)$, grade-$7$ generators, chirality dressi	yes
+e1-1d	05_clifford_tower	1474	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \midrule \cref{e1:prop:copies}: commuting copy, commutant $\id\otimes M_8(\R)$, grade-$7$ generators, chirality dressi	yes
+e1-2a	05_clifford_tower	1475	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \cref{e1:prop:rest}: quadrature against addition, rotated clock, joint mass shells, rest flows, rung $n$ & fixed; rest	yes
+e1-2g	05_clifford_tower	1475	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \cref{e1:prop:rest}: quadrature against addition, rotated clock, joint mass shells, rest flows, rung $n$ & fixed; rest	yes
+e1-3a	05_clifford_tower	1476	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \cref{e1:prop:W}: $W=S\otimes_\C S$, $\omega_S$, what preserves $W$, $C_b|_W=M_{12}|_W$ & fixed; tensor algebra inheri	yes
+e1-3b	05_clifford_tower	1476	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \cref{e1:prop:W}: $W=S\otimes_\C S$, $\omega_S$, what preserves $W$, $C_b|_W=M_{12}|_W$ & fixed; tensor algebra inheri	yes
+e1-3f	05_clifford_tower	1476	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \cref{e1:prop:W}: $W=S\otimes_\C S$, $\omega_S$, what preserves $W$, $C_b|_W=M_{12}|_W$ & fixed; tensor algebra inheri	yes
+e1-3c	05_clifford_tower	1477	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \cref{e1:prop:select}: per-particle units $\pm J^{(k)}$; $J_{\rm sel}=J^{(1)}\Gamma^{(2)}$; no unit at $k_I=2$; parity	yes
+e1-3e	05_clifford_tower	1477	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \cref{e1:prop:select}: per-particle units $\pm J^{(k)}$; $J_{\rm sel}=J^{(1)}\Gamma^{(2)}$; no unit at $k_I=2$; parity	yes
+e1-3g	05_clifford_tower	1477	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \cref{e1:prop:select}: per-particle units $\pm J^{(k)}$; $J_{\rm sel}=J^{(1)}\Gamma^{(2)}$; no unit at $k_I=2$; parity	yes
+e1-3h	05_clifford_tower	1477	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \cref{e1:prop:select}: per-particle units $\pm J^{(k)}$; $J_{\rm sel}=J^{(1)}\Gamma^{(2)}$; no unit at $k_I=2$; parity	yes
+e1-4a	05_clifford_tower	1479	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \cref{e1:prop:Nbiv}: $\ad N=K_n$, $\mathfrak{gl}(3n,\R)$, pairs, parity & restated (\cref{d5:prop:fock}); inherited; r	yes
+e1-4b	05_clifford_tower	1479	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \cref{e1:prop:Nbiv}: $\ad N=K_n$, $\mathfrak{gl}(3n,\R)$, pairs, parity & restated (\cref{d5:prop:fock}); inherited; r	yes
+e1-4g	05_clifford_tower	1479	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \cref{e1:prop:Nbiv}: $\ad N=K_n$, $\mathfrak{gl}(3n,\R)$, pairs, parity & restated (\cref{d5:prop:fock}); inherited; r	yes
+e1-4c	05_clifford_tower	1480	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \cref{e1:thm:Nrule}: compact $\Leftrightarrow$ conserves $N$; boosts change it by $\pm2$; no gauge field creates pairs	yes
+e1-4d	05_clifford_tower	1480	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \cref{e1:thm:Nrule}: compact $\Leftrightarrow$ conserves $N$; boosts change it by $\pm2$; no gauge field creates pairs	yes
+e1-4e	05_clifford_tower	1481	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \cref{e1:prop:Nlorentz}: copy rotation hops quanta; $N$ against $\lint$, $J$, $\lG$ & fixed; particle reading interpre	yes
+e1-4f	05_clifford_tower	1481	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \cref{e1:prop:Nlorentz}: copy rotation hops quanta; $N$ against $\lint$, $J$, $\lG$ & fixed; particle reading interpre	yes
+e1-5a	05_clifford_tower	1482	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \cref{e1:prop:swap}: $P$ against $\tau_K$ & fixed; $\tau_K$ restated (\cref{d5:prop:cmrel}) & e1-5a, e1-5b\\ \cref{e1:	yes
+e1-5b	05_clifford_tower	1482	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \cref{e1:prop:swap}: $P$ against $\tau_K$ & fixed; $\tau_K$ restated (\cref{d5:prop:cmrel}) & e1-5a, e1-5b\\ \cref{e1:	yes
+e1-5c	05_clifford_tower	1483	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \cref{e1:prop:stat}, \cref{e1:tab:stat}: statistics sectors & fixed; Dirac$\otimes$Dirac inherited; $\tau_K$ on $S_2$ 	yes
+e1-5f	05_clifford_tower	1483	none		5.4.6 Answer: what makes the second rung carry two particles}	prose	e1:tab:answer	\ \cref{e1:prop:stat}, \cref{e1:tab:stat}: statistics sectors & fixed; Dirac$\otimes$Dirac inherited; $\tau_K$ on $S_2$ 	yes
+e2-1	05_clifford_tower	1529	none		5.5 How one becomes two: processes}	prose		On $S$ the basis vectors of the realisation are the Fock states, and $|n_1n_2n_3\rangle$ denotes the one with $N_i=n_i$;	yes
+e2-1	05_clifford_tower	1542	none		5.5.1 Vertices}	prose	e2:sec:vertex	The ungraded and graded copies of $\Cl(3,3)$ in $\Cl(6,6)$ have the same bivectors, $E_{(2,a)}E_{(2,b)}=\id\otimes e_ae_	yes
+e2-2	05_clifford_tower	1585	e2:prop:vertex	proposition	5.5.1 Vertices}	statement	e2:prop:vertex		yes
+e2-6	05_clifford_tower	1585	e2:prop:vertex	proposition	5.5.1 Vertices}	statement	e2:prop:vertex		yes
+e2-3	05_clifford_tower	1586	e2:prop:vertex	proposition	5.5.1 Vertices}	statement	e2:prop:vertex		yes
+e2-4	05_clifford_tower	1586	e2:prop:vertex	proposition	5.5.1 Vertices}	statement	e2:prop:vertex		yes
+e2-5	05_clifford_tower	1588	e2:prop:vertex	proposition	5.5.1 Vertices}	statement	e2:prop:vertex		yes
+e2-7	05_clifford_tower	1634	e2:prop:threshold	proposition	5.5.2 Thresholds}	statement	e2:prop:threshold		yes
+e2-8	05_clifford_tower	1636	e2:prop:threshold	proposition	5.5.2 Thresholds}	statement	e2:prop:threshold		yes
+y2-8	05_clifford_tower	1642	e2:prop:threshold	proposition	5.5.2 Thresholds}	statement	e2:prop:threshold		yes
+z1-2a	05_clifford_tower	1642	e2:prop:threshold	proposition	5.5.2 Thresholds}	statement	e2:prop:threshold		yes
+e2-9	05_clifford_tower	1667	e2:cor:field	corollary	5.5.3 Fields: one null field and two}	statement	e2:cor:field		yes
+y2-13	05_clifford_tower	1696	e2:lem:N	lemma	5.5.4 Quanta: pairs emerge under boosts}	statement	e2:lem:N		yes
+y2-14	05_clifford_tower	1697	e2:lem:N	lemma	5.5.4 Quanta: pairs emerge under boosts}	statement	e2:lem:N		yes
+e2-10	05_clifford_tower	1715	e2:lem:N	lemma	5.5.4 Quanta: pairs emerge under boosts}	statement	e2:lem:N		yes
+e2-11	05_clifford_tower	1715	e2:lem:N	lemma	5.5.4 Quanta: pairs emerge under boosts}	statement	e2:lem:N		yes
+e2-12	05_clifford_tower	1715	e2:lem:N	lemma	5.5.4 Quanta: pairs emerge under boosts}	statement	e2:lem:N		yes
+e2-26	05_clifford_tower	1715	e2:lem:N	lemma	5.5.4 Quanta: pairs emerge under boosts}	statement	e2:lem:N		yes
+e2-13	05_clifford_tower	1718	e2:lem:N	lemma	5.5.4 Quanta: pairs emerge under boosts}	statement	e2:lem:N		yes
+e2-14	05_clifford_tower	1743	e2:prop:bogo	proposition	5.5.4 Quanta: pairs emerge under boosts}	statement	e2:prop:bogo		yes
+e2-16	05_clifford_tower	1743	e2:prop:bogo	proposition	5.5.4 Quanta: pairs emerge under boosts}	statement	e2:prop:bogo		yes
+e2-14	05_clifford_tower	1746	e2:prop:bogo	proposition	5.5.4 Quanta: pairs emerge under boosts}	statement	e2:prop:bogo		yes
+e2-16	05_clifford_tower	1746	e2:prop:bogo	proposition	5.5.4 Quanta: pairs emerge under boosts}	statement	e2:prop:bogo		yes
+y2-17	05_clifford_tower	1752	e2:prop:bogo	proposition	5.5.4 Quanta: pairs emerge under boosts}	statement	e2:prop:bogo		yes
+e2-17	05_clifford_tower	1784	e2:prop:copyboost	proposition	5.5.4 Quanta: pairs emerge under boosts}	statement	e2:prop:copyboost		yes
+e2-18	05_clifford_tower	1813	e2:prop:invstates	proposition	5.5.4 Quanta: pairs emerge under boosts}	statement	e2:prop:invstates		yes
+e2-19	05_clifford_tower	1858	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:thm:invnumber		yes
+e2-22	05_clifford_tower	1859	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:thm:invnumber		yes
+e2-19	05_clifford_tower	1860	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:thm:invnumber		yes
+e2-21	05_clifford_tower	1860	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:thm:invnumber		yes
+e2-21	05_clifford_tower	1861	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:thm:invnumber		yes
+e2-20	05_clifford_tower	1861	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:thm:invnumber		yes
+e2-1	05_clifford_tower	1904	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-2	05_clifford_tower	1905	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-6	05_clifford_tower	1905	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-3	05_clifford_tower	1906	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-4	05_clifford_tower	1906	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-5	05_clifford_tower	1907	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-7	05_clifford_tower	1908	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-8	05_clifford_tower	1909	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+y2-8	05_clifford_tower	1909	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+z1-2a	05_clifford_tower	1909	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-9	05_clifford_tower	1910	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-10	05_clifford_tower	1911	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-11	05_clifford_tower	1911	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-12	05_clifford_tower	1912	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-13	05_clifford_tower	1912	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-26	05_clifford_tower	1912	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-14	05_clifford_tower	1913	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-16	05_clifford_tower	1913	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-17	05_clifford_tower	1914	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-18	05_clifford_tower	1915	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-19	05_clifford_tower	1916	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-22	05_clifford_tower	1916	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-23	05_clifford_tower	1917	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-25	05_clifford_tower	1917	e2:thm:invnumber	theorem	5.5.5 \texorpdfstring{A Lorentz-invariant number at even rungs}{A	statement	e2:tab:processes		yes
+e2-23	05_clifford_tower	1953	e2:prop:hop	proposition	5.5.6 The copy rotation moves one quantum}	statement	e2:prop:hop		yes
+e2-25	05_clifford_tower	1953	e2:prop:hop	proposition	5.5.6 The copy rotation moves one quantum}	statement	e2:prop:hop		yes
+e2-24	05_clifford_tower	1960	e2:prop:hop	proposition	5.5.6 The copy rotation moves one quantum}	statement	e2:prop:hop		yes
+d6-0	05_clifford_tower	2033	none		5.6 Duplication in motion: the balanced pair}	prose		Identifiers d6-$n$ refer to \texttt{d6\_pair\_balance.py} (integrations DOP853, relative tolerance $10^{-12}$; d6-0 chec	yes
+d6-1a	05_clifford_tower	2066	d6:thm:balance	theorem	5.6.1 Mass with a constant rate needs a second constituent}	statement	d6:thm:balance		yes
+d6-2a	05_clifford_tower	2067	d6:thm:balance	theorem	5.6.1 Mass with a constant rate needs a second constituent}	statement	d6:thm:balance		yes
+d6-1c	05_clifford_tower	2077	d6:rem:lorentzreq	remark	5.6.1 Mass with a constant rate needs a second constituent}	statement	d6:rem:lorentzreq		yes
+d6-3	05_clifford_tower	2101	d6:cor:nopair	corollary	5.6.1 Mass with a constant rate needs a second constituent}	statement	d6:cor:nopair		yes
+d6-4a	05_clifford_tower	2138	d6:prop:pairs	proposition	5.6.2 The balanced pairs}	statement	d6:prop:pairs		yes
+d6-4d	05_clifford_tower	2138	d6:prop:pairs	proposition	5.6.2 The balanced pairs}	statement	d6:prop:pairs		yes
+d6-4e	05_clifford_tower	2145	d6:prop:pairs	proposition	5.6.2 The balanced pairs}	statement	d6:prop:pairs		yes
+d6-5a	05_clifford_tower	2176	d6:prop:covariant	proposition	5.6.3 What a copy rotation can and cannot duplicate}	statement	d6:prop:covariant		yes
+d6-6a	05_clifford_tower	2198	d6:thm:pair	theorem	5.6.3 What a copy rotation can and cannot duplicate}	statement	d6:thm:pair		yes
+d6-6a	05_clifford_tower	2215	d6:thm:pair	theorem	5.6.3 What a copy rotation can and cannot duplicate}	statement	d6:thm:pair		yes
+d6-7	05_clifford_tower	2230	d6:ex:bw	example	5.6.3 What a copy rotation can and cannot duplicate}	statement	d6:ex:bw		yes
+d6-8	05_clifford_tower	2247	d6:ex:R1	example	5.6.3 What a copy rotation can and cannot duplicate}	statement	d6:ex:R1		yes
+x6-8a	05_clifford_tower	2248	d6:ex:R1	example	5.6.3 What a copy rotation can and cannot duplicate}	statement	d6:ex:R1		yes
+d6-8	05_clifford_tower	2251	d6:ex:R1	example	5.6.3 What a copy rotation can and cannot duplicate}	statement	d6:ex:R1		yes
+x6-8a	05_clifford_tower	2251	d6:ex:R1	example	5.6.3 What a copy rotation can and cannot duplicate}	statement	d6:ex:R1		yes
+d6-9a	05_clifford_tower	2291	d6:prop:gauge	proposition	5.6.4 Is the rest energy of one copy observable?}	statement	d6:prop:gauge		yes
+d6-9b	05_clifford_tower	2291	d6:prop:gauge	proposition	5.6.4 Is the rest energy of one copy observable?}	statement	d6:prop:gauge		yes
+d6-9c	05_clifford_tower	2291	d6:prop:gauge	proposition	5.6.4 Is the rest energy of one copy observable?}	statement	d6:prop:gauge		yes
+d6-10	05_clifford_tower	2291	d6:prop:gauge	proposition	5.6.4 Is the rest energy of one copy observable?}	statement	d6:prop:gauge		yes
+d6-11	05_clifford_tower	2305	d6:prop:gauge	proposition	5.6.4 Is the rest energy of one copy observable?}	statement			yes
+d6-12	05_clifford_tower	2317	d6:rem:copyrotor	remark	5.6.4 Is the rest energy of one copy observable?}	statement	d6:rem:copyrotor		yes
+d6-13a	05_clifford_tower	2356	d6:prop:dirac	proposition	5.6.5 The Dirac side}	statement	d6:prop:dirac		yes
+d6-14a	05_clifford_tower	2398	d6:prop:zpe	proposition	5.6.6 Zero-point energy of the duplicated frame}	statement	d6:prop:zpe		yes
+d6-14c	05_clifford_tower	2399	d6:prop:zpe	proposition	5.6.6 Zero-point energy of the duplicated frame}	statement	d6:prop:zpe		yes
+d6-2a	05_clifford_tower	2416	none		5.6.7 Assessment}	prose	d6:sec:assess	\ \midrule Thm.~\ref{d6:thm:balance}(i) & rate constant and nonzero iff $R_{\rm eff}=0$ and $h(0)\neq0$; frames then on 	yes
+d6-1a	05_clifford_tower	2417	none		5.6.7 Assessment}	prose	d6:sec:assess	\ Thm.~\ref{d6:thm:balance}(ii) & $n=1$: a constant nonzero rate with nonzero Lorentz-class inertia requires $E_0(\pi)=0	yes
+d6-1b	05_clifford_tower	2418	none		5.6.7 Assessment}	prose	d6:sec:assess	\ Thm.~\ref{d6:thm:balance}(iii) & $n\ge2$: codimension-two balance set, massive data dense & fixed & d6-1b\\ Rem.~\ref{	yes
+d6-1c	05_clifford_tower	2419	none		5.6.7 Assessment}	prose	d6:sec:assess	\ Rem.~\ref{d6:rem:lorentzreq} & without the Lorentz requirement $n=1$ suffices & fixed (counterexample) & d6-1c\\ Cor.~	yes
+d6-3	05_clifford_tower	2420	none		5.6.7 Assessment}	prose	d6:sec:assess	\ Cor.~\ref{d6:cor:nopair} & no closure Hamiltonian creates or moves a pair & obstructed & d6-3\\ Prop.~\ref{d6:prop:pai	yes
+d6-4a	05_clifford_tower	2421	none		5.6.7 Assessment}	prose	d6:sec:assess	\ Prop.~\ref{d6:prop:pairs} & $a\cdot b=0$; $V_\pm$ null, $E=\mp G_2$; magnetic--electric pair, $M_{\rm pair}=2E_0$, $q_	yes
+d6-5a	05_clifford_tower	2422	none		5.6.7 Assessment}	prose	d6:sec:assess	\ Prop.~\ref{d6:prop:covariant}(i,ii) & commutant $M_2(\C)$, $\mathfrak g(0,2,0)$, invariants of $R_\varphi$ and $U(2)$ 	yes
+d6-5c	05_clifford_tower	2423	none		5.6.7 Assessment}	prose	d6:sec:assess	\ Prop.~\ref{d6:prop:covariant}(iii) & no covariant map makes a pair from one null field & obstructed & d6-5c\\ Thm.~\re	yes
+d6-6a	05_clifford_tower	2424	none		5.6.7 Assessment}	prose	d6:sec:assess	\ Thm.~\ref{d6:thm:pair} & $M_{\rm pair}=\half(\sigma_1+\sigma_2)$, the chain, $\max_\varphi$ & (i), (iii), (v) inherite	yes
+d6-7	05_clifford_tower	2425	none		5.6.7 Assessment}	prose	d6:sec:assess	\ Ex.~\ref{d6:ex:bw} & two null fields $\to$ electric and magnetic at rest & inherited & d6-7\\ Ex.~\ref{d6:ex:R1} & rot	yes
+d6-8	05_clifford_tower	2426	none		5.6.7 Assessment}	prose	d6:sec:assess	\ Ex.~\ref{d6:ex:R1} & rotation of one direction: balanced pair from a null field, covariant under none of the five Lore	yes
+x6-8a	05_clifford_tower	2426	none		5.6.7 Assessment}	prose	d6:sec:assess	\ Ex.~\ref{d6:ex:R1} & rotation of one direction: balanced pair from a null field, covariant under none of the five Lore	yes
+d6-9a	05_clifford_tower	2427	none		5.6.7 Assessment}	prose	d6:sec:assess	\ Prop.~\ref{d6:prop:gauge} & $R_\varphi$ admissible; per-copy $E_0$ not invariant; $O(6,\C)$ maps pairs to null fields 	yes
+d6-11	05_clifford_tower	2428	none		5.6.7 Assessment}	prose	d6:sec:assess	\ interior & distinguished copies: per-copy rest energy changed by two-level mixing, sum $\le M_{\rm pair}$ & inherited 	yes
+d6-12	05_clifford_tower	2429	none		5.6.7 Assessment}	prose	d6:sec:assess	\ Rem.~\ref{d6:rem:copyrotor} & a dynamical copy rotor changes $E_0^{(k)}$ and their sum at fixed pair invariants & cons	yes
+d6-13a	05_clifford_tower	2430	none		5.6.7 Assessment}	prose	d6:sec:assess	\ Prop.~\ref{d6:prop:dirac} & Klein signs, $C$-parity, masses in quadrature & inherited & d6-13a--e\\ Prop.~\ref{d6:prop	yes
+d6-14a	05_clifford_tower	2431	none		5.6.7 Assessment}	prose	d6:sec:assess	\ Prop.~\ref{d6:prop:zpe} & formal cancellation of the zero-point energy of the nonzero lines of the indefinite Hamilton	yes
+d6-0	05_clifford_tower	2435	none		5.6.7 Assessment}	prose	d6:sec:assess	\ \bottomrule \end{tabular} \caption{The claims of \cref{d6:sec:main}, their classes and the checks of \texttt{d6\_pair\	yes
+x6-8a	05_clifford_tower	2435	none		5.6.7 Assessment}	prose	d6:sec:assess	\ \bottomrule \end{tabular} \caption{The claims of \cref{d6:sec:main}, their classes and the checks of \texttt{d6\_pair\	yes
+e3-1a	05_clifford_tower	2533	e3:prop:rung	proposition	5.7.1 The rung and the step}	statement	e3:prop:rung		yes
+e3-1b	05_clifford_tower	2535	e3:prop:rung	proposition	5.7.1 The rung and the step}	statement	e3:prop:rung		yes
+e3-1c	05_clifford_tower	2536	e3:prop:rung	proposition	5.7.1 The rung and the step}	statement	e3:prop:rung		yes
+e3-6c	05_clifford_tower	2536	e3:prop:rung	proposition	5.7.1 The rung and the step}	statement	e3:prop:rung		yes
+e3-2a	05_clifford_tower	2568	e3:prop:mass	proposition	5.7.2 Mass up the ladder: one clock or \texorpdfstring{$n$}{n} clo	statement	e3:prop:mass		yes
+e3-2b	05_clifford_tower	2568	e3:prop:mass	proposition	5.7.2 Mass up the ladder: one clock or \texorpdfstring{$n$}{n} clo	statement	e3:prop:mass		yes
+e3-6c	05_clifford_tower	2568	e3:prop:mass	proposition	5.7.2 Mass up the ladder: one clock or \texorpdfstring{$n$}{n} clo	statement	e3:prop:mass		yes
+e3-3a	05_clifford_tower	2618	e3:prop:spin	proposition	5.7.3 Spin parity}	statement	e3:prop:spin		yes
+e3-3c	05_clifford_tower	2619	e3:prop:spin	proposition	5.7.3 Spin parity}	statement	e3:prop:spin		yes
+e3-3b	05_clifford_tower	2620	e3:prop:spin	proposition	5.7.3 Spin parity}	statement	e3:prop:spin		yes
+e3-3c	05_clifford_tower	2620	e3:prop:spin	proposition	5.7.3 Spin parity}	statement	e3:prop:spin		yes
+e3-3b	05_clifford_tower	2620	e3:prop:spin	proposition	5.7.3 Spin parity}	statement	e3:prop:spin		yes
+e3-6b	05_clifford_tower	2632	e3:rem:copyparity	remark	5.7.3 Spin parity}	statement	e3:rem:copyparity		yes
+e3-4a	05_clifford_tower	2683	e3:thm:dual	theorem	5.7.4 A dual pair up the ladder}	statement	e3:thm:dual		yes
+e3-4b	05_clifford_tower	2684	e3:thm:dual	theorem	5.7.4 A dual pair up the ladder}	statement	e3:thm:dual		yes
+e3-4f	05_clifford_tower	2684	e3:thm:dual	theorem	5.7.4 A dual pair up the ladder}	statement	e3:thm:dual		yes
+e3-4c	05_clifford_tower	2689	e3:thm:dual	theorem	5.7.4 A dual pair up the ladder}	statement			yes
+e3-4e	05_clifford_tower	2689	e3:thm:dual	theorem	5.7.4 A dual pair up the ladder}	statement			yes
+e3-4d	05_clifford_tower	2725	e3:thm:dual	theorem	5.7.4 A dual pair up the ladder}	statement			yes
+e3-4d	05_clifford_tower	2745	e3:prop:joint	proposition	5.7.4 A dual pair up the ladder}	statement	e3:prop:joint		yes
+e3-5a	05_clifford_tower	2804	e3:prop:koszul	proposition	5.7.5 The symmetric group}	statement	e3:prop:koszul		yes
+e3-5e	05_clifford_tower	2804	e3:prop:koszul	proposition	5.7.5 The symmetric group}	statement	e3:prop:koszul		yes
+e3-5b	05_clifford_tower	2805	e3:prop:koszul	proposition	5.7.5 The symmetric group}	statement			yes
+e3-5c	05_clifford_tower	2805	e3:prop:koszul	proposition	5.7.5 The symmetric group}	statement			yes
+e3-5e	05_clifford_tower	2805	e3:prop:koszul	proposition	5.7.5 The symmetric group}	statement			yes
+e3-5d	05_clifford_tower	2832	e3:prop:ungraded	proposition	5.7.5 The symmetric group}	statement	e3:prop:ungraded		yes
+e3-6c	05_clifford_tower	2855	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose	e3:sec:answer	One copy direction: the copy space $\R^n$ becomes $\R^{n+1}$, the copy algebra gains the $n$ rotations $C^{k,n+1}$, and 	yes
+e3-1a	05_clifford_tower	2894	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \midrule \cref{e3:prop:rung}(i): $\Cl(3n,3n)=M_{8^n}(\R)$, volume $\omega^{\otimes n}$, $(-1)^N=(-1)^n\Gamma_n$ & fixe	yes
+e3-1b	05_clifford_tower	2895	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:prop:rung}(ii), (iii): step formulas, eight copies, commutant $\id\otimes M_8(\R)$; Fock modes & restated (\c	yes
+e3-1c	05_clifford_tower	2895	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:prop:rung}(ii), (iii): step formulas, eight copies, commutant $\id\otimes M_8(\R)$; Fock modes & restated (\c	yes
+e3-6c	05_clifford_tower	2896	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:prop:rung}(iv): diagonal bivectors additive, $S_{n+1}=S_n\otimes S$ & fixed & e3-6c\\ \cref{e3:prop:mass}(i),	yes
+e3-2a	05_clifford_tower	2897	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:prop:mass}(i), (ii): $\pm\sqrt n\,m$; $m(n-2j)$ with $\binom nj4^n$; exact dressing & restated (\cref{e1:prop	yes
+e3-2b	05_clifford_tower	2897	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:prop:mass}(i), (ii): $\pm\sqrt n\,m$; $m(n-2j)$ with $\binom nj4^n$; exact dressing & restated (\cref{e1:prop	yes
+e3-2a	05_clifford_tower	2898	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:prop:mass}(iii), (iv): one clock against $n$ clocks; the step & fixed & e3-2a, e3-2b, e3-6c\\ \cref{e3:prop:s	yes
+e3-2b	05_clifford_tower	2898	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:prop:mass}(iii), (iv): one clock against $n$ clocks; the step & fixed & e3-2a, e3-2b, e3-6c\\ \cref{e3:prop:s	yes
+e3-6c	05_clifford_tower	2898	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:prop:mass}(iii), (iv): one clock against $n$ clocks; the step & fixed & e3-2a, e3-2b, e3-6c\\ \cref{e3:prop:s	yes
+e3-3a	05_clifford_tower	2899	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:prop:spin}(i), (iv): $e^{2\pi R_n}=(-1)^n$; $(-1)^{k_I}$; $C_\Delta$ spectra & restated (\cref{prop:orthospin	yes
+e3-3c	05_clifford_tower	2899	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:prop:spin}(i), (iv): $e^{2\pi R_n}=(-1)^n$; $(-1)^{k_I}$; $C_\Delta$ spectra & restated (\cref{prop:orthospin	yes
+e3-3b	05_clifford_tower	2900	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:prop:spin}(ii), (iii): $e^{2\pi L_n}=+\id$; $(\half,\half)^{\otimes n}$; central element & fixed (extends \cr	yes
+e3-3c	05_clifford_tower	2900	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:prop:spin}(ii), (iii): $e^{2\pi L_n}=+\id$; $(\half,\half)^{\otimes n}$; central element & fixed (extends \cr	yes
+e3-6b	05_clifford_tower	2901	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:rem:copyparity}: spin parity against copy-invariant four-vectors & restated (\cref{thm:blockgamma}, \cref{thm	yes
+e3-4a	05_clifford_tower	2902	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:thm:dual}(i): mutual commutants on vectors; $\eta$-weighting forced & fixed & e3-4a\\ \cref{e3:thm:dual}(ii):	yes
+e3-4b	05_clifford_tower	2903	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:thm:dual}(ii): spin lifts, $\so n$, single-valued, Fock form & fixed; restated at $n=2,3$ (\cref{d5:prop:cmre	yes
+e3-4f	05_clifford_tower	2903	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:thm:dual}(ii): spin lifts, $\so n$, single-valued, Fock form & fixed; restated at $n=2,3$ (\cref{d5:prop:cmre	yes
+e3-4c	05_clifford_tower	2904	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:thm:dual}(iii): $C_{\rm cop}+C_{\rm diag}=\tfrac34n(n+4)$; interior identity & inherited (Neerg{\aa}rd, eq.~(	yes
+z1-3a	05_clifford_tower	2904	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:thm:dual}(iii): $C_{\rm cop}+C_{\rm diag}=\tfrac34n(n+4)$; interior identity & inherited (Neerg{\aa}rd, eq.~(	yes
+e3-4e	05_clifford_tower	2905	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:thm:dual}(iv): commutant at $n=2$ is the image of $\R[O(2)]$ & fixed & e3-4e\\ Howe's skew duality $(O(n),\so	yes
+e3-4f	05_clifford_tower	2906	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ Howe's skew duality $(O(n),\so6)$ on $\Lambda(\C^n\otimes\C^3)$ & inherited \cite{Howe89} & e3-4f\\ \cref{e3:prop:join	yes
+e3-4d	05_clifford_tower	2907	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:prop:joint}, \cref{e3:tab:joint}: joint decomposition at $n=2,3,4$ & fixed; $n=3$ copy spectrum restated (\cr	yes
+e3-5a	05_clifford_tower	2908	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:prop:koszul}(i): Koszul $\mathfrak S_n$, Pin lift, commutation, vacuum sign & fixed; restated at $n=2$ (\cref	yes
+e3-5e	05_clifford_tower	2908	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:prop:koszul}(i): Koszul $\mathfrak S_n$, Pin lift, commutation, vacuum sign & fixed; restated at $n=2$ (\cref	yes
+e3-5b	05_clifford_tower	2909	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:prop:koszul}(ii)--(iv): $\mathfrak S_3$ content; mirror $\Theta_s$; sector dimensions & fixed & e3-5b, e3-5c,	yes
+e3-5c	05_clifford_tower	2909	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:prop:koszul}(ii)--(iv): $\mathfrak S_3$ content; mirror $\Theta_s$; sector dimensions & fixed & e3-5b, e3-5c,	yes
+e3-5e	05_clifford_tower	2909	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:prop:koszul}(ii)--(iv): $\mathfrak S_3$ content; mirror $\Theta_s$; sector dimensions & fixed & e3-5b, e3-5c,	yes
+e3-5d	05_clifford_tower	2910	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:prop:ungraded}: $W_n$, $\Lambda^n_\C\C^4$, $\mathrm{Sym}^n_\C\C^4$, Lorentz content & fixed in the realisatio	yes
+z1-3c	05_clifford_tower	2910	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:prop:ungraded}: $W_n$, $\Lambda^n_\C\C^4$, $\mathrm{Sym}^n_\C\C^4$, Lorentz content & fixed in the realisatio	yes
+e3-6a	05_clifford_tower	2911	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:tab:ladder}: the ladder $n=1,\dots,5$ & fixed; restated (\cref{thm:centraliser}, \cref{thm:PS}, \cref{thm:alg	yes
+e3-6b	05_clifford_tower	2911	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:tab:ladder}: the ladder $n=1,\dots,5$ & fixed; restated (\cref{thm:centraliser}, \cref{thm:PS}, \cref{thm:alg	yes
+e3-1b	05_clifford_tower	2913	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:sec:answer}: step; one particle or several; process & fixed parts as cited; reading interpretive; tensor embe	yes
+e3-1c	05_clifford_tower	2913	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:sec:answer}: step; one particle or several; process & fixed parts as cited; reading interpretive; tensor embe	yes
+e3-6c	05_clifford_tower	2913	none		5.7.6 The step from \texorpdfstring{$n$}{n} to \texorpdfstring{$n+	prose		\ \cref{e3:sec:answer}: step; one particle or several; process & fixed parts as cited; reading interpretive; tensor embe	yes
+z1-2a	05_clifford_tower	3137	none		5.9.1 The answer}	prose		It compares two operators on one space at equal momentum labels, and at fixed total momentum the graded levels with larg	yes
+a4-4	06_chiral_matter	101	thm:table	theorem	A family of projectors at three constituents}	statement	thm:table		yes
+a10-2	06_chiral_matter	101	thm:table	theorem	A family of projectors at three constituents}	statement	thm:table		yes
+a10-1	06_chiral_matter	277	thm:PSalg	theorem	6.11 The effective algebra}	statement	thm:PSalg		yes
+a10-1	06_chiral_matter	297	cor:PSfamily	corollary	6.11 The effective algebra}	statement	cor:PSfamily		yes
+a10-2	06_chiral_matter	298	cor:PSfamily	corollary	6.11 The effective algebra}	statement	cor:PSfamily		yes
+a10-3	06_chiral_matter	299	cor:PSfamily	corollary	6.11 The effective algebra}	statement	cor:PSfamily		yes
+z3-9	06_chiral_matter	573	rem:krasnovpointer	remark	6.23 Charge at one constituent}	statement	rem:krasnovpointer		yes
+a6-1	07_mass_vacuum	449	thm:subkernels	theorem	7.8 The order-parameter vacuum}	statement	thm:subkernels		yes
+v2-1	07_mass_vacuum	730	thm:kernelspace	theorem	7.16 The kernel space}	statement	eq:Phi0		yes
+v2-3	07_mass_vacuum	730	thm:kernelspace	theorem	7.16 The kernel space}	statement	eq:Phi0		yes
+z3-8	07_mass_vacuum	730	thm:kernelspace	theorem	7.16 The kernel space}	statement	eq:Phi0		yes
+a14-1	07_mass_vacuum	730	thm:kernelspace	theorem	7.16 The kernel space}	statement	eq:Phi0		no
+a11-1	07_mass_vacuum	730	thm:kernelspace	theorem	7.16 The kernel space}	statement	eq:Phi0		yes
+a6-3	07_mass_vacuum	861	prop:coupled3	proposition	7.19 The kernel field and its action}	statement	eq:blockH		yes
+a8-1	07_mass_vacuum	903	prop:tensor	proposition	The tensor model}	statement	prop:tensor		yes
+a13-2	07_mass_vacuum	906	prop:tensor	proposition	The tensor model}	statement	prop:tensor		yes
+a13-2	07_mass_vacuum	911	prop:tensor	proposition	The tensor model}	statement	prop:tensor		yes
+a13-1	07_mass_vacuum	943	thm:potential	theorem	The tensor model}	statement	eq:Vgeneral		yes
+v1-5	07_mass_vacuum	946	thm:potential	theorem	The tensor model}	statement	eq:Vgeneral		yes
+v1-6	07_mass_vacuum	946	thm:potential	theorem	The tensor model}	statement	eq:Vgeneral		yes
+v1-5	07_mass_vacuum	946	thm:potential	theorem	The tensor model}	statement	eq:Vgeneral		yes
+v1-7	07_mass_vacuum	947	thm:potential	theorem	The tensor model}	statement	eq:Vgeneral		yes
+z4-4	07_mass_vacuum	950	thm:potential	theorem	The tensor model}	statement	eq:Vgeneral		yes
+v1-3	07_mass_vacuum	964	lem:hw	lemma	The tensor model}	statement	lem:hw		yes
+v1-4	07_mass_vacuum	998	thm:select0	theorem	Where the Standard-Model orbit is the global minimum}	statement	thm:select0		yes
+v3-1	07_mass_vacuum	1025	thm:selectk	theorem	Where the Standard-Model orbit is the global minimum}	statement	thm:selectk		yes
+v1-9	07_mass_vacuum	1057	thm:secondvar	theorem	Where the Standard-Model orbit is the global minimum}	statement	eq:sumrules		yes
+v1-11	07_mass_vacuum	1057	thm:secondvar	theorem	Where the Standard-Model orbit is the global minimum}	statement	eq:sumrules		yes
+v1-12	07_mass_vacuum	1127	thm:oneloop1013	theorem	The fluctuations decide: back-reaction on \texorpdfstring{$(	statement	thm:oneloop1013		yes
+v1-13	07_mass_vacuum	1127	thm:oneloop1013	theorem	The fluctuations decide: back-reaction on \texorpdfstring{$(	statement	thm:oneloop1013		yes
+v3-2	07_mass_vacuum	1129	thm:oneloop1013	theorem	The fluctuations decide: back-reaction on \texorpdfstring{$(	statement	thm:oneloop1013		yes
+v1-14	07_mass_vacuum	1130	thm:oneloop1013	theorem	The fluctuations decide: back-reaction on \texorpdfstring{$(	statement	thm:oneloop1013		yes
+v2-10	07_mass_vacuum	1151	prop:LR	proposition	7.5.5 The full kernel space}	statement	prop:LR		yes
+v2-4	07_mass_vacuum	1180	thm:fullsecond	theorem	7.5.5 The full kernel space}	statement	thm:fullsecond		yes
+v2-8	07_mass_vacuum	1180	thm:fullsecond	theorem	7.5.5 The full kernel space}	statement	thm:fullsecond		yes
+v2-9	07_mass_vacuum	1181	thm:fullsecond	theorem	7.5.5 The full kernel space}	statement	thm:fullsecond		yes
+a14-2	07_mass_vacuum	1182	thm:fullsecond	theorem	7.5.5 The full kernel space}	statement	thm:fullsecond		no
+a14-6	07_mass_vacuum	1182	thm:fullsecond	theorem	7.5.5 The full kernel space}	statement	thm:fullsecond		no
+v3-3	07_mass_vacuum	1292	prop:randomstart	proposition	7.5.5 The full kernel space}	statement	prop:randomstart		yes
+v3-7	07_mass_vacuum	1292	prop:randomstart	proposition	7.5.5 The full kernel space}	statement	prop:randomstart		yes
+a8-2	07_mass_vacuum	1385	prop:EW	proposition	7.35 The electroweak stage and the fermion masses}	statement	prop:EW		yes
+a8-3	07_mass_vacuum	1385	prop:EW	proposition	7.35 The electroweak stage and the fermion masses}	statement	prop:EW		yes
+a8-4	07_mass_vacuum	1385	prop:EW	proposition	7.35 The electroweak stage and the fermion masses}	statement	prop:EW		yes
+a8-5	07_mass_vacuum	1385	prop:EW	proposition	7.35 The electroweak stage and the fermion masses}	statement	prop:EW		yes
+a8-7	07_mass_vacuum	1429	prop:rankfive	proposition	7.37 What the vacuum does not supply}	statement	prop:rankfive		yes
+d2-24	07_mass_vacuum	1529	thm:axion	theorem	7.40 Goldstone bosons}	statement	thm:axion		yes
+a11-2	07_mass_vacuum	1529	thm:axion	theorem	7.40 Goldstone bosons}	statement	thm:axion		yes
+a11-3	07_mass_vacuum	1529	thm:axion	theorem	7.40 Goldstone bosons}	statement	thm:axion		yes
+a8-8	07_mass_vacuum	1563	prop:bidoublet	proposition	7.40 Goldstone bosons}	statement	prop:bidoublet		yes
+a8-6	07_mass_vacuum	1582	thm:mA	theorem	7.40 Goldstone bosons}	statement	thm:mA		yes
+a6-5	07_mass_vacuum	1598	thm:mA	theorem	7.40 Goldstone bosons}	statement	thm:mA		yes
+a6-2	07_mass_vacuum	1653	thm:vacCP	theorem	Particles and antiparticles}	statement	thm:vacCP		yes
+z4-3	07_mass_vacuum	1690	thm:Bcounts	theorem	7.47 Baryon number in the potential}	statement	thm:Bcounts		yes
+a6-4	07_mass_vacuum	1690	thm:Bcounts	theorem	7.47 Baryon number in the potential}	statement	thm:Bcounts		yes
+a6-5	07_mass_vacuum	1690	thm:Bcounts	theorem	7.47 Baryon number in the potential}	statement	thm:Bcounts		yes
+a8-9	07_mass_vacuum	1691	thm:Bcounts	theorem	7.47 Baryon number in the potential}	statement	thm:Bcounts		yes
+a7-1	08_gauge_photon	72	prop:config	proposition	Configuration space}	statement	prop:config		yes
+a7-2	08_gauge_photon	169	thm:holonomy	theorem	8.4 The induced connection over-generates}	statement	thm:holonomy		yes
+a7-2	08_gauge_photon	173	thm:holonomy	theorem	8.4 The induced connection over-generates}	statement	thm:holonomy		yes
+a7-2	08_gauge_photon	193	prop:chiralpreserved	proposition	8.4 The induced connection over-generates}	statement	prop:chiralpreserved		yes
+p1-12	08_gauge_photon	332	none		8.2 The compact families at the third rung}	prose		Thus $\rho(\tfrac12e_ie_j)=E_{ij}-E_{ji}$ on $V_+$, with a sign $-1$ on $V_-$, and the lift $M\mapsto\sum_{i<j}M_{ij}\tf	yes
+p1-1	08_gauge_photon	360	p1:prop:n2	proposition	8.2.1 The second rung, restated}	statement	p1:prop:n2		yes
+p1-4	08_gauge_photon	360	p1:prop:n2	proposition	8.2.1 The second rung, restated}	statement	p1:prop:n2		yes
+p1-7	08_gauge_photon	360	p1:prop:n2	proposition	8.2.1 The second rung, restated}	statement	p1:prop:n2		yes
+p1-5	08_gauge_photon	363	p1:prop:n2	proposition	8.2.1 The second rung, restated}	statement	p1:prop:n2		yes
+p1-6	08_gauge_photon	364	p1:prop:n2	proposition	8.2.1 The second rung, restated}	statement	p1:prop:n2		yes
+p1-4	08_gauge_photon	365	p1:prop:n2	proposition	8.2.1 The second rung, restated}	statement	p1:prop:n2		yes
+p1-5	08_gauge_photon	365	p1:prop:n2	proposition	8.2.1 The second rung, restated}	statement	p1:prop:n2		yes
+p1-8	08_gauge_photon	378	p1:lem:census	lemma	8.2.2 Four-generator involutions at the third rung}	statement	p1:lem:census		yes
+p1-9	08_gauge_photon	382	p1:lem:census	lemma	8.2.2 Four-generator involutions at the third rung}	statement	p1:lem:census		yes
+p1-10	08_gauge_photon	384	p1:lem:census	lemma	8.2.2 Four-generator involutions at the third rung}	statement	p1:lem:census		yes
+p1-13	08_gauge_photon	402	p1:lem:transpose	lemma	8.2.2 Four-generator involutions at the third rung}	statement	p1:lem:transpose		yes
+p1-15	08_gauge_photon	418	p1:lem:colour	lemma	8.2.2 Four-generator involutions at the third rung}	statement	p1:lem:colour		yes
+p1-12	08_gauge_photon	422	p1:lem:colour	lemma	8.2.2 Four-generator involutions at the third rung}	statement	p1:lem:colour		yes
+p1-14	08_gauge_photon	447	p1:thm:classify	theorem	8.2.2 Four-generator involutions at the third rung}	statement	p1:thm:classify		yes
+p1-11	08_gauge_photon	450	p1:thm:classify	theorem	8.2.2 Four-generator involutions at the third rung}	statement	p1:thm:classify		yes
+p1-42	08_gauge_photon	451	p1:thm:classify	theorem	8.2.2 Four-generator involutions at the third rung}	statement	p1:thm:classify		yes
+p1-16	08_gauge_photon	452	p1:thm:classify	theorem	8.2.2 Four-generator involutions at the third rung}	statement	p1:thm:classify		yes
+p1-19	08_gauge_photon	474	p1:prop:spheres	proposition	8.2.2 Four-generator involutions at the third rung}	statement	p1:prop:spheres		yes
+p1-32	08_gauge_photon	474	p1:prop:spheres	proposition	8.2.2 Four-generator involutions at the third rung}	statement	p1:prop:spheres		yes
+p1-47	08_gauge_photon	477	p1:prop:spheres	proposition	8.2.2 Four-generator involutions at the third rung}	statement	p1:prop:spheres		yes
+p1-19	08_gauge_photon	484	p1:prop:spheres	proposition	8.2.2 Four-generator involutions at the third rung}	statement	p1:prop:spheres		yes
+p1-32	08_gauge_photon	486	p1:prop:spheres	proposition	8.2.2 Four-generator involutions at the third rung}	statement	p1:prop:spheres		yes
+p1-47	08_gauge_photon	488	p1:prop:spheres	proposition	8.2.2 Four-generator involutions at the third rung}	statement	p1:prop:spheres		yes
+p1-20	08_gauge_photon	500	p1:prop:duality	proposition	8.2.2 Four-generator involutions at the third rung}	statement	p1:prop:duality		yes
+p1-46	08_gauge_photon	500	p1:prop:duality	proposition	8.2.2 Four-generator involutions at the third rung}	statement	p1:prop:duality		yes
+p1-21	08_gauge_photon	526	p1:thm:vacuum	theorem	8.2.3 The vacuum \texorpdfstring{$\Pi_A$}{Pi\_A}}	statement	p1:thm:vacuum		yes
+p1-23	08_gauge_photon	528	p1:thm:vacuum	theorem	8.2.3 The vacuum \texorpdfstring{$\Pi_A$}{Pi\_A}}	statement	p1:thm:vacuum		yes
+p1-35	08_gauge_photon	530	p1:thm:vacuum	theorem	8.2.3 The vacuum \texorpdfstring{$\Pi_A$}{Pi\_A}}	statement	p1:thm:vacuum		yes
+p1-22	08_gauge_photon	533	p1:thm:vacuum	theorem	8.2.3 The vacuum \texorpdfstring{$\Pi_A$}{Pi\_A}}	statement	p1:thm:vacuum		yes
+p1-24	08_gauge_photon	553	p1:thm:tangent	theorem	8.2.3 The vacuum \texorpdfstring{$\Pi_A$}{Pi\_A}}	statement	p1:thm:tangent		yes
+p1-25	08_gauge_photon	555	p1:thm:tangent	theorem	8.2.3 The vacuum \texorpdfstring{$\Pi_A$}{Pi\_A}}	statement	p1:thm:tangent		yes
+p1-24	08_gauge_photon	561	p1:thm:tangent	theorem	8.2.3 The vacuum \texorpdfstring{$\Pi_A$}{Pi\_A}}	statement	p1:thm:tangent		yes
+p1-25	08_gauge_photon	561	p1:thm:tangent	theorem	8.2.3 The vacuum \texorpdfstring{$\Pi_A$}{Pi\_A}}	statement	p1:thm:tangent		yes
+p1-26	08_gauge_photon	561	p1:thm:tangent	theorem	8.2.3 The vacuum \texorpdfstring{$\Pi_A$}{Pi\_A}}	statement	p1:thm:tangent		yes
+p1-37	08_gauge_photon	570	p1:thm:tangent	theorem	8.2.3 The vacuum \texorpdfstring{$\Pi_A$}{Pi\_A}}	statement	p1:thm:tangent		yes
+p1-26	08_gauge_photon	571	p1:thm:tangent	theorem	8.2.3 The vacuum \texorpdfstring{$\Pi_A$}{Pi\_A}}	statement	p1:thm:tangent		yes
+p1-27	08_gauge_photon	578	p1:prop:block	proposition	8.2.3 The vacuum \texorpdfstring{$\Pi_A$}{Pi\_A}}	statement	p1:prop:block		yes
+p1-18	08_gauge_photon	581	p1:prop:block	proposition	8.2.3 The vacuum \texorpdfstring{$\Pi_A$}{Pi\_A}}	statement	p1:prop:block		yes
+p1-27	08_gauge_photon	581	p1:prop:block	proposition	8.2.3 The vacuum \texorpdfstring{$\Pi_A$}{Pi\_A}}	statement	p1:prop:block		yes
+p1-27	08_gauge_photon	582	p1:prop:block	proposition	8.2.3 The vacuum \texorpdfstring{$\Pi_A$}{Pi\_A}}	statement	p1:prop:block		yes
+p1-28	08_gauge_photon	585	p1:prop:block	proposition	8.2.3 The vacuum \texorpdfstring{$\Pi_A$}{Pi\_A}}	statement	p1:prop:block		yes
+p1-27	08_gauge_photon	593	p1:prop:block	proposition	8.2.3 The vacuum \texorpdfstring{$\Pi_A$}{Pi\_A}}	statement	p1:prop:block		yes
+p1-29	08_gauge_photon	616	p1:lem:vector	lemma	8.2.4 Kinetic term, current and transport on \texorpdfstring{$F_3$	statement	p1:lem:vector		yes
+p1-30	08_gauge_photon	616	p1:lem:vector	lemma	8.2.4 Kinetic term, current and transport on \texorpdfstring{$F_3$	statement	p1:lem:vector		yes
+p1-31	08_gauge_photon	641	p1:thm:kinetic	theorem	8.2.4 Kinetic term, current and transport on \texorpdfstring{$F_3$	statement	p1:thm:kinetic		yes
+p1-32	08_gauge_photon	641	p1:thm:kinetic	theorem	8.2.4 Kinetic term, current and transport on \texorpdfstring{$F_3$	statement	p1:thm:kinetic		yes
+p1-31	08_gauge_photon	645	p1:thm:kinetic	theorem	8.2.4 Kinetic term, current and transport on \texorpdfstring{$F_3$	statement	p1:thm:kinetic		yes
+p1-35	08_gauge_photon	654	p1:thm:curved	theorem	8.2.4 Kinetic term, current and transport on \texorpdfstring{$F_3$	statement	p1:thm:curved		yes
+p1-33	08_gauge_photon	657	p1:thm:curved	theorem	8.2.4 Kinetic term, current and transport on \texorpdfstring{$F_3$	statement	p1:thm:curved		yes
+p1-34	08_gauge_photon	672	p1:prop:K	proposition	8.2.4 Kinetic term, current and transport on \texorpdfstring{$F_3$	statement	p1:prop:K		yes
+p1-42	08_gauge_photon	672	p1:prop:K	proposition	8.2.4 Kinetic term, current and transport on \texorpdfstring{$F_3$	statement	p1:prop:K		yes
+p1-36	08_gauge_photon	707	p1:thm:fixed	theorem	8.2.5 Fixed sets and the colour condition}	statement	p1:thm:fixed		yes
+p1-39	08_gauge_photon	707	p1:thm:fixed	theorem	8.2.5 Fixed sets and the colour condition}	statement	p1:thm:fixed		yes
+p1-37	08_gauge_photon	714	p1:thm:fixed	theorem	8.2.5 Fixed sets and the colour condition}	statement	p1:thm:fixed		yes
+p1-36	08_gauge_photon	716	p1:thm:fixed	theorem	8.2.5 Fixed sets and the colour condition}	statement	p1:thm:fixed		yes
+p1-38	08_gauge_photon	716	p1:thm:fixed	theorem	8.2.5 Fixed sets and the colour condition}	statement	p1:thm:fixed		yes
+p1-39	08_gauge_photon	716	p1:thm:fixed	theorem	8.2.5 Fixed sets and the colour condition}	statement	p1:thm:fixed		yes
+p1-38	08_gauge_photon	716	p1:thm:fixed	theorem	8.2.5 Fixed sets and the colour condition}	statement	p1:thm:fixed		yes
+p1-39	08_gauge_photon	725	p1:prop:strata	proposition	8.2.5 Fixed sets and the colour condition}	statement	p1:prop:strata		yes
+p1-40	08_gauge_photon	725	p1:prop:strata	proposition	8.2.5 Fixed sets and the colour condition}	statement	p1:prop:strata		yes
+p1-40	08_gauge_photon	731	p1:prop:strata	proposition	8.2.5 Fixed sets and the colour condition}	statement	p1:prop:strata		yes
+p1-41	08_gauge_photon	742	p1:cor:critical	corollary	8.2.5 Fixed sets and the colour condition}	statement	p1:cor:critical		yes
+p1-38	08_gauge_photon	746	p1:cor:critical	corollary	8.2.5 Fixed sets and the colour condition}	statement	p1:cor:critical		yes
+p1-41	08_gauge_photon	747	p1:cor:critical	corollary	8.2.5 Fixed sets and the colour condition}	statement	p1:cor:critical		yes
+p1-43	08_gauge_photon	753	p1:rem:n4	remark	8.2.5 Fixed sets and the colour condition}	statement	p1:rem:n4		yes
+p1-44	08_gauge_photon	756	p1:rem:n4	remark	8.2.5 Fixed sets and the colour condition}	statement	p1:rem:n4		yes
+p1-45	08_gauge_photon	757	p1:rem:n4	remark	8.2.5 Fixed sets and the colour condition}	statement	p1:rem:n4		yes
+p1-1	08_gauge_photon	790	none		8.2.6 The answer}	prose	p1:sec:answer	\ \midrule \cref{p1:prop:n2}: second-rung data, $K_2$-orbit $=S^4=\widetilde{\mathrm{Gr}}_4(\R^5)$, $Q$-fixed $S^2$, con	yes
+p1-7	08_gauge_photon	790	none		8.2.6 The answer}	prose	p1:sec:answer	\ \midrule \cref{p1:prop:n2}: second-rung data, $K_2$-orbit $=S^4=\widetilde{\mathrm{Gr}}_4(\R^5)$, $Q$-fixed $S^2$, con	yes
+p1-8	08_gauge_photon	791	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:lem:census}: four-blade census, even-grade rule, $\mathrm{vol}_+=-\mathcal Z$ & fixed & p1-8 to p1-10\\ \cref	yes
+p1-10	08_gauge_photon	791	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:lem:census}: four-blade census, even-grade rule, $\mathrm{vol}_+=-\mathcal Z$ & fixed & p1-8 to p1-10\\ \cref	yes
+p1-13	08_gauge_photon	792	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:lem:transpose}: $\mathrm{vol}_P^{\!\top}=\mathrm{vol}_{\theta P}$, recovery of $P$ & fixed & p1-13\\ \cref{p1	yes
+p1-15	08_gauge_photon	793	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:lem:colour}: $\su3_C$ irreducible on $V_-$ & fixed & p1-15\\ \cref{p1:thm:classify}: three $K	yes
+p1-11	08_gauge_photon	794	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:thm:classify}: three $K$-orbits, stabilisers, spectra, colour test & fixed; $n=3$ row of \cref{prop:towermatt	yes
+p1-12	08_gauge_photon	794	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:thm:classify}: three $K$-orbits, stabilisers, spectra, colour test & fixed; $n=3$ row of \cref{prop:towermatt	yes
+p1-14	08_gauge_photon	794	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:thm:classify}: three $K$-orbits, stabilisers, spectra, colour test & fixed; $n=3$ row of \cref{prop:towermatt	yes
+p1-16	08_gauge_photon	794	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:thm:classify}: three $K$-orbits, stabilisers, spectra, colour test & fixed; $n=3$ row of \cref{prop:towermatt	yes
+p1-42	08_gauge_photon	794	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:thm:classify}: three $K$-orbits, stabilisers, spectra, colour test & fixed; $n=3$ row of \cref{prop:towermatt	yes
+p1-19	08_gauge_photon	795	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:prop:spheres}: Clifford spheres, embedded second-rung family & fixed & p1-19, p1-32, p1-47\\ \cref{p1:prop:du	yes
+p1-32	08_gauge_photon	795	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:prop:spheres}: Clifford spheres, embedded second-rung family & fixed & p1-19, p1-32, p1-47\\ \cref{p1:prop:du	yes
+p1-47	08_gauge_photon	795	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:prop:spheres}: Clifford spheres, embedded second-rung family & fixed & p1-19, p1-32, p1-47\\ \cref{p1:prop:du	yes
+p1-20	08_gauge_photon	796	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:prop:duality}: duality $P\mapsto P^\perp$, invariance of mass matrices & fixed & p1-20, p1-46\\ \cref{p1:thm:	yes
+p1-46	08_gauge_photon	796	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:prop:duality}: duality $P\mapsto P^\perp$, invariance of mass matrices & fixed & p1-20, p1-46\\ \cref{p1:thm:	yes
+p1-21	08_gauge_photon	797	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:thm:vacuum}: $\Pi_A$, $\Pi_W$ neutral, $\mathfrak h_{\rm PS}$- and $\mathfrak h_{\rm SM}$-fixed, not rigid; l	yes
+p1-23	08_gauge_photon	797	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:thm:vacuum}: $\Pi_A$, $\Pi_W$ neutral, $\mathfrak h_{\rm PS}$- and $\mathfrak h_{\rm SM}$-fixed, not rigid; l	yes
+p1-35	08_gauge_photon	797	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:thm:vacuum}: $\Pi_A$, $\Pi_W$ neutral, $\mathfrak h_{\rm PS}$- and $\mathfrak h_{\rm SM}$-fixed, not rigid; l	yes
+p1-24	08_gauge_photon	798	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:thm:tangent}: fluctuations, four doublets $(\mathbf1,\mathbf2)_{1/2}$, charges & fixed & p1-24 to p1-26\\ \cr	yes
+p1-26	08_gauge_photon	798	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:thm:tangent}: fluctuations, four doublets $(\mathbf1,\mathbf2)_{1/2}$, charges & fixed & p1-24 to p1-26\\ \cr	yes
+p1-17	08_gauge_photon	799	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:prop:block}: $\Pi_AP_*=P_L$, $q_A=J$ on the block, $P_*TP_*=0$, anomaly & fixed; (iv) restated (\cref{prop:PS	yes
+p1-18	08_gauge_photon	799	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:prop:block}: $\Pi_AP_*=P_L$, $q_A=J$ on the block, $P_*TP_*=0$, anomaly & fixed; (iv) restated (\cref{prop:PS	yes
+p1-27	08_gauge_photon	799	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:prop:block}: $\Pi_AP_*=P_L$, $q_A=J$ on the block, $P_*TP_*=0$, anomaly & fixed; (iv) restated (\cref{prop:PS	yes
+p1-28	08_gauge_photon	799	none		8.2.6 The answer}	prose	p1:sec:answer	\ \cref{p1:prop:block}: $\Pi_AP_*=P_L$, $q_A=J$ on the block, $P_*TP_*=0$, anomaly & fixed; (iv) restated (\cref{prop:PS	yes
+p1-29	08_gauge_photon	800	none		8.2.6 The answer}	prose		\ \cref{p1:lem:vector}: vector model, kinetic term, current, $V_{\mathfrak h}$ & fixed & p1-29, p1-30\\ \cref{p1:thm:kin	yes
+p1-30	08_gauge_photon	800	none		8.2.6 The answer}	prose		\ \cref{p1:lem:vector}: vector model, kinetic term, current, $V_{\mathfrak h}$ & fixed & p1-29, p1-30\\ \cref{p1:thm:kin	yes
+p1-31	08_gauge_photon	801	none		8.2.6 The answer}	prose		\ \cref{p1:thm:kinetic}: $\mathcal L_\Pi$ and $j_\Pi$ at $\Pi_A$ and on spheres & fixed & p1-31, p1-32\\ \cref{p1:thm:cu	yes
+p1-32	08_gauge_photon	801	none		8.2.6 The answer}	prose		\ \cref{p1:thm:kinetic}: $\mathcal L_\Pi$ and $j_\Pi$ at $\Pi_A$ and on spheres & fixed & p1-31, p1-32\\ \cref{p1:thm:cu	yes
+p1-33	08_gauge_photon	802	none		8.2.6 The answer}	prose		\ \cref{p1:thm:curved}: parallel vacua, compact adapted connection & fixed & p1-33, p1-35\\ \cref{p1:prop:K}: $K$-inv	yes
+p1-35	08_gauge_photon	802	none		8.2.6 The answer}	prose		\ \cref{p1:thm:curved}: parallel vacua, compact adapted connection & fixed & p1-33, p1-35\\ \cref{p1:prop:K}: $K$-invari	yes
+p1-34	08_gauge_photon	803	none		8.2.6 The answer}	prose		\ \cref{p1:prop:K}: $K$-invariant couplings constant; zero sets & fixed; selection by $K$-invariant couplings obstructed	yes
+p1-42	08_gauge_photon	803	none		8.2.6 The answer}	prose		\ \cref{p1:prop:K}: $K$-invariant couplings constant; zero sets & fixed; selection by $K$-invariant couplings obstructed	yes
+p1-36	08_gauge_photon	804	none		8.2.6 The answer}	prose		\ \cref{p1:thm:fixed}, \cref{p1:prop:strata}: fixed sets, unbroken algebras & fixed & p1-36 to p1-40\\ \cref{p1:cor:crit	yes
+p1-40	08_gauge_photon	804	none		8.2.6 The answer}	prose		\ \cref{p1:thm:fixed}, \cref{p1:prop:strata}: fixed sets, unbroken algebras & fixed & p1-36 to p1-40\\ \cref{p1:cor:crit	yes
+p1-38	08_gauge_photon	805	none		8.2.6 The answer}	prose		\ \cref{p1:cor:critical}: critical points and Hessians & fixed; criticality principle inherited & p1-38, p1-41\\ \cref{p	yes
+p1-41	08_gauge_photon	805	none		8.2.6 The answer}	prose		\ \cref{p1:cor:critical}: critical points and Hessians & fixed; criticality principle inherited & p1-38, p1-41\\ \cref{p	yes
+p1-43	08_gauge_photon	806	none		8.2.6 The answer}	prose		\ \cref{p1:rem:n4}: fourth rung & fixed; $n=4$ row of \cref{prop:towermatter} restated & p1-43 to p1-45\\ family reading	yes
+p1-45	08_gauge_photon	806	none		8.2.6 The answer}	prose		\ \cref{p1:rem:n4}: fourth rung & fixed; $n=4$ row of \cref{prop:towermatter} restated & p1-43 to p1-45\\ family reading	yes
+p2-1	08_gauge_photon	831	none		8.3 Alignment by a gauged subalgebra}	prose	p2:sec:main	On $\mathfrak k$ the invariant form here is $\langle X,Y\rangle=-\Tr(XY)/128$, in which the unit-rate rotations $\tfrac1	yes
+p2-2	08_gauge_photon	843	p2:prop:mass	proposition	8.3 Alignment by a gauged subalgebra}	statement	p2:prop:mass		yes
+p2-3	08_gauge_photon	843	p2:prop:mass	proposition	8.3 Alignment by a gauged subalgebra}	statement	p2:prop:mass		yes
+p2-4	08_gauge_photon	844	p2:prop:mass	proposition	8.3 Alignment by a gauged subalgebra}	statement	p2:prop:mass		yes
+p2-13	08_gauge_photon	844	p2:prop:mass	proposition	8.3 Alignment by a gauged subalgebra}	statement	p2:prop:mass		yes
+p2-6	08_gauge_photon	855	p2:prop:allk	proposition	8.3 Alignment by a gauged subalgebra}	statement	p2:prop:allk		yes
+p2-16	08_gauge_photon	865	p2:prop:zero	proposition	8.3 Alignment by a gauged subalgebra}	statement	p2:prop:zero		yes
+p2-14	08_gauge_photon	867	p2:prop:zero	proposition	8.3 Alignment by a gauged subalgebra}	statement	p2:prop:zero		yes
+p2-15	08_gauge_photon	867	p2:prop:zero	proposition	8.3 Alignment by a gauged subalgebra}	statement	p2:prop:zero		yes
+p2-18	08_gauge_photon	867	p2:prop:zero	proposition	8.3 Alignment by a gauged subalgebra}	statement	p2:prop:zero		yes
+p2-17	08_gauge_photon	876	p2:prop:metastable	proposition	8.3 Alignment by a gauged subalgebra}	statement	p2:prop:metastable		yes
+p2-20	08_gauge_photon	876	p2:prop:metastable	proposition	8.3 Alignment by a gauged subalgebra}	statement	p2:prop:metastable		yes
+p2-5	08_gauge_photon	886	p2:rem:sign	remark	8.3 Alignment by a gauged subalgebra}	statement	p2:rem:sign		yes
+p2-8	08_gauge_photon	898	p2:rem:n2	remark	8.3 Alignment by a gauged subalgebra}	statement	p2:rem:n2		yes
+p2-10	08_gauge_photon	898	p2:rem:n2	remark	8.3 Alignment by a gauged subalgebra}	statement	p2:rem:n2		yes
+p3-1	08_gauge_photon	969	p3:prop:charges	proposition	8.4.1 Two charges on the matter}	statement	p3:prop:charges		yes
+p3-2	08_gauge_photon	971	p3:prop:charges	proposition	8.4.1 Two charges on the matter}	statement	p3:prop:charges		yes
+p3-3	08_gauge_photon	974	p3:prop:charges	proposition	8.4.1 Two charges on the matter}	statement	p3:prop:charges		yes
+p3-2	08_gauge_photon	993	p3:prop:charges	proposition	8.4.1 Two charges on the matter}	statement	p3:prop:charges		yes
+p3-2	08_gauge_photon	1002	p3:prop:charges	proposition	8.4.1 Two charges on the matter}	statement	p3:tab:charges		yes
+p3-3	08_gauge_photon	1003	p3:prop:charges	proposition	8.4.1 Two charges on the matter}	statement	p3:tab:charges		yes
+p3-4	08_gauge_photon	1013	p3:cor:notem	corollary	8.4.1 Two charges on the matter}	statement	p3:cor:notem		yes
+p1-28	08_gauge_photon	1018	p3:cor:notem	corollary	8.4.1 Two charges on the matter}	statement	p3:cor:notem		yes
+p3-5	08_gauge_photon	1018	p3:cor:notem	corollary	8.4.1 Two charges on the matter}	statement	p3:cor:notem		yes
+p3-5	08_gauge_photon	1023	p3:cor:notem	corollary	8.4.1 Two charges on the matter}	statement	p3:cor:notem		yes
+z2-2	08_gauge_photon	1037	p3:rem:anomaly	remark	8.4.1 Two charges on the matter}	statement	p3:rem:anomaly		yes
+p3-4	08_gauge_photon	1076	none		8.4.2 The counts against the normal \texorpdfstring{$U(1)$}{U(1)},	prose	p3:sec:counts	\ \bottomrule \end{tabular} \caption{The counts against the normal $U(1)$ at the third rung (p3-4, p3-5). In row (iii), 	yes
+p3-5	08_gauge_photon	1076	none		8.4.2 The counts against the normal \texorpdfstring{$U(1)$}{U(1)},	prose	p3:sec:counts	\ \bottomrule \end{tabular} \caption{The counts against the normal $U(1)$ at the third rung (p3-4, p3-5). In row (iii), 	yes
+p3-4	08_gauge_photon	1077	none		8.4.2 The counts against the normal \texorpdfstring{$U(1)$}{U(1)},	prose	p3:sec:counts	In row (iii), $E_2,E_3,E_7,E_{13}$ square to $+\id$, as the time generator $\gamma^0=E_1$ does, and the colour generator	yes
+p3-6	08_gauge_photon	1105	p3:prop:jointfixed	proposition	8.4.3 Identification at the aligned vacua}	statement	p3:prop:jointfixed		yes
+p3-6	08_gauge_photon	1112	p3:prop:jointfixed	proposition	8.4.3 Identification at the aligned vacua}	statement	p3:prop:jointfixed		yes
+p3-7	08_gauge_photon	1121	p3:prop:torus	proposition	8.4.3 Identification at the aligned vacua}	statement	p3:prop:torus		yes
+p3-8	08_gauge_photon	1139	p3:thm:photon	theorem	8.4.3 Identification at the aligned vacua}	statement	p3:thm:photon		yes
+p3-8	08_gauge_photon	1142	p3:thm:photon	theorem	8.4.3 Identification at the aligned vacua}	statement	p3:thm:photon		yes
+p3-4	08_gauge_photon	1144	p3:thm:photon	theorem	8.4.3 Identification at the aligned vacua}	statement	p3:thm:photon		yes
+p3-9	08_gauge_photon	1152	p3:thm:photon	theorem	8.4.3 Identification at the aligned vacua}	statement	p3:thm:photon		yes
+z2-6	08_gauge_photon	1154	p3:thm:photon	theorem	8.4.3 Identification at the aligned vacua}	statement	p3:thm:photon		yes
+p3-8	08_gauge_photon	1162	p3:thm:photon	theorem	8.4.3 Identification at the aligned vacua}	statement	p3:thm:photon		yes
+p3-4	08_gauge_photon	1163	p3:thm:photon	theorem	8.4.3 Identification at the aligned vacua}	statement	p3:thm:photon		yes
+p3-9	08_gauge_photon	1169	p3:thm:photon	theorem	8.4.3 Identification at the aligned vacua}	statement			yes
+p3-10	08_gauge_photon	1202	p3:lem:plucker	lemma	8.4.4 The residual choice}	statement	p3:lem:plucker		yes
+p3-12	08_gauge_photon	1222	p3:prop:overlaps	proposition	8.4.4 The residual choice}	statement	p3:prop:overlaps		yes
+p3-12	08_gauge_photon	1224	p3:prop:overlaps	proposition	8.4.4 The residual choice}	statement	p3:prop:overlaps		yes
+p3-13	08_gauge_photon	1224	p3:prop:overlaps	proposition	8.4.4 The residual choice}	statement	p3:prop:overlaps		yes
+p3-11	08_gauge_photon	1225	p3:prop:overlaps	proposition	8.4.4 The residual choice}	statement	p3:prop:overlaps		yes
+p3-11	08_gauge_photon	1245	p3:prop:overlaps	proposition	8.4.4 The residual choice}	statement	p3:prop:overlaps		yes
+p3-12	08_gauge_photon	1245	p3:prop:overlaps	proposition	8.4.4 The residual choice}	statement	p3:prop:overlaps		yes
+p3-13	08_gauge_photon	1254	p3:prop:overlaps	proposition	8.4.4 The residual choice}	statement	p3:tab:overlaps		yes
+p3-11	08_gauge_photon	1255	p3:prop:overlaps	proposition	8.4.4 The residual choice}	statement	p3:tab:overlaps		yes
+p3-14	08_gauge_photon	1271	p3:lem:comass	lemma	8.4.4 The residual choice}	statement	p3:lem:comass		yes
+p3-16	08_gauge_photon	1291	p3:prop:klein	proposition	8.4.4 The residual choice}	statement	p3:prop:klein		yes
+p3-16	08_gauge_photon	1293	p3:prop:klein	proposition	8.4.4 The residual choice}	statement	p3:prop:klein		yes
+p3-17	08_gauge_photon	1296	p3:prop:klein	proposition	8.4.4 The residual choice}	statement	p3:prop:klein		yes
+p3-18	08_gauge_photon	1319	p3:prop:normaliser	proposition	8.4.4 The residual choice}	statement	p3:prop:normaliser		yes
+p3-18	08_gauge_photon	1322	p3:prop:normaliser	proposition	8.4.4 The residual choice}	statement	p3:prop:normaliser		yes
+p3-18	08_gauge_photon	1325	p3:prop:normaliser	proposition	8.4.4 The residual choice}	statement	p3:prop:normaliser		yes
+p3-18	08_gauge_photon	1335	p3:prop:normaliser	proposition	8.4.4 The residual choice}	statement	p3:prop:normaliser		yes
+p3-19	08_gauge_photon	1363	p3:prop:invariants	proposition	8.4.5 Robustness}	statement	p3:prop:invariants		yes
+p3-20	08_gauge_photon	1372	p3:cor:matter	corollary	8.4.5 Robustness}	statement	p3:cor:matter		yes
+p3-20	08_gauge_photon	1378	p3:cor:matter	corollary	8.4.5 Robustness}	statement	p3:cor:matter		yes
+p3-21	08_gauge_photon	1396	p3:prop:hessian	proposition	8.4.5 Robustness}	statement	p3:prop:hessian		yes
+z2-3	08_gauge_photon	1401	p3:prop:hessian	proposition	8.4.5 Robustness}	statement	p3:prop:hessian		yes
+p3-21	08_gauge_photon	1411	p3:prop:hessian	proposition	8.4.5 Robustness}	statement	p3:prop:hessian		yes
+p3-22	08_gauge_photon	1457	p3:thm:selection	theorem	8.4.6 The complete selection}	statement	p3:thm:selection		yes
+z2-5	08_gauge_photon	1475	p3:prop:neutral	proposition	8.4.6 The complete selection}	statement	p3:prop:neutral		yes
+p3-15	08_gauge_photon	1501	p3:prop:restated	proposition	8.4.6 The complete selection}	statement	p3:prop:restated		yes
+p3-15	08_gauge_photon	1505	p3:prop:restated	proposition	8.4.6 The complete selection}	statement	p3:prop:restated		yes
+p3-15	08_gauge_photon	1544	none		8.4.7 The answer}	prose	p3:sec:answer	\ \midrule \cref{p3:def:plep}, \cref{p3:prop:restated}: $P_{\rm lep}$, $P_1=\Pi_A$, the table of \cref{prop:alignment} &	yes
+p3-1	08_gauge_photon	1545	none		8.4.7 The answer}	prose	p3:sec:answer	\ \cref{p3:prop:charges}: $\hat Q_A=\tfrac12\mathcal U$, $q_AP_*=JP_*$, charge table, Weyl block & fixed; $q_AP_*=JP_*$ 	yes
+p3-3	08_gauge_photon	1545	none		8.4.7 The answer}	prose	p3:sec:answer	\ \cref{p3:prop:charges}: $\hat Q_A=\tfrac12\mathcal U$, $q_AP_*=JP_*$, charge table, Weyl block & fixed; $q_AP_*=JP_*$ 	yes
+p3-4	08_gauge_photon	1546	none		8.4.7 The answer}	prose		\ \cref{p3:cor:notem}: $Q_A$ is $\tfrac12F$ on the block, not the electric charge, anomalous; $\uu1_{\rm em}$ anomaly fr	yes
+p3-5	08_gauge_photon	1546	none		8.4.7 The answer}	prose		\ \cref{p3:cor:notem}: $Q_A$ is $\tfrac12F$ on the block, not the electric charge, anomalous; $\uu1_{\rm em}$ anomaly fr	yes
+z2-1	08_gauge_photon	1546	none		8.4.7 The answer}	prose		\ \cref{p3:cor:notem}: $Q_A$ is $\tfrac12F$ on the block, not the electric charge, anomalous; $\uu1_{\rm em}$ anomaly fr	yes
+z2-2	08_gauge_photon	1547	none		8.4.7 The answer}	prose		\ \cref{p3:rem:anomaly}: the normal connection must be excluded, cancelled (for instance in the larger spectator block, 	yes
+p3-4	08_gauge_photon	1548	none		8.4.7 The answer}	prose		\ \cref{p3:tab:counts}: the four counts and the dichotomy & restated (i); fixed (ii), (iv); constructed and interpretive	yes
+p3-5	08_gauge_photon	1548	none		8.4.7 The answer}	prose		\ \cref{p3:tab:counts}: the four counts and the dichotomy & restated (i); fixed (ii), (iv); constructed and interpretive	yes
+p3-6	08_gauge_photon	1549	none		8.4.7 The answer}	prose		\ \cref{p3:prop:jointfixed}: joint fixed points of $Q_A$ and $B_{\rm em}$ & fixed & p3-6\\ \cref{p3:prop:torus}: torus w	yes
+p3-7	08_gauge_photon	1550	none		8.4.7 The answer}	prose		\ \cref{p3:prop:torus}: torus weights of the fluctuations & fixed & p3-7\\ \cref{p3:thm:photon}: the photon	yes
+p3-4	08_gauge_photon	1551	none		8.4.7 The answer}	prose		\ \cref{p3:thm:photon}: the photon candidate is $\uu1_{\rm em}$ (charge identification); common charge unit; $Q_A$ field	yes
+p3-8	08_gauge_photon	1551	none		8.4.7 The answer}	prose		\ \cref{p3:thm:photon}: the photon candidate is $\uu1_{\rm em}$ (charge identification); common charge unit; $Q_A$ field	yes
+p3-9	08_gauge_photon	1551	none		8.4.7 The answer}	prose		\ \cref{p3:thm:photon}: the photon candidate is $\uu1_{\rm em}$ (charge identification); common charge unit; $Q_A$ field	yes
+z2-6	08_gauge_photon	1551	none		8.4.7 The answer}	prose		\ \cref{p3:thm:photon}: the photon candidate is $\uu1_{\rm em}$ (charge identification); common charge unit; $Q_A$ field	yes
+p3-10	08_gauge_photon	1552	none		8.4.7 The answer}	prose		\ \cref{p3:lem:plucker}, \cref{p3:prop:overlaps}: overlaps as Plücker functions, values, commutant of $P_*$ & fixed & p3	yes
+p3-13	08_gauge_photon	1552	none		8.4.7 The answer}	prose		\ \cref{p3:lem:plucker}, \cref{p3:prop:overlaps}: overlaps as Plücker functions, values, commutant of $P_*$ & fixed & p3	yes
+p3-12	08_gauge_photon	1553	none		8.4.7 The answer}	prose		\ \cref{p3:lem:comass}, \cref{p3:cor:extremes}: comass inequality, extremes of the separating overlaps & fixed & p3-12, 	yes
+p3-14	08_gauge_photon	1553	none		8.4.7 The answer}	prose		\ \cref{p3:lem:comass}, \cref{p3:cor:extremes}: comass inequality, extremes of the separating overlaps & fixed & p3-12, 	yes
+p3-16	08_gauge_photon	1554	none		8.4.7 The answer}	prose		\ \cref{p3:prop:klein}: Klein group, $\mathsf E$ trivial on the matter half & fixed & p3-16, p3-17\\ \cref{p3:prop:norma	yes
+p3-17	08_gauge_photon	1554	none		8.4.7 The answer}	prose		\ \cref{p3:prop:klein}: Klein group, $\mathsf E$ trivial on the matter half & fixed & p3-16, p3-17\\ \cref{p3:prop:norma	yes
+p3-18	08_gauge_photon	1555	none		8.4.7 The answer}	prose		\ \cref{p3:prop:normaliser}: normalisers of $\mathfrak h_{\rm SM}$, $\mathfrak h_{\rm PS}$; $g_{AW}$ & fixed & p3-18\\ \	yes
+p3-19	08_gauge_photon	1557	none		8.4.7 The answer}	prose		\ \cref{p3:prop:invariants}, \cref{p3:cor:matter}: invariant tangent vectors, matter couplings & fixed; invariance of in	yes
+p3-20	08_gauge_photon	1557	none		8.4.7 The answer}	prose		\ \cref{p3:prop:invariants}, \cref{p3:cor:matter}: invariant tangent vectors, matter couplings & fixed; invariance of in	yes
+p3-21	08_gauge_photon	1558	none		8.4.7 The answer}	prose		\ \cref{p3:prop:hessian}: Hessians and stability conditions; $\Pi_{-W}$ not a minimum at $\xi_1=\xi_2=0<\xi_3$; boundary	yes
+z2-3	08_gauge_photon	1558	none		8.4.7 The answer}	prose		\ \cref{p3:prop:hessian}: Hessians and stability conditions; $\Pi_{-W}$ not a minimum at $\xi_1=\xi_2=0<\xi_3$; boundary	yes
+z2-4	08_gauge_photon	1558	none		8.4.7 The answer}	prose		\ \cref{p3:prop:hessian}: Hessians and stability conditions; $\Pi_{-W}$ not a minimum at $\xi_1=\xi_2=0<\xi_3$; boundary	yes
+p3-22	08_gauge_photon	1559	none		8.4.7 The answer}	prose		\ \cref{p3:thm:selection}: selection of $\{\Pi_A,\Pi_{-W}\}$, and of $\Pi_A$ with (H5) & fixed under (H1), (H2), (H4), (	yes
+z2-5	08_gauge_photon	1560	none		8.4.7 The answer}	prose		\ \cref{p3:prop:neutral}: the potential opposes the electroweak deformation & fixed; electroweak mechanism missing & z2-	yes
+g3-7	08_gauge_photon	1609	thm:photonmass	theorem	Two currents}	statement	thm:photonmass		yes
+a7-3	08_gauge_photon	1697	thm:S4	theorem	8.5.3 A Lorentz-invariant charged vacuum at the second rung}	statement	thm:S4		yes
+a7-4	08_gauge_photon	1735	thm:towercurved	theorem	8.5.3 A Lorentz-invariant charged vacuum at the second rung}	statement	thm:towercurved		yes
+a7-5	08_gauge_photon	1759	prop:towermatter	proposition	8.5.3 A Lorentz-invariant charged vacuum at the second rung}	statement	prop:towermatter		yes
+d7-1d	09_b_field	702	d7:prop:exist	proposition	9.3.1 Which fields can act between manifolds}	statement	d7:prop:exist		yes
+d7-1a	09_b_field	707	d7:prop:exist	proposition	9.3.1 Which fields can act between manifolds}	statement	d7:prop:exist		yes
+d7-1d	09_b_field	707	d7:prop:exist	proposition	9.3.1 Which fields can act between manifolds}	statement	d7:prop:exist		yes
+d7-2a	09_b_field	733	d7:prop:rotor	proposition	9.3.2 The closure admits an inter-manifold field}	statement	d7:prop:rotor		yes
+d7-2b	09_b_field	740	d7:prop:rotor	proposition	9.3.2 The closure admits an inter-manifold field}	statement	d7:prop:rotor		yes
+d7-3a	09_b_field	788	d7:thm:schr	theorem	"9.3.3 The frame flow is a Schr\""odinger flow}"	statement	d7:thm:schr		yes
+d7-3b	09_b_field	788	d7:thm:schr	theorem	"9.3.3 The frame flow is a Schr\""odinger flow}"	statement	d7:thm:schr		yes
+d7-3d	09_b_field	788	d7:thm:schr	theorem	"9.3.3 The frame flow is a Schr\""odinger flow}"	statement	d7:thm:schr		yes
+d7-3e	09_b_field	788	d7:thm:schr	theorem	"9.3.3 The frame flow is a Schr\""odinger flow}"	statement	d7:thm:schr		yes
+x7-3d	09_b_field	788	d7:thm:schr	theorem	"9.3.3 The frame flow is a Schr\""odinger flow}"	statement	d7:thm:schr		yes
+d7-3c	09_b_field	788	d7:thm:schr	theorem	"9.3.3 The frame flow is a Schr\""odinger flow}"	statement	d7:thm:schr		yes
+d7-3f	09_b_field	790	d7:thm:schr	theorem	"9.3.3 The frame flow is a Schr\""odinger flow}"	statement			yes
+d7-4a	09_b_field	816	d7:prop:boost	proposition	9.3.4 Copy boosts: metric connections, not gauge fields}	statement	d7:prop:boost		yes
+d7-4b	09_b_field	816	d7:prop:boost	proposition	9.3.4 Copy boosts: metric connections, not gauge fields}	statement	d7:prop:boost		yes
+d7-4c	09_b_field	816	d7:prop:boost	proposition	9.3.4 Copy boosts: metric connections, not gauge fields}	statement	d7:prop:boost		yes
+d7-5a	09_b_field	849	d7:thm:three	theorem	9.3.5 Three manifolds: a time-odd invariant}	statement	d7:thm:three		yes
+d7-5b	09_b_field	849	d7:thm:three	theorem	9.3.5 Three manifolds: a time-odd invariant}	statement	d7:thm:three		yes
+d7-5c	09_b_field	850	d7:thm:three	theorem	9.3.5 Three manifolds: a time-odd invariant}	statement	d7:thm:three		yes
+d7-5d	09_b_field	852	d7:thm:three	theorem	9.3.5 Three manifolds: a time-odd invariant}	statement	d7:thm:three		yes
+d7-5e	09_b_field	852	d7:thm:three	theorem	9.3.5 Three manifolds: a time-odd invariant}	statement	d7:thm:three		yes
+d7-5f	09_b_field	853	d7:thm:three	theorem	9.3.5 Three manifolds: a time-odd invariant}	statement	d7:thm:three		yes
+d7-6a	09_b_field	891	d7:prop:isospin	proposition	9.3.6 Isospin one, not one-half}	statement	d7:prop:isospin		yes
+d7-6c	09_b_field	891	d7:prop:isospin	proposition	9.3.6 Isospin one, not one-half}	statement	d7:prop:isospin		yes
+d7-7a	09_b_field	919	d7:prop:so4unequal	proposition	9.3.6 Isospin one, not one-half}	statement	d7:prop:so4unequal		yes
+d7-7b	09_b_field	919	d7:prop:so4unequal	proposition	9.3.6 Isospin one, not one-half}	statement	d7:prop:so4unequal		yes
+d7-6d	09_b_field	947	d7:rem:verdict	remark	9.3.7 Assessment}	statement	d7:rem:verdict		yes
+d7-8	09_b_field	949	d7:rem:verdict	remark	9.3.7 Assessment}	statement	d7:rem:verdict		yes
+d7-1a	09_b_field	964	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+d7-1d	09_b_field	964	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+d7-1b	09_b_field	965	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+d7-1c	09_b_field	965	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+d7-2a	09_b_field	966	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+d7-2b	09_b_field	966	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+d7-3a	09_b_field	967	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+d7-3b	09_b_field	967	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+d7-3d	09_b_field	967	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+d7-3e	09_b_field	967	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+d7-3c	09_b_field	968	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+d7-3f	09_b_field	969	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+d7-4a	09_b_field	970	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+d7-4b	09_b_field	970	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+d7-5a	09_b_field	971	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+d7-5f	09_b_field	971	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+d7-6a	09_b_field	972	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+d7-6d	09_b_field	972	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+d7-7a	09_b_field	973	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+d7-7b	09_b_field	973	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+d7-8	09_b_field	974	d7:rem:verdict	remark	9.3.7 Assessment}	statement			yes
+e4-1a	09_b_field	1016	none		9.4 \texorpdfstring{The $b$-field up the ladder}{The b-field up	prose	e4:sec:main	The first basis vector of the realisation is the Fock vacuum $|0\rangle$ (e4-1a).	yes
+e4-1b	09_b_field	1064	e4:thm:fock	theorem	9.4.1 Quanta between constituents: transfer, not creation}	statement	e4:thm:fock		yes
+e4-3a	09_b_field	1064	e4:thm:fock	theorem	9.4.1 Quanta between constituents: transfer, not creation}	statement	e4:thm:fock		yes
+e4-1e	09_b_field	1065	e4:thm:fock	theorem	9.4.1 Quanta between constituents: transfer, not creation}	statement			yes
+e4-1c	09_b_field	1066	e4:thm:fock	theorem	9.4.1 Quanta between constituents: transfer, not creation}	statement			yes
+e4-1d	09_b_field	1066	e4:thm:fock	theorem	9.4.1 Quanta between constituents: transfer, not creation}	statement			yes
+e4-1f	09_b_field	1066	e4:thm:fock	theorem	9.4.1 Quanta between constituents: transfer, not creation}	statement			yes
+e4-2a	09_b_field	1143	e4:thm:cycles	theorem	9.4.2 \texorpdfstring{Time-odd invariants on $n$ constituents}{Tim	statement	e4:thm:cycles		yes
+e4-2b	09_b_field	1144	e4:thm:cycles	theorem	9.4.2 \texorpdfstring{Time-odd invariants on $n$ constituents}{Tim	statement	e4:thm:cycles		yes
+e4-2c	09_b_field	1144	e4:thm:cycles	theorem	9.4.2 \texorpdfstring{Time-odd invariants on $n$ constituents}{Tim	statement	e4:thm:cycles		yes
+e4-2d	09_b_field	1146	e4:thm:cycles	theorem	9.4.2 \texorpdfstring{Time-odd invariants on $n$ constituents}{Tim	statement	e4:thm:cycles		yes
+e4-2f	09_b_field	1158	e4:rem:graphs	remark	9.4.2 \texorpdfstring{Time-odd invariants on $n$ constituents}{Tim	statement	e4:rem:graphs		yes
+e4-2e	09_b_field	1181	e4:prop:jarlskog	proposition	9.4.2 \texorpdfstring{Time-odd invariants on $n$ constituents}{Tim	statement	e4:prop:jarlskog		yes
+d7-6d	09_b_field	1193	none		9.4.3 Copy isospin at four constituents}	prose	e4:sec:isospin	On two and three constituents the copy isospin is integral (\cref{d7:prop:isospin}), and \cref{d7:rem:verdict}(d) notes 	yes
+e4-3c	09_b_field	1227	e4:thm:so4	theorem	9.4.3 Copy isospin at four constituents}	statement	e4:thm:so4		yes
+e4-3a	09_b_field	1243	e4:thm:so4	theorem	9.4.3 Copy isospin at four constituents}	statement	e4:tab:so4		yes
+e4-3b	09_b_field	1243	e4:thm:so4	theorem	9.4.3 Copy isospin at four constituents}	statement	e4:tab:so4		yes
+e4-3a	09_b_field	1244	e4:thm:so4	theorem	9.4.3 Copy isospin at four constituents}	statement	e4:tab:so4		yes
+e4-3c	09_b_field	1245	e4:thm:so4	theorem	9.4.3 Copy isospin at four constituents}	statement	e4:tab:so4		yes
+e4-3d	09_b_field	1247	e4:thm:so4	theorem	9.4.3 Copy isospin at four constituents}	statement	e4:tab:so4		yes
+e4-3a	09_b_field	1262	e4:cor:nospinor	corollary	9.4.3 Copy isospin at four constituents}	statement	e4:cor:nospinor		yes
+e4-3e	09_b_field	1267	e4:cor:nospinor	corollary	9.4.3 Copy isospin at four constituents}	statement	e4:cor:nospinor		yes
+e4-4a	09_b_field	1291	e4:prop:rates	proposition	9.4.4 Rate patterns and the breaking of the copy symmetry}	statement	e4:prop:rates		yes
+e4-4b	09_b_field	1292	e4:prop:rates	proposition	9.4.4 Rate patterns and the breaking of the copy symmetry}	statement	e4:prop:rates		yes
+e4-5a	09_b_field	1334	e4:prop:rotor	proposition	9.4.5 A ladder of rates admits a non-abelian frame}	statement	e4:prop:rotor		yes
+a12-3	09_b_field	1340	e4:prop:rotor	proposition	9.4.5 A ladder of rates admits a non-abelian frame}	statement	e4:prop:rotor		yes
+e4-5a	09_b_field	1346	e4:prop:rotor	proposition	9.4.5 A ladder of rates admits a non-abelian frame}	statement	e4:prop:rotor		yes
+e4-5b	09_b_field	1347	e4:prop:rotor	proposition	9.4.5 A ladder of rates admits a non-abelian frame}	statement	e4:prop:rotor		yes
+e4-5c	09_b_field	1348	e4:prop:rotor	proposition	9.4.5 A ladder of rates admits a non-abelian frame}	statement	e4:prop:rotor		yes
+e4-5d	09_b_field	1348	e4:prop:rotor	proposition	9.4.5 A ladder of rates admits a non-abelian frame}	statement	e4:prop:rotor		yes
+e4-5e	09_b_field	1348	e4:prop:rotor	proposition	9.4.5 A ladder of rates admits a non-abelian frame}	statement	e4:prop:rotor		yes
+e4-1a	09_b_field	1427	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-1b	09_b_field	1427	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-1e	09_b_field	1428	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-1c	09_b_field	1429	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-1d	09_b_field	1429	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-1f	09_b_field	1430	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-1b	09_b_field	1431	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-1d	09_b_field	1431	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-3a	09_b_field	1431	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-2a	09_b_field	1432	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-2b	09_b_field	1433	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-2c	09_b_field	1433	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-2d	09_b_field	1434	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-2f	09_b_field	1435	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-2e	09_b_field	1436	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+z1-4a	09_b_field	1436	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-3a	09_b_field	1438	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-3b	09_b_field	1438	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-3c	09_b_field	1439	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-3d	09_b_field	1440	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-3a	09_b_field	1441	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-3e	09_b_field	1441	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-4a	09_b_field	1442	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-4b	09_b_field	1442	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-5a	09_b_field	1444	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-5b	09_b_field	1444	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-5c	09_b_field	1445	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-5d	09_b_field	1445	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-5e	09_b_field	1445	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-5b	09_b_field	1446	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e4-5c	09_b_field	1446	e4:rem:answer	remark	9.4.6 Answer: what the field between constituents can and cannot d	statement	e4:tab:ladder		yes
+e5-1a	09_b_field	1509	e5:prop:so6C	proposition	9.5.1 The closure symmetry and the invariants of a pair}	statement	e5:prop:so6C		yes
+e5-1b	09_b_field	1530	e5:prop:quad	proposition	9.5.1 The closure symmetry and the invariants of a pair}	statement	e5:prop:quad		yes
+z1-5b	09_b_field	1558	e5:thm:pair	theorem	9.5.1 The closure symmetry and the invariants of a pair}	statement	e5:thm:pair		yes
+e5-1e	09_b_field	1570	e5:thm:pair	theorem	9.5.1 The closure symmetry and the invariants of a pair}	statement	e5:thm:pair		yes
+e5-1c	09_b_field	1570	e5:thm:pair	theorem	9.5.1 The closure symmetry and the invariants of a pair}	statement			yes
+z1-5b	09_b_field	1570	e5:thm:pair	theorem	9.5.1 The closure symmetry and the invariants of a pair}	statement			yes
+e5-1d	09_b_field	1571	e5:thm:pair	theorem	9.5.1 The closure symmetry and the invariants of a pair}	statement			yes
+e5-2a	09_b_field	1608	e5:prop:nocommon	proposition	9.5.2 No common Lorentz algebra}	statement	e5:prop:nocommon		yes
+e5-2b	09_b_field	1609	e5:prop:nocommon	proposition	9.5.2 No common Lorentz algebra}	statement	e5:prop:nocommon		yes
+e5-2c	09_b_field	1609	e5:prop:nocommon	proposition	9.5.2 No common Lorentz algebra}	statement	e5:prop:nocommon		yes
+e5-3a	09_b_field	1625	e5:prop:noPS	proposition	9.5.3 Gauge algebras at two constituents and the binding root}	statement	e5:prop:noPS		yes
+e5-3e	09_b_field	1625	e5:prop:noPS	proposition	9.5.3 Gauge algebras at two constituents and the binding root}	statement	e5:prop:noPS		yes
+e5-3h	09_b_field	1625	e5:prop:noPS	proposition	9.5.3 Gauge algebras at two constituents and the binding root}	statement	e5:prop:noPS		yes
+e5-3i	09_b_field	1625	e5:prop:noPS	proposition	9.5.3 Gauge algebras at two constituents and the binding root}	statement	e5:prop:noPS		yes
+e5-3a	09_b_field	1669	e5:prop:spectator	proposition	9.5.3 Gauge algebras at two constituents and the binding root}	statement	e5:prop:spectator		yes
+e5-3d	09_b_field	1669	e5:prop:spectator	proposition	9.5.3 Gauge algebras at two constituents and the binding root}	statement	e5:prop:spectator		yes
+e5-3b	09_b_field	1669	e5:prop:spectator	proposition	9.5.3 Gauge algebras at two constituents and the binding root}	statement	e5:prop:spectator		yes
+e5-3c	09_b_field	1669	e5:prop:spectator	proposition	9.5.3 Gauge algebras at two constituents and the binding root}	statement	e5:prop:spectator		yes
+e5-3j	09_b_field	1670	e5:prop:spectator	proposition	9.5.3 Gauge algebras at two constituents and the binding root}	statement			yes
+e5-3e	09_b_field	1707	e5:prop:diagonal	proposition	9.5.3 Gauge algebras at two constituents and the binding root}	statement	e5:prop:diagonal		yes
+e5-3f	09_b_field	1707	e5:prop:diagonal	proposition	9.5.3 Gauge algebras at two constituents and the binding root}	statement	e5:prop:diagonal		yes
+e5-3g	09_b_field	1708	e5:prop:diagonal	proposition	9.5.3 Gauge algebras at two constituents and the binding root}	statement	e5:prop:diagonal		yes
+e5-3h	09_b_field	1730	e5:prop:mixed	proposition	9.5.3 Gauge algebras at two constituents and the binding root}	statement	e5:prop:mixed		yes
+e5-3i	09_b_field	1735	e5:prop:mixed	proposition	9.5.3 Gauge algebras at two constituents and the binding root}	statement	e5:prop:mixed		yes
+e5-4a	09_b_field	1779	e5:thm:inertia	theorem	9.5.4 Inertia freedom at two constituents}	statement	e5:thm:inertia		yes
+e5-4b	09_b_field	1779	e5:thm:inertia	theorem	9.5.4 Inertia freedom at two constituents}	statement	e5:thm:inertia		yes
+e5-5a	09_b_field	1814	e5:prop:rotorlaw	proposition	9.5.5 Two constituents and one rotor}	statement	e5:prop:rotorlaw		yes
+e5-5f	09_b_field	1839	e5:prop:Bgeom	proposition	9.5.5 Two constituents and one rotor}	statement	e5:prop:Bgeom		yes
+e5-5b	09_b_field	1886	e5:thm:stab	theorem	9.5.5 Two constituents and one rotor}	statement			yes
+e5-5e	09_b_field	1886	e5:thm:stab	theorem	9.5.5 Two constituents and one rotor}	statement			yes
+e5-5i	09_b_field	1895	e5:thm:stab	theorem	9.5.5 Two constituents and one rotor}	statement			yes
+e5-5g	09_b_field	1916	e5:prop:exchange	proposition	9.5.5 Two constituents and one rotor}	statement	e5:prop:exchange		yes
+e5-5j	09_b_field	1916	e5:prop:exchange	proposition	9.5.5 Two constituents and one rotor}	statement	e5:prop:exchange		yes
+a12-1	09_b_field	1927	e5:prop:carry	proposition	9.5.5 Two constituents and one rotor}	statement	e5:prop:carry		yes
+e5-5h	09_b_field	1950	e5:prop:carry	proposition	9.5.5 Two constituents and one rotor}	statement	e5:prop:carry		yes
+e5-6a	09_b_field	1982	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:sec:ladder	The $n=3$ column restates \crefrange{thm:so9C}{thm:inertia3} and \cref{sec:spectatorcompact} and \cref{d6:thm:balance}(i	yes
+e5-1a	09_b_field	1993	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \midrule \cref{e5:prop:so6C}: $\Cent(G_2)=\so{6,\C}$, paired rotations and boosts, $R-iS$, compact part $\so6$ & resta	yes
+e5-1b	09_b_field	1994	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:prop:quad}: quadratic invariants $q_{\rm tot}$; $q_1,q_2$; $q_1,q_2,z_1\cdot z_2$ & inherited (invariant theo	yes
+e5-1e	09_b_field	1995	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:thm:pair}(i): $M_{\rm pair}$ through the Gram entries; diagonal against per-constituent invariance & fixed (p	yes
+z1-5b	09_b_field	1996	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:thm:pair}(ii): stabiliser of $M_{\rm pair}$ is $\lG^\Delta\oplus\R C_v$, dimension $7$ & fixed (exact rationa	yes
+e5-1c	09_b_field	1996	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:thm:pair}(ii): stabiliser of $M_{\rm pair}$ is $\lG^\Delta\oplus\R C_v$, dimension $7$ & fixed (exact rationa	yes
+e5-1d	09_b_field	1997	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:thm:pair}(iii),(iv): $\so{6,\C}$ does not preserve $M_{\rm pair}$; range $[\half|c|,\infty)$ on each orbit & 	yes
+e5-2a	09_b_field	1998	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:prop:nocommon}: no common Lorentz algebra; $\lG^{(2)}$; $16(\half,\half)$; integer spin under $\lG^\Delta$ & 	yes
+e5-2c	09_b_field	1998	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:prop:nocommon}: no common Lorentz algebra; $\lG^{(2)}$; $16(\half,\half)$; integer spin under $\lG^\Delta$ & 	yes
+e5-3a	09_b_field	1999	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:prop:noPS}: no Pati--Salam algebra at $n=2$ & obstructed (dimension count) & e5-3a, 3e, 3h, 3i\\ \cref{e5:pro	yes
+e5-3a	09_b_field	2000	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:prop:spectator}: binding-compatible $\su2$; kinetic condition; integer isospin, vector-like, anomaly free & f	yes
+e5-3d	09_b_field	2000	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:prop:spectator}: binding-compatible $\su2$; kinetic condition; integer isospin, vector-like, anomaly free & f	yes
+e5-3e	09_b_field	2001	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:prop:diagonal}: $\R C_v$; no canonical kinetic kernel; content, vector-like & fixed ((i) restated, \cref{d7:p	yes
+e5-3g	09_b_field	2001	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:prop:diagonal}: $\R C_v$; no canonical kinetic kernel; content, vector-like & fixed ((i) restated, \cref{d7:p	yes
+e5-3h	09_b_field	2002	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:prop:mixed}: mixed rung, nothing survives $G_2$; covariant rotors $G^{(2)},J_1$ & fixed (restated: \cref{prop	yes
+e5-3i	09_b_field	2003	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ binding actions: $\lG^{(2)}$ and $\so{2,\C}$ survive & restated (\cref{d5:prop:so6C}(iii), \cref{d5:tab:actions}) & e5	yes
+e5-4a	09_b_field	2004	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:thm:inertia}: inertia freedom at $n=2$; $(2,0)$ at $n=1,2,3$ & fixed (rows 1, 3, 4 restated, \cref{d6:sec:pai	yes
+e5-4b	09_b_field	2004	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:thm:inertia}: inertia freedom at $n=2$; $(2,0)$ at $n=1,2,3$ & fixed (rows 1, 3, 4 restated, \cref{d6:sec:pai	yes
+e5-5a	09_b_field	2005	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:prop:rotorlaw}: rotor law with pair inertias & fixed ((i) restated, \cref{thm:inertiareq}(ii)) & e5-5a\\ \cre	yes
+e5-5f	09_b_field	2006	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:prop:Bgeom}: codimension two, connected, one orbit, parts & fixed ((i) restated, \cref{d6:thm:balance}(iii)) 	yes
+e5-5b	09_b_field	2007	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:thm:stab}: neutral surface, stable rate, secular frames, $h(0)\neq0$ needed, libration drift & fixed ((i), (i	yes
+e5-5e	09_b_field	2007	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:thm:stab}: neutral surface, stable rate, secular frames, $h(0)\neq0$ needed, libration drift & fixed ((i), (i	yes
+e5-5g	09_b_field	2008	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:prop:exchange}: exchange, $\det\sigma=-1$, balanced iff $w$ exchange-odd & fixed & e5-5g, 5j\\ \cref{e5:prop:	yes
+e5-5h	09_b_field	2009	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:prop:carry}: Casimirs, pendulum, half turn, rates, ladder at $n=2$ & (i)--(iii) restated (\cref{sec:restclosu	yes
+e5-6a	09_b_field	2010	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:ladder	\ \cref{e5:tab:ladder}: the ladder $n=1,2,3$ & fixed; $n=3$ mostly restated (\cref{sec:closurethree}) & e5-6a, 6b, 2a, 4	yes
+e5-6a	09_b_field	2019	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:claims	The new entries of \cref{e5:tab:ladder} at $n=1$ and $n=3$ are fixed (e5-6a). At $n=1$, $\Cent(\lint)\cap\so{3	yes
+e5-6b	09_b_field	2023	none		9.5.6 The ladder: one, two and three constituents}	prose	e5:tab:claims	At every rung the binding-compatible parts are $\so{3n-3}$, the paired rotations of constituents $2,\dots,n$, and $\so n	yes
+e6-1a	09_b_field	2128	e6:prop:Tform	proposition	9.6.1 \texorpdfstring{$T$ as a form and as an operator}{T as a for	statement	e6:prop:Tform		yes
+e6-1c	09_b_field	2128	e6:prop:Tform	proposition	9.6.1 \texorpdfstring{$T$ as a form and as an operator}{T as a for	statement	e6:prop:Tform		yes
+e6-2a	09_b_field	2164	e6:prop:dirac	proposition	9.6.2 The temporal rotations on the Dirac data}	statement	e6:prop:dirac		yes
+e6-2a	09_b_field	2170	e6:prop:dirac	proposition	9.6.2 The temporal rotations on the Dirac data}	statement	e6:prop:dirac		yes
+e6-2b	09_b_field	2170	e6:prop:dirac	proposition	9.6.2 The temporal rotations on the Dirac data}	statement	e6:prop:dirac		yes
+e6-2c	09_b_field	2173	e6:prop:dirac	proposition	9.6.2 The temporal rotations on the Dirac data}	statement	e6:prop:dirac		yes
+e6-2c	09_b_field	2173	e6:prop:dirac	proposition	9.6.2 The temporal rotations on the Dirac data}	statement	e6:prop:dirac		yes
+e6-2d	09_b_field	2201	e6:prop:twosu2	proposition	9.6.2 The temporal rotations on the Dirac data}	statement	e6:prop:twosu2		yes
+e6-2d	09_b_field	2205	e6:prop:twosu2	proposition	9.6.2 The temporal rotations on the Dirac data}	statement	e6:prop:twosu2		yes
+e6-3a	09_b_field	2242	e6:prop:binding	proposition	9.6.3 A temporal \texorpdfstring{$b$}{b}-field and the binding roo	statement	e6:prop:binding		yes
+e6-3e	09_b_field	2242	e6:prop:binding	proposition	9.6.3 A temporal \texorpdfstring{$b$}{b}-field and the binding roo	statement	e6:prop:binding		yes
+e6-4c	09_b_field	2279	e6:prop:polar	proposition	9.6.4 \texorpdfstring{$c$}{c} on the spatial triple: the polar for	statement	e6:prop:polar		yes
+e6-4a	09_b_field	2283	e6:prop:polar	proposition	9.6.4 \texorpdfstring{$c$}{c} on the spatial triple: the polar for	statement	e6:prop:polar		yes
+e6-4e	09_b_field	2283	e6:prop:polar	proposition	9.6.4 \texorpdfstring{$c$}{c} on the spatial triple: the polar for	statement	e6:prop:polar		yes
+e6-4f	09_b_field	2290	e6:rem:csym	remark	9.6.4 \texorpdfstring{$c$}{c} on the spatial triple: the polar for	statement	e6:rem:csym		yes
+e6-4f	09_b_field	2291	e6:rem:csym	remark	9.6.4 \texorpdfstring{$c$}{c} on the spatial triple: the polar for	statement	e6:rem:csym		yes
+e6-5a	09_b_field	2344	e6:prop:clock	proposition	9.6.5 The six-momentum read by a clock}	statement	e6:prop:clock		yes
+e6-5b	09_b_field	2344	e6:prop:clock	proposition	9.6.5 The six-momentum read by a clock}	statement	e6:prop:clock		yes
+e6-5c	09_b_field	2346	e6:prop:clock	proposition	9.6.5 The six-momentum read by a clock}	statement	e6:prop:clock		yes
+e6-6a	09_b_field	2385	e6:prop:copyrot	proposition	9.6.6 Between constituents}	statement	e6:prop:copyrot		yes
+e6-6c	09_b_field	2385	e6:prop:copyrot	proposition	9.6.6 Between constituents}	statement	e6:prop:copyrot		yes
+e6-6e	09_b_field	2385	e6:prop:copyrot	proposition	9.6.6 Between constituents}	statement	e6:prop:copyrot		yes
+e6-6b	09_b_field	2421	e6:prop:transfer	proposition	9.6.6 Between constituents}	statement	e6:prop:transfer		yes
+e6-6d	09_b_field	2421	e6:prop:transfer	proposition	9.6.6 Between constituents}	statement	e6:prop:transfer		yes
+e6-6f	09_b_field	2421	e6:prop:transfer	proposition	9.6.6 Between constituents}	statement	e6:prop:transfer		yes
+e6-7a	09_b_field	2482	e6:thm:ladder	theorem	9.6.7 Up the ladder: the mass forms of a rung}	statement	e6:thm:ladder		yes
+e6-7e	09_b_field	2482	e6:thm:ladder	theorem	9.6.7 Up the ladder: the mass forms of a rung}	statement	e6:thm:ladder		yes
+a12-2	09_b_field	2509	e6:rem:compare	remark	9.6.8 The two assignments compared}	statement	e6:rem:compare		yes
+e6-0	09_b_field	2552	none		9.6.9 Answer}	prose	e6:sec:answer	\ \midrule conventions; the triples, $T$, $\omega_S$, Fock modes & restated (\cref{eq:realisation}, \eqref{eq:tower}, \c	yes
+e6-1a	09_b_field	2553	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:Tform}(i): $T$ and $\omega_S$ invariant forms under $\mathrm{Spin}(3,3)$ & restated (\cref{cor:fullmass}	yes
+e6-1b	09_b_field	2554	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:Tform}(ii), (iii): commutes with $\so3_+\oplus\so3_-$ only; commutant $M_4(\C)$, $32$ blades & fixed ($M	yes
+e6-1c	09_b_field	2555	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:Tform}(iv): $\Ad_T=\eta$; boosts conjugate $T$ to $e^{2sY}T$ & restated (\cref{en:parity}); fixed & e6-1	yes
+e6-2a	09_b_field	2556	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:dirac}(i): kinetic breaking $2Y(\hat n)\gamma^a$, weight $96|Y(\hat n)|^2$; $\so3_+\cap(\lint\oplus\R J)	yes
+e6-2b	09_b_field	2557	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:dirac}(ii): clock rotation of $H(0)$; transport to the clock $\hat n$ & fixed (transport restated, \cref	yes
+e6-2c	09_b_field	2558	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:dirac}(iii), (iv): rest flow kept; isospin $\tfrac12$; $\mathsf{CP}$ half turn; octant duality & fixed; 	yes
+e6-2d	09_b_field	2559	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:twosu2}: $\so3_+$ and $\su2_{\rm PG}$ two diagonals of $\so4$, meeting in $\R J$ & fixed ((v) restated, 	yes
+e6-3a	09_b_field	2560	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:binding}(i), (ii): half $\lG$, half $\mathfrak p_G$; $G\to G_{e^{-\theta R}}$; rates kept; not removable	yes
+e6-3b	09_b_field	2560	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:binding}(i), (ii): half $\lG$, half $\mathfrak p_G$; $G\to G_{e^{-\theta R}}$; rates kept; not removable	yes
+e6-3c	09_b_field	2561	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:binding}(iii), (iv): lines $\kappa$, $s\pm\omega/2$; Jordan blocks & fixed & e6-3c, e6-3d\\ \cref{e6:pro	yes
+e6-3d	09_b_field	2561	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:binding}(iii), (iv): lines $\kappa$, $s\pm\omega/2$; Jordan blocks & fixed & e6-3c, e6-3d\\ \cref{e6:pro	yes
+e6-3e	09_b_field	2562	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:binding}(v): paired half conserves $N$, counter half changes it by $\pm2$ & fixed & e6-3e\\ \cref{e6:pro	yes
+e6-4a	09_b_field	2563	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:polar}: $C=cR$; twisted diagonal; orbit $O(3)$; $CC^{\!\top}$ invariant; $q_C$ & fixed & e6-4a to e6-4e\	yes
+e6-4e	09_b_field	2563	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:polar}: $C=cR$; twisted diagonal; orbit $O(3)$; $CC^{\!\top}$ invariant; $q_C$ & fixed & e6-4a to e6-4e\	yes
+e6-4d	09_b_field	2564	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:rem:csym}: ``$c^2$ on $(-,-,-)$, $b$ on $(+,+,+)$'' & (a), (b) fixed; reading interpretive & e6-4d, e6-4f\\ \	yes
+e6-4f	09_b_field	2564	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:rem:csym}: ``$c^2$ on $(-,-,-)$, $b$ on $(+,+,+)$'' & (a), (b) fixed; reading interpretive & e6-4d, e6-4f\\ \	yes
+e6-5a	09_b_field	2565	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:clock}: $m_4$ oscillates at fixed $\mu$; constant iff on the axis & fixed; the reading interpretive & e6	yes
+e6-5c	09_b_field	2565	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:clock}: $m_4$ oscillates at fixed $\mu$; constant iff on the axis & fixed; the reading interpretive & e6	yes
+e6-6a	09_b_field	2566	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:copyrot}: $C_\pm$, $e^{2\pi C_\pm}=-\id$; pairs of quanta; tearing between frames & fixed ((i) restated,	yes
+e6-6c	09_b_field	2566	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:copyrot}: $C_\pm$, $e^{2\pi C_\pm}=-\id$; pairs of quanta; tearing between frames & fixed ((i) restated,	yes
+e6-6e	09_b_field	2566	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:copyrot}: $C_\pm$, $e^{2\pi C_\pm}=-\id$; pairs of quanta; tearing between frames & fixed ((i) restated,	yes
+e6-6b	09_b_field	2567	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:transfer}: graded mass transfer at fixed $M$; ungraded obstruction & fixed & e6-6b, e6-6d, e6-6f\\ \cref	yes
+e6-6d	09_b_field	2567	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:transfer}: graded mass transfer at fixed $M$; ungraded obstruction & fixed & e6-6b, e6-6d, e6-6f\\ \cref	yes
+e6-6f	09_b_field	2567	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:prop:transfer}: graded mass transfer at fixed $M$; ungraded obstruction & fixed & e6-6b, e6-6d, e6-6f\\ \cref	yes
+e6-7a	09_b_field	2569	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:thm:ladder}(i), (ii): invariant forms $\operatorname{span}\{T_n,S_n\}$; period four & fixed (Chevalley's patt	yes
+e6-7b	09_b_field	2569	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:thm:ladder}(i), (ii): invariant forms $\operatorname{span}\{T_n,S_n\}$; period four & fixed (Chevalley's patt	yes
+e6-7a	09_b_field	2570	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:thm:ladder}(iii)--(v): Klein factors; temporal and diagonal counts & fixed & e6-7a, e6-7c to e6-7e\\ \cref{e6	yes
+e6-7c	09_b_field	2570	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:thm:ladder}(iii)--(v): Klein factors; temporal and diagonal counts & fixed & e6-7a, e6-7c to e6-7e\\ \cref{e6	yes
+e6-7e	09_b_field	2570	none		9.6.9 Answer}	prose	e6:sec:answer	\ \cref{e6:thm:ladder}(iii)--(v): Klein factors; temporal and diagonal counts & fixed & e6-7a, e6-7c to e6-7e\\ \cref{e6	yes
+e6-2a	09_b_field	2571	none		9.6.9 Answer}	prose		\ \cref{e6:rem:compare}: relation to RE; Yang--Mills $\su2$; clock as adjoint Higgs & (a), (b) fixed; (c) identity fixed	yes
+e3-1a	09_b_field	2598	none		9.7.1 The ladder table}	prose	e3:sec:table	\ $\Cl(3n,3n)$ & \multicolumn{5}{c}{$M_{8^n}(\R)$ at every rung} & e3-1a ($n\le4$)\\ Fock modes & $3$ & $6$	yes
+e3-1c	09_b_field	2599	none		9.7.1 The ladder table}	prose	e3:sec:table	\ Fock modes & $3$ & $6$ & $9$ & $12$ & $15$ & e3-1c\\ spectator centraliser $\so{3n-1,	yes
+e3-6a	09_b_field	2600	none		9.7.1 The ladder table}	prose	e3:sec:table	\ spectator centraliser $\so{3n-1,3n-3}$ & $1$ & $28$ & $91$ & $190$ & $325$ & \cref{thm:centraliser}; e3-6a\\ commutant	yes
+e3-6a	09_b_field	2601	none		9.7.1 The ladder table}	prose	e3:sec:table	\ commutant of diagonal $\lint$, $\so n\oplus\so{2n}$ & $1$ & $7$ & $18$ & $34$ & $55$ & \cref{thm:algebra}; e3-6a\\ com	yes
+e3-6a	09_b_field	2602	none		9.7.1 The ladder table}	prose	e3:sec:table	\ commutant of diagonal $\lG$, $\so{n,\C}$ & $0$ & $2$ & $6$ & $12$ & $20$ & \cref{prop:commutantsn}; e3-6a\\ its compac	yes
+e3-6a	09_b_field	2603	none		9.7.1 The ladder table}	prose	e3:sec:table	\ its compact part, $\so n$ & $0$ & $1$ & $3$ & $6$ & $10$ & e3-6a\\ rotor algebra $\uu n$ (in $\so{6	yes
+e3-6a	09_b_field	2604	none		9.7.1 The ladder table}	prose	e3:sec:table	\ rotor algebra $\uu n$ (in $\so{6n}$) & $1$ & $4$ & $9$ & $16$ & $25$ & \cref{prop:commutantsn}; e3-6a\\ copy algebra, 	yes
+e3-4a	09_b_field	2605	none		9.7.1 The ladder table}	prose	e3:sec:table	\ copy algebra, commutant of diagonal $\so{3,3}$ & $0$ & $1$ & $3$ & $6$ & $10$ & e3-4a\\ $C_{\rm cop}+C_{\rm diag}$ & $	yes
+e3-4c	09_b_field	2606	none		9.7.1 The ladder table}	prose	e3:sec:table	\ $C_{\rm cop}+C_{\rm diag}$ & $\tfrac{15}4$ & $9$ & $\tfrac{63}4$ & $24$ & $\tfrac{135}4$ & e3-4c\\ graded rest mass & 	yes
+e3-2a	09_b_field	2607	none		9.7.1 The ladder table}	prose	e3:sec:table	\ graded rest mass & $m$ & $\sqrt2\,m$ & $\sqrt3\,m$ & $2m$ & $\sqrt5\,m$ & e3-2a\\ ungraded rest energies $|m(n-2j)	yes
+e3-2b	09_b_field	2608	none		9.7.1 The ladder table}	prose	e3:sec:table	\ ungraded rest energies $|m(n-2j)|$ & $m$ & $0,2m$ & $m,3m$ & $0,2m,4m$ & $m,3m,5m$ & e3-2b\\ $2\pi$ rotation, diagonal	yes
+e3-3a	09_b_field	2609	none		9.7.1 The ladder table}	prose	e3:sec:table	\ $2\pi$ rotation, diagonal $\lint$ & $-\id$ & $+\id$ & $-\id$ & $+\id$ & $-\id$ & e3-3a\\ $2\pi$ rotation, diagonal $\l	yes
+e3-3b	09_b_field	2610	none		9.7.1 The ladder table}	prose	e3:sec:table	\ $2\pi$ rotation, diagonal $\lG$ & $+\id$ & $+\id$ & $+\id$ & $+\id$ & $+\id$ & e3-3b\\ copy-invariant four-vector & ye	yes
+e3-6b	09_b_field	2611	none		9.7.1 The ladder table}	prose	e3:sec:table	\ copy-invariant four-vector & yes & no & yes & no & yes & \cref{thm:copyparity}; e3-6b\\ selected imaginary unit (diago	yes
+e3-4d	09_b_field	2615	none		9.7.1 The ladder table}	prose	e3:sec:table	\ copy isospin & --- & integral & integral & $j_\pm\in\half\Z$ & --- & \cref{d7:prop:isospin}; e3-4d\\ projector $P_*$ &	yes
+e3-5d	09_b_field	2617	none		9.7.1 The ladder table}	prose	e3:sec:table	\ $\Lambda^n_\C$ of the Dirac module on $W_n$ & Dirac & $2(0,0){\oplus}(\half,\half)$ & Dirac & $(0,0)$ & $0$ & e3-5d\\ 	yes
+e3-5e	09_b_field	2618	none		9.7.1 The ladder table}	prose	e3:sec:table	\ Koszul-antisymmetric part of $S_n$ & $8$ & $32$ & $88$ & $192$ & $360$ & e3-5e\\ \bottomrule \end{tabular} \capti	yes
+e3-6a	09_b_field	2627	none		9.7.1 The ladder table}	prose	e3:tab:ladder	The Lie algebra rows are fixed (e3-6a, exact over $\Q$ at $n\le5$) and r	yes
+e3-6b	09_b_field	2629	none		9.7.1 The ladder table}	prose	e3:tab:ladder	The Lie algebra rows are fixed (e3-6a, exact over $\Q$ at $n\le5$) and restate \cref{thm:centraliser}, \cref{thm:algebra	yes
+e1-1a	09_b_field	2664	none		What changes up the ladder}	prose	e3:tab:ladder	\ \midrule $\Cl(3n,3n)=M_{8^n}(\R)$; step with multiplicity $8$; commuting copy unique up to conjugation & proved algebr	yes
+e3-1a	09_b_field	2664	none		What changes up the ladder}	prose	e3:tab:ladder	\ \midrule $\Cl(3n,3n)=M_{8^n}(\R)$; step with multiplicity $8$; commuting copy unique up to conjugation & proved algebr	yes
+y1-1a	09_b_field	2664	none		What changes up the ladder}	prose	e3:tab:ladder	\ \midrule $\Cl(3n,3n)=M_{8^n}(\R)$; step with multiplicity $8$; commuting copy unique up to conjugation & proved algebr	yes
+e1-2a	09_b_field	2665	none		What changes up the ladder}	prose	e3:tab:ladder	\ graded masses in quadrature, no simultaneous nonzero-mass graded Dirac constraints; ungraded spectra additive & proved	yes
+e3-2a	09_b_field	2665	none		What changes up the ladder}	prose	e3:tab:ladder	\ graded masses in quadrature, no simultaneous nonzero-mass graded Dirac constraints; ungraded spectra additive & proved	yes
+y1-2a	09_b_field	2665	none		What changes up the ladder}	prose	e3:tab:ladder	\ graded masses in quadrature, no simultaneous nonzero-mass graded Dirac constraints; ungraded spectra additive & proved	yes
+z1-1c	09_b_field	2665	none		What changes up the ladder}	prose	e3:tab:ladder	\ graded masses in quadrature, no simultaneous nonzero-mass graded Dirac constraints; ungraded spectra additive & proved	yes
+e1-3a	09_b_field	2666	none		What changes up the ladder}	prose		\ common complex structure only on $W_n$; selection by actions; none at even $n$ & proved algebra; obstruction & \cref{e	yes
+y1-3a	09_b_field	2666	none		What changes up the ladder}	prose		\ common complex structure only on $W_n$; selection by actions; none at even $n$ & proved algebra; obstruction & \cref{e	yes
+e1-4a	09_b_field	2667	none		What changes up the ladder}	prose		\ $N$ conserved exactly by $\mathfrak{gl}(3n,\R)$; compact $\Leftrightarrow$ paired rotation (in $\so{3n}\oplus\so{3n}$)	yes
+e2-10	09_b_field	2667	none		What changes up the ladder}	prose		\ $N$ conserved exactly by $\mathfrak{gl}(3n,\R)$; compact $\Leftrightarrow$ paired rotation (in $\so{3n}\oplus\so{3n}$)	yes
+y2-11	09_b_field	2667	none		What changes up the ladder}	prose		\ $N$ conserved exactly by $\mathfrak{gl}(3n,\R)$; compact $\Leftrightarrow$ paired rotation (in $\so{3n}\oplus\so{3n}$)	yes
+z1-1a	09_b_field	2667	none		What changes up the ladder}	prose		\ $N$ conserved exactly by $\mathfrak{gl}(3n,\R)$; compact $\Leftrightarrow$ paired rotation (in $\so{3n}\oplus\so{3n}$)	yes
+e2-14	09_b_field	2668	none		What changes up the ladder}	prose		\ compact fields outside $\Cent(G_n)$ ($J$, $e_1e_2$, $S_k$) create pairs of quanta & proved algebra & \cref{e1:prop:Nlo	yes
+z1-1b	09_b_field	2668	none		What changes up the ladder}	prose		\ compact fields outside $\Cent(G_n)$ ($J$, $e_1e_2$, $S_k$) create pairs of quanta & proved algebra & \cref{e1:prop:Nlo	yes
+e2-19	09_b_field	2669	none		What changes up the ladder}	prose		\ $N$ not Lorentz invariant; invariant number iff $n$ even (binding action) & proved algebra & \cref{e2:thm:invnumber} &	yes
+y2-20	09_b_field	2669	none		What changes up the ladder}	prose		\ $N$ not Lorentz invariant; invariant number iff $n$ even (binding action) & proved algebra & \cref{e2:thm:invnumber} &	yes
+e2-2	09_b_field	2670	none		What changes up the ladder}	prose		\ no equivariant vertex $S\to S_n$ for even $n$ (interior action) & proved algebra (selection rule inherited) & \cref{e2	yes
+y2-2	09_b_field	2670	none		What changes up the ladder}	prose		\ no equivariant vertex $S\to S_n$ for even $n$ (interior action) & proved algebra (selection rule inherited) & \cref{e2	yes
+e3-4a	09_b_field	2671	none		What changes up the ladder}	prose		\ $C_{\rm cop}+C_{\rm diag}=\tfrac34n(n+4)$; Howe duality; Koszul $\mathfrak S_n$ & proved algebra (constant and duality	yes
+e3-5a	09_b_field	2671	none		What changes up the ladder}	prose		\ $C_{\rm cop}+C_{\rm diag}=\tfrac34n(n+4)$; Howe duality; Koszul $\mathfrak S_n$ & proved algebra (constant and duality	yes
+z1-3a	09_b_field	2671	none		What changes up the ladder}	prose		\ $C_{\rm cop}+C_{\rm diag}=\tfrac34n(n+4)$; Howe duality; Koszul $\mathfrak S_n$ & proved algebra (constant and duality	yes
+e4-1a	09_b_field	2672	none		What changes up the ladder}	prose		\ compact copy field $=d\Gamma(H)$: transfer, not creation; no binding in this class & proved algebra & \cref{e4:thm:foc	yes
+e4-2a	09_b_field	2673	none		What changes up the ladder}	prose		\ $c_n$ triangle signs; $SO(4)$ doublets on odd $N$; no copy spinor & proved algebra; CP reading not established & \cref	yes
+z1-4a	09_b_field	2673	none		What changes up the ladder}	prose		\ $c_n$ triangle signs; $SO(4)$ doublets on odd $N$; no copy spinor & proved algebra; CP reading not established & \cref	yes
+e5-1c	09_b_field	2674	none		What changes up the ladder}	prose		\ pair invariant: stabiliser exactly $\lG^\Delta\oplus\R C_v$ & proved (exact certificate) & \cref{e5:thm:pair} & e5-1c,	yes
+z1-5b	09_b_field	2674	none		What changes up the ladder}	prose		\ pair invariant: stabiliser exactly $\lG^\Delta\oplus\R C_v$ & proved (exact certificate) & \cref{e5:thm:pair} & e5-1c,	yes
+e6-1a	09_b_field	2675	none		What changes up the ladder}	prose		\ mass form: $Y^{\!\top}T+TY=0$ on $\so{3,3}$, $Y^{\!\top}TY=-TY^2$ & proved (corrected ordering) & \cref{e6:prop:Tform}	yes
+z1-5a	09_b_field	2675	none		What changes up the ladder}	prose		\ mass form: $Y^{\!\top}T+TY=0$ on $\so{3,3}$, $Y^{\!\top}TY=-TY^2$ & proved (corrected ordering) & \cref{e6:prop:Tform}	yes
+e3-5d	09_b_field	2676	none		What changes up the ladder}	prose		\ $W_n$, $H_u$, plain exchange with antisymmetry; $n$ fermions at one label, exclusion $n\le4$ & constructed; not select	yes
+z1-3c	09_b_field	2676	none		What changes up the ladder}	prose		\ $W_n$, $H_u$, plain exchange with antisymmetry; $n$ fermions at one label, exclusion $n\le4$ & constructed; not select	yes
+e2-5	09_b_field	2677	none		What changes up the ladder}	prose		\ mixed-action vertex; Rabi transfer with external $i$; non-abelian frames on a harmonic ladder & constructed & \cref{e2	yes
+e2-23	09_b_field	2677	none		What changes up the ladder}	prose		\ mixed-action vertex; Rabi transfer with external $i$; non-abelian frames on a harmonic ladder & constructed & \cref{e2	yes
+e4-5a	09_b_field	2677	none		What changes up the ladder}	prose		\ mixed-action vertex; Rabi transfer with external $i$; non-abelian frames on a harmonic ladder & constructed & \cref{e2	yes
+z1-4c	09_b_field	2677	none		What changes up the ladder}	prose		\ mixed-action vertex; Rabi transfer with external $i$; non-abelian frames on a harmonic ladder & constructed & \cref{e2	yes
+e1-3c	09_b_field	2678	none		What changes up the ladder}	prose		\ no selected two-particle complex structure at $n=2$; no PS in the five candidate algebras & obstruction (stated class)	yes
+e5-3a	09_b_field	2678	none		What changes up the ladder}	prose		\ no selected two-particle complex structure at $n=2$; no PS in the five candidate algebras & obstruction (stated class)	yes
+e2-8	09_b_field	2679	none		What changes up the ladder}	prose		\ graded composite below free pair at equal labels; not a bound state & proved inequality; binding not supported & \cref	yes
+y2-8	09_b_field	2679	none		What changes up the ladder}	prose		\ graded composite below free pair at equal labels; not a bound state & proved inequality; binding not supported & \cref	yes
+z1-2a	09_b_field	2679	none		What changes up the ladder}	prose		\ graded composite below free pair at equal labels; not a bound state & proved inequality; binding not supported & \cref	yes
+e7-16	09_b_field	2680	none		What changes up the ladder}	prose		\ uphill decays in $(3,3)$; none after reduction to one clock & inherited kinematics; conditional on the reduction & \cr	yes
+e7-17	09_b_field	2680	none		What changes up the ladder}	prose		\ uphill decays in $(3,3)$; none after reduction to one clock & inherited kinematics; conditional on the reduction & \cr	yes
+e7-2	10_classical_consistency	59	none		10.1 Classical readings: astronomy and cosmology}	prose		Then $u^2=c^2|\mathbf g|^2+u_0^2$ (\cref{en:SI}; restated, e7-2). In Heaviside--Lorentz units with	yes
+e7-1	10_classical_consistency	60	none		10.1 Classical readings: astronomy and cosmology}	prose		The realisation is that of \cref{app:realisation}, and $G$ acts on $z$ as $i$ (e7-1).	yes
+e7-3	10_classical_consistency	93	e7:prop:stress	proposition	10.1.1 The rest energy of a field point in the sky}	statement	e7:prop:stress		yes
+e7-4	10_classical_consistency	93	e7:prop:stress	proposition	10.1.1 The rest energy of a field point in the sky}	statement	e7:prop:stress		yes
+z5-1	10_classical_consistency	112	e7:cor:dm	corollary	10.1.1 The rest energy of a field point in the sky}	statement	e7:cor:dm		yes
+e7-26	10_classical_consistency	114	e7:cor:dm	corollary	10.1.1 The rest energy of a field point in the sky}	statement	e7:cor:dm		yes
+z5-1	10_classical_consistency	114	e7:cor:dm	corollary	10.1.1 The rest energy of a field point in the sky}	statement	e7:cor:dm		yes
+e7-5	10_classical_consistency	119	e7:cor:dm	corollary	10.1.1 The rest energy of a field point in the sky}	statement	e7:cor:dm		yes
+e7-5	10_classical_consistency	142	e7:cor:dm	corollary	10.1.1 The rest energy of a field point in the sky}	statement	e7:cor:dm		yes
+e7-10	10_classical_consistency	142	e7:cor:dm	corollary	10.1.1 The rest energy of a field point in the sky}	statement	e7:cor:dm		yes
+e7-6	10_classical_consistency	149	e7:cor:dm	corollary	10.1.1 The rest energy of a field point in the sky}	statement	e7:tab:fields		yes
+e7-7	10_classical_consistency	174	e7:prop:gauss	proposition	10.1.2 The pointwise rest energy of isotropic radiation}	statement	e7:prop:gauss		yes
+e7-8	10_classical_consistency	176	e7:prop:gauss	proposition	10.1.2 The pointwise rest energy of isotropic radiation}	statement	e7:prop:gauss		yes
+e7-9	10_classical_consistency	177	e7:prop:gauss	proposition	10.1.2 The pointwise rest energy of isotropic radiation}	statement	e7:prop:gauss		yes
+z5-2	10_classical_consistency	189	e7:prop:gauss	proposition	10.1.2 The pointwise rest energy of isotropic radiation}	statement	e7:prop:gauss		yes
+z5-2	10_classical_consistency	193	e7:prop:gauss	proposition	10.1.2 The pointwise rest energy of isotropic radiation}	statement	e7:prop:gauss		yes
+e7-10	10_classical_consistency	201	e7:prop:gauss	proposition	10.1.2 The pointwise rest energy of isotropic radiation}	statement			yes
+e7-11	10_classical_consistency	211	none		10.1.3 Two from one in the sky: pair creation}	prose	e7:sec:pairs	Head-on, $E_1E_2\ge(m_ec^2)^2$ (e7-11). On CMB photons of mean energy $\	yes
+e7-12	10_classical_consistency	220	none		10.1.3 Two from one in the sky: pair creation}	prose	e7:sec:pairs	\emph{Relation to the arena.} For two null fields $M_{\rm pair}=|z_1\cdot z_2|=(E_6^{(1)}E_6^{(2)})^{1/2}(1-\cos\varthet	yes
+e7-13	10_classical_consistency	249	e7:prop:canon	proposition	10.1.3 Two from one in the sky: pair creation}	statement	e7:prop:canon		yes
+e7-27	10_classical_consistency	257	e7:prop:canon	proposition	10.1.3 Two from one in the sky: pair creation}	statement	e7:prop:canon		yes
+e7-14	10_classical_consistency	259	e7:prop:canon	proposition	10.1.3 Two from one in the sky: pair creation}	statement	e7:prop:canon		yes
+e7-15	10_classical_consistency	310	e7:prop:sixmass	proposition	10.1.4 Several particles in three times}	statement	e7:prop:sixmass		yes
+e7-16	10_classical_consistency	338	e7:prop:uphill	proposition	10.1.4 Several particles in three times}	statement	e7:prop:uphill		yes
+e7-17	10_classical_consistency	338	e7:prop:uphill	proposition	10.1.4 Several particles in three times}	statement	e7:prop:uphill		yes
+e7-18	10_classical_consistency	352	e7:prop:uphill	proposition	10.1.4 Several particles in three times}	statement	e7:prop:uphill		yes
+z5-3	10_classical_consistency	354	e7:prop:uphill	proposition	10.1.4 Several particles in three times}	statement			yes
+e7-19	10_classical_consistency	374	none		10.1.5 \texorpdfstring{The rate $\kappa=c/\ell$ and the sky}{The ra	prose	e7:sec:rate	Three choices give (e7-19): \begin{center} \small \begin{tab	yes
+e7-20	10_classical_consistency	405	e7:prop:dualrot	proposition	10.1.5 \texorpdfstring{The rate $\kappa=c/\ell$ and the sky}{The ra	statement	e7:prop:dualrot		yes
+e7-21	10_classical_consistency	423	e7:prop:dualrot	proposition	10.1.5 \texorpdfstring{The rate $\kappa=c/\ell$ and the sky}{The ra	statement	e7:prop:dualrot		yes
+z5-4	10_classical_consistency	424	e7:prop:dualrot	proposition	10.1.5 \texorpdfstring{The rate $\kappa=c/\ell$ and the sky}{The ra	statement	e7:prop:dualrot		yes
+e7-22	10_classical_consistency	436	e7:prop:dualrot	proposition	10.1.5 \texorpdfstring{The rate $\kappa=c/\ell$ and the sky}{The ra	statement			yes
+z5-4	10_classical_consistency	438	e7:prop:dualrot	proposition	10.1.5 \texorpdfstring{The rate $\kappa=c/\ell$ and the sky}{The ra	statement			yes
+e7-23	10_classical_consistency	446	none		10.1.6 Time-odd invariants, clocks and the constancy of masses}	prose	e7:sec:timeodd	\emph{Three manifolds and three generations.} For three manifolds with rates $\kappa_k$ and couplings $B_{kl}$ the plaqu	yes
+e7-24	10_classical_consistency	461	none		10.1.6 Time-odd invariants, clocks and the constancy of masses}	prose	e7:sec:timeodd	For a uniform rotation at rate $\nu$ about an axis at angle $\alpha$ from the clock, with the temporal energy initially 	yes
+z1-6a	10_classical_consistency	463	none		10.1.6 Time-odd invariants, clocks and the constancy of masses}	prose	e7:sec:timeodd	The signed expression is the clock energy, not a mass: it becomes negative near $\nu t=\pi$ when $\sin^2\alpha>\tfrac12$	yes
+e7-25	10_classical_consistency	465	none		10.1.6 Time-odd invariants, clocks and the constancy of masses}	prose	e7:sec:timeodd	A rotation common to all matter cancels in dimensionless mass ratios, so the bounds concern differential oscillations; a	yes
+z5-5	10_classical_consistency	471	none		10.1.6 Time-odd invariants, clocks and the constancy of masses}	prose	e7:sec:timeodd	A common rescaling of all masses, such as a temporal rotation shared by all matter, cancels in every dimensionless ratio	yes
+e7-1	10_classical_consistency	500	none		10.1.7 Summary and answer}	prose	e7:sec:summary	{\footnotesize \begin{longtable}{@{}>{\raggedright\arraybackslash}p{3.4cm}>{\raggedright\arraybackslash}p{3.2cm}>{\ragge	yes
+e7-2	10_classical_consistency	512	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ \midrule \endhead \bottomrule \endfoot $u_0$ of a field point (\cref{en:SI}) & energy density where $\bE\parallel\Btex	yes
+e7-3	10_classical_consistency	513	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ traceless stress, tension and pressure $u_0$ (\cref{e7:prop:stress}) & radiation, $w=\tfrac13$; von Laue & inherited &	yes
+e7-4	10_classical_consistency	513	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ traceless stress, tension and pressure $u_0$ (\cref{e7:prop:stress}) & radiation, $w=\tfrac13$; von Laue & inherited &	yes
+e7-26	10_classical_consistency	514	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ $\rho_0$ as dark matter (\cref{e7:cor:dm}) & pressureless dark matter; local with local, mean with mean & obstructed &	yes
+z5-1	10_classical_consistency	514	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ $\rho_0$ as dark matter (\cref{e7:cor:dm}) & pressureless dark matter; local with local, mean with mean & obstructed &	yes
+e7-5	10_classical_consistency	515	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ $u_0$ of astronomical fields (\cref{e7:tab:fields}) & magnetic energy densities; ISM equipartition & inherited arithme	yes
+e7-6	10_classical_consistency	515	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ $u_0$ of astronomical fields (\cref{e7:tab:fields}) & magnetic energy densities; ISM equipartition & inherited arithme	yes
+e7-7	10_classical_consistency	516	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ $E_0/E_6$ has density $2t$ (\cref{e7:prop:gauss}) & Gaussian thermal field & fixed in the classical model; model inher	yes
+e7-9	10_classical_consistency	516	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ $E_0/E_6$ has density $2t$ (\cref{e7:prop:gauss}) & Gaussian thermal field & fixed in the classical model; model inher	yes
+z5-2	10_classical_consistency	516	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ $E_0/E_6$ has density $2t$ (\cref{e7:prop:gauss}) & Gaussian thermal field & fixed in the classical model; model inher	yes
+e7-10	10_classical_consistency	517	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ CMB ``locally massive'', $\langle u_0\rangle=\tfrac23u$ & photon gas, $Mc^2=U$ & reading & e7-10 & nothing gravitation	yes
+e7-11	10_classical_consistency	518	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ $M_{\rm pair}$ of two null fields (\cref{d6:thm:pair}) & Breit--Wheeler, gamma-ray horizon & restated; same zero set; 	yes
+e7-12	10_classical_consistency	518	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ $M_{\rm pair}$ of two null fields (\cref{d6:thm:pair}) & Breit--Wheeler, gamma-ray horizon & restated; same zero set; 	yes
+e7-13	10_classical_consistency	519	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ canonical fields, $E_0=\half(\epsilon_{\rm can}^2+\beta_{\rm can}^2)$ (\cref{e7:prop:canon}) & Schwinger rate, $E_S$, 	yes
+e7-14	10_classical_consistency	519	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ canonical fields, $E_0=\half(\epsilon_{\rm can}^2+\beta_{\rm can}^2)$ (\cref{e7:prop:canon}) & Schwinger rate, $E_S$, 	yes
+e7-27	10_classical_consistency	520	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ rest energy materialises as pairs & magnetars above $B_Q$; vacuum, two-photon and one-photon creation kept apart & obs	yes
+e7-13	10_classical_consistency	521	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ number conservation, $[X,N]=0$, and pairs (\cref{e2:lem:N}) & magnetic against electric fields & interpretive (analogy	yes
+e7-15	10_classical_consistency	522	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ $M^2=m_1^2+m_2^2+2m_1m_2\cos\vartheta$ (\cref{e7:prop:sixmass}) & graded quadrature, additive copies & fixed; identifi	yes
+e7-16	10_classical_consistency	523	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ uphill decays (\cref{e7:prop:uphill}) & Dorling's instability & inherited; example fixed & e7-16, e7-17 & off-clock ch	yes
+e7-17	10_classical_consistency	523	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ uphill decays (\cref{e7:prop:uphill}) & Dorling's instability & inherited; example fixed & e7-16, e7-17 & off-clock ch	yes
+e7-18	10_classical_consistency	524	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ one clock for matter & mass additivity, $E=mc^2$ test & sensitivity estimate, conditional on the reading and on a reac	yes
+z5-3	10_classical_consistency	524	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ one clock for matter & mass additivity, $E=mc^2$ test & sensitivity estimate, conditional on the reading and on a reac	yes
+e7-19	10_classical_consistency	525	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ $\kappa=c/\ell$, three lengths & Compton, Planck, Hubble & interpretive & e7-19 & nothing until $\ell$ is fixed\\	yes
+e7-20	10_classical_consistency	526	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ duality $=$ rotation about $\hat{\mathbf k}$ (\cref{e7:prop:dualrot}) & helicity, polarisation rotation & fixed; inher	yes
+e7-21	10_classical_consistency	527	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ interior flow on light at $\kappa=m_ec^2/\hbar$ & cosmic birefringence & bounded within a coupling model (flow on free	yes
+z5-4	10_classical_consistency	527	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ interior flow on light at $\kappa=m_ec^2/\hbar$ & cosmic birefringence & bounded within a coupling model (flow on free	yes
+e7-22	10_classical_consistency	528	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ flat duality angle of radiation (\cref{cl:flat}) & axion-like birefringence & open; restated & e7-22 & $\beta$ fixes a	yes
+e7-23	10_classical_consistency	529	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ three-manifold $\plaq$ (\cref{d7:thm:three}) & Jarlskog, Sakharov & reading & e7-23 & nothing, unless manifolds become	yes
+e7-24	10_classical_consistency	530	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ oscillating $m_4$ (\cref{e6:prop:clock}) & constancy of $m_p/m_e$, equivalence principle & fixed; bounds conditional o	yes
+e7-25	10_classical_consistency	530	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ oscillating $m_4$ (\cref{e6:prop:clock}) & constancy of $m_p/m_e$, equivalence principle & fixed; bounds conditional o	yes
+z5-5	10_classical_consistency	530	none		10.1.7 Summary and answer}	prose	e7:tab:claims	\ oscillating $m_4$ (\cref{e6:prop:clock}) & constancy of $m_p/m_e$, equivalence principle & fixed; bounds conditional o	yes
+g3-1	11_curvature_gravity	44	prop:parahermitian	proposition	11.1 The pairing as a para-complex structure}	statement	prop:parahermitian		yes
+g3-2	11_curvature_gravity	77	lem:JN	lemma	11.1.2 An explicit model with a normal $U(1)$}	statement	lem:JN		yes
+g2-1	11_curvature_gravity	93	prop:kk	proposition	11.1.2 An explicit model with a normal $U(1)$}	statement	prop:kk		yes
+c2-5	11_curvature_gravity	111	prop:constraints	proposition	11.1.2 An explicit model with a normal $U(1)$}	statement	prop:constraints		yes
+g2-2	11_curvature_gravity	153	thm:ein6	theorem	11.1.3 The six-dimensional Einstein tensor}	statement	thm:ein6		yes
+g2-3	11_curvature_gravity	172	cor:ein6	corollary	11.1.3 The six-dimensional Einstein tensor}	statement	cor:ein6		yes
+g2-4	11_curvature_gravity	190	ex:nullwave	example	11.1.3 The six-dimensional Einstein tensor}	statement	ex:nullwave		yes
+g2-5	11_curvature_gravity	190	ex:nullwave	example	11.1.3 The six-dimensional Einstein tensor}	statement	ex:nullwave		yes
+g2-6	11_curvature_gravity	223	ex:landau	example	Off the slice}	statement	ex:landau		yes
+g3-3	11_curvature_gravity	240	none		Holonomy acting on the bound orbits}	prose	ex:landau	Executable check: g3-3 (exact symbolic arithmetic; \cref{a	yes
+g1-1	11_curvature_gravity	275	prop:curvop	proposition	11.2 Curvature in the field-strength reading}	statement	prop:curvop		yes
+g1-2	11_curvature_gravity	275	prop:curvop	proposition	11.2 Curvature in the field-strength reading}	statement	prop:curvop		yes
+g1-3	11_curvature_gravity	305	thm:phase	theorem	11.10 A phase family that ends at the Einstein tensor}	statement	thm:phase		yes
+g1-4	11_curvature_gravity	315	ex:dS	example	11.10 A phase family that ends at the Einstein tensor}	statement	ex:dS		yes
+g1-5	11_curvature_gravity	330	cor:phasesel	corollary	11.10 A phase family that ends at the Einstein tensor}	statement	cor:phasesel		yes
+g1-6	11_curvature_gravity	360	thm:helmholtz	theorem	11.10 A phase family that ends at the Einstein tensor}	statement	thm:helmholtz		yes
+g1-7	11_curvature_gravity	391	prop:holst	proposition	11.14 The first-order form: the phase is a Barbero--Immirzi angle}	statement	prop:holst		yes
+g1-8	11_curvature_gravity	391	prop:holst	proposition	11.14 The first-order form: the phase is a Barbero--Immirzi angle}	statement	prop:holst		yes
+g3-4	11_curvature_gravity	466	prop:obstruct	proposition	11.2 Two curvatures on the selected bundle}	statement	prop:obstruct		yes
+g3-5	11_curvature_gravity	493	prop:adapted	proposition	11.2 Two curvatures on the selected bundle}	statement	prop:adapted		yes
+g3-6	11_curvature_gravity	493	prop:adapted	proposition	11.2 Two curvatures on the selected bundle}	statement	prop:adapted		yes
+g3-6	11_curvature_gravity	502	prop:adapted	proposition	11.2 Two curvatures on the selected bundle}	statement	prop:adapted		yes
+g3-7	11_curvature_gravity	542	ex:stueckelberg	example	Projector dynamics is adapted transport}	statement	ex:stueckelberg		yes
+g2-8	11_curvature_gravity	629	rem:signconv	remark	11.4 What the curvature results do and do not establish}	statement	rem:signconv		yes
+c2-1	12_causality	76	prop:toy	proposition	12.1 The unrestricted scalar}	statement	eq:toydisp		yes
+c2-2	12_causality	104	prop:orient	proposition	12.1 The unrestricted scalar}	statement	prop:orient		yes
+c2-3	12_causality	123	ex:tachyons	example	12.1 The unrestricted scalar}	statement	ex:tachyons		yes
+c2-4	12_causality	123	ex:tachyons	example	12.1 The unrestricted scalar}	statement	ex:tachyons		yes
+c1-1	12_causality	163	thm:selector	theorem	12.4 One constituent}	statement	thm:selector		yes
+c1-12	12_causality	163	thm:selector	theorem	12.4 One constituent}	statement	thm:selector		yes
+c1-2	12_causality	187	thm:cone	theorem	12.4 One constituent}	statement	thm:cone		yes
+c1-3	12_causality	187	thm:cone	theorem	12.4 One constituent}	statement	thm:cone		yes
+c1-4	12_causality	246	thm:selector3	theorem	12.6 Three constituents}	statement	thm:selector3		yes
+c1-5	12_causality	246	thm:selector3	theorem	12.6 Three constituents}	statement	thm:selector3		yes
+c1-6	12_causality	277	prop:types	proposition	12.3 Type selection}	statement	prop:types		yes
+c1-7	12_causality	307	thm:degree	theorem	12.3 Type selection}	statement	thm:degree		yes
+c1-8	12_causality	307	thm:degree	theorem	12.3 Type selection}	statement	thm:degree		yes
+c1-9	12_causality	348	thm:flat	theorem	12.3 Type selection}	statement	thm:flat		yes
+c1-10	12_causality	359	prop:kineticB	proposition	12.3 Type selection}	statement	prop:kineticB		yes
+c1-11	12_causality	377	prop:positivealt	proposition	12.3 Type selection}	statement	prop:positivealt		yes
+c2-5	12_causality	410	thm:wlgauge	theorem	12.4 Where the surplus constraints come from}	statement	thm:wlgauge		yes
+c2-6	12_causality	410	thm:wlgauge	theorem	12.4 Where the surplus constraints come from}	statement	thm:wlgauge		yes
+c2-7	12_causality	410	thm:wlgauge	theorem	12.4 Where the surplus constraints come from}	statement	thm:wlgauge		yes
+c2-9	12_causality	423	prop:isometryonly	proposition	12.4 Where the surplus constraints come from}	statement	prop:isometryonly		yes
+g2-7	12_causality	457	thm:ghostvec	theorem	12.4 Where the surplus constraints come from}	statement	thm:ghostvec		yes
+c2-8	12_causality	512	prop:wltau	proposition	12.16 The worldline parameter}	statement	prop:wltau		yes
+z3-9	13_compatibility	394	none		13.3 Sectors, representations and projectors}	prose	sec:sectors	\ chiral block, $n=3$ (\cref{ch:ch06_chiral}) & $\Cl(9,9)$ on $\R^{512}$; $V_*=\operatorname{im}P_*$, rank $64$ & interi	yes
+z3-9	13_compatibility	442	none		13.4 Incompatible readings and missing bridges}	prose	sec:incompatible	At three constituents the centraliser of the binding root $G_3$ meets the interior Lorentz algebra of the first constitu	yes
+z3-9	14_related_work	186	none		14.3 Krasnov's construction}	prose	sec:rel:krasnov	\ Pati--Salam rung & $\so{4,6}\supset\so4\oplus\so6$ acts on the whole $64$ & $P_*$ preserved by the $21$ compact genera	yes
+r2-10c	15_ai_methodology	80	none		The scripts}	prose	r9:sec:main	Nine checks are floating-point: r2-10c, r2-10d and the random part of r2	yes
+r2-10d	15_ai_methodology	80	none		The scripts}	prose	r9:sec:main	Nine checks are floating-point: r2-10c, r2-10d and the random part of r2-18; s1-	yes
+r2-18	15_ai_methodology	81	none		The scripts}	prose	r9:sec:main	Nine checks are floating-point: r2-10c, r2-10d and the random part of r2-18; s1-15, s1-31, s1-38; s2-10b, the	yes
+s1-15	15_ai_methodology	81	none		The scripts}	prose	r9:sec:main	Nine checks are floating-point: r2-10c, r2-10d and the random part of r2-18; s1-15, s1-31, s1-38; s2-10b, the random	yes
+s1-31	15_ai_methodology	81	none		The scripts}	prose	r9:sec:main	Nine checks are floating-point: r2-10c, r2-10d and the random part of r2-18; s1-15, s1-31, s1-38; s2-10b, the random par	yes
+s1-38	15_ai_methodology	81	none		The scripts}	prose	r9:sec:main	Nine checks are floating-point: r2-10c, r2-10d and the random part of r2-18; s1-15, s1-31, s1-38; s2-10b, the random par	yes
+s2-10b	15_ai_methodology	81	none		The scripts}	prose	r9:sec:main	Nine checks are floating-point: r2-10c, r2-10d and the random part of r2-18; s1-15, s1-31, s1-38; s2-10b, the random par	yes
+s2-14b	15_ai_methodology	81	none		The scripts}	prose	r9:sec:main	Nine checks are floating-point: r2-10c, r2-10d and the random part of r2-18; s1-15, s1-31, s1-38; s2-10b, the random par	yes
+s2-15	15_ai_methodology	81	none		The scripts}	prose	r9:sec:main	Nine checks are floating-point: r2-10c, r2-10d and the random part of r2-18; s1-15, s1-31, s1-38; s2-10b, the random par	yes
+p2-16	15_ai_methodology	96	none		The scripts}	prose		The global minimisations p2-16 and p3-22 are numerical. \item \em	yes
+p3-22	15_ai_methodology	96	none		The scripts}	prose		The global minimisations p2-16 and p3-22 are numerical. \item \emph{Global	yes
+a3-9	15_ai_methodology	108	none		The scripts}	prose		\texttt{a9} and \texttt{a10} are exact certificates for statements whose decisive step had been asserted (\cref{thm:bloc	yes
+a3-10	15_ai_methodology	108	none		The scripts}	prose		\texttt{a9} and \texttt{a10} are exact certificates for statements whose decisive step had been asserted (\cref{thm:bloc	yes
+c1-12	15_ai_methodology	108	none		The scripts}	prose		\texttt{a9} and \texttt{a10} are exact certificates for statements whose decisive step had been asserted (\cref{thm:bloc	yes
+c1-4	15_ai_methodology	108	none		The scripts}	prose		\texttt{a9} and \texttt{a10} are exact certificates for statements whose decisive step had been asserted (\cref{thm:bloc	yes
+c2-8	15_ai_methodology	108	none		The scripts}	prose		\texttt{a9} and \texttt{a10} are exact certificates for statements whose decisive step had been asserted (\cref{thm:bloc	yes
+a3-11	15_ai_methodology	109	none		The scripts}	prose		\texttt{a12} and the checks a3-11 and d7-4c record, exactly, the bou	yes
+d7-4c	15_ai_methodology	109	none		The scripts}	prose		\texttt{a12} and the checks a3-11 and d7-4c record, exactly, the boundary case	yes
+d6-8	15_ai_methodology	110	none		The scripts}	prose		\texttt{a12} and the checks a3-11 and d7-4c record, exactly, the boundary cases and counterexamples found by a review of	yes
+a11-3	15_ai_methodology	110	none		The scripts}	prose		\texttt{a12} and the checks a3-11 and d7-4c record, exactly, the boundary cases and counterexamples found by a review of	yes
+z4-4	15_ai_methodology	141	none		What has no executable evidence}	prose		The invariant-theory multiplicities quoted after \cref{thm:potential} are certified exactly by z4-4. \item \emph{What th	yes
+a13-2	15_ai_methodology	144	none		What has no executable evidence}	prose		The invariant-theory multiplicities quoted after \cref{thm:potential} are certified exactly by z4-4. \item \emph{What th	yes
+a13-1	15_ai_methodology	145	none		What has no executable evidence}	prose		The invariant-theory multiplicities quoted after \cref{thm:potential} are certified exactly by z4-4. \item \emph{What th	yes
+z3-5	appendix_b_dictionaries	39	none		B.2 Normalisation of gauge, scalar and mass terms}	prose	app:units:norm	With $v=\lvert\Phi\rvert/\sqrt2$ the vector masses at the selected vacuum are $m^2=8g_A^2v^2$ and $40g_A^2v^2$, that is 	yes
+z3-6	appendix_b_dictionaries	39	none		B.2 Normalisation of gauge, scalar and mass terms}	prose	app:units:norm	With $v=\lvert\Phi\rvert/\sqrt2$ the vector masses at the selected vacuum are $m^2=8g_A^2v^2$ and $40g_A^2v^2$, that is 	yes
+a11-1	appendix_c_branching	35	none		C.2 The space of mass kernels}	prose	app:branching:kernels	\Cref{tab:app:kernels} lists its components (proved: \cref{thm:kernelspace}; the invariant counts built on them are chec	yes

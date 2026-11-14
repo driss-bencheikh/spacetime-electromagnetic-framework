@@ -13,7 +13,7 @@
 \hypersetup{
   pdftitle={The Spacetime--Electromagnetic Framework: Mathematical Structures and Obstructions in Split-Signature Clifford Geometry},
   pdfauthor={Driss Bencheikh},
-  pdfsubject={Version 1.0.1. Preprint, not peer reviewed},
+  pdfsubject={Version 1.0.2. Preprint, not peer reviewed},
   pdfkeywords={split-signature Clifford algebras, Lorentz representations, electromagnetic duality, chiral projectors, Pati-Salam, vacuum selection, causal reduction, computer-assisted algebra},
   pdfcreator={pdfLaTeX},
   pdfproducer={pdfTeX}}
@@ -118,3 +118,7 @@
 \newcommand{\clock}{\hat n}
 \newcommand{\pendingref}[1]{\textcolor{red}{[\texttt{\detokenize{#1}}]}}
 \crefname{assumption}{Assumption}{Assumptions}
+% Check identifiers (Appendix D). \checks closes a statement or its proof with the checks that test it; \chk marks an identifier that
+% the text itself discusses (claims tables, Chapter 15). A journal version can hide them with \renewcommand{\checks}[1]{}.
+\newcommand{\checks}[1]{\par\smallskip{\small\textit{Checks:} #1 (Appendix~D).}}
+\newcommand{\chk}[1]{#1}

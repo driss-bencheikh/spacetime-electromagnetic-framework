@@ -20,8 +20,8 @@ signature in the language of relativistic fermions, with spinors as minimal idea
 manuscript rests are instances of that classification and are inherited: $\Cl(3,3)\cong M_8(\R)$, and the graded tensor decomposition
 $\Cl(3n,3n)\cong\widehat\bigotimes^n\Cl(3,3)$ behind the tower (\cref{sec:tower}), which goes back to \cite{AtiyahBottShapiro64}. The
 Kronecker realisation of \cref{sec:arena} is a choice of basis for them. The use of Clifford algebras as a language for relativistic physics
-goes back to Hestenes' space-time algebra \cite{Hestenes66}. The one-equation form of Maxwell's equations used on the octants in
-\cref{ch:ch03_readings} is Hestenes' form transferred to another module. The real form of Dirac theory is his \cite{Hestenes67}, and is
+was systematised in Hestenes' space-time algebra \cite{Hestenes66}. The one-equation form of Maxwell's equations used on the octants in
+\cref{ch:ch03_readings} is the space-time-algebra form transferred to another module. The real form of Dirac theory is his \cite{Hestenes67}, and is
 compared with \cref{ch:ch02_lorentz} in the next paragraph.
 
 \paragraph{Real spinor fields and the imaginary unit.} In Hestenes' formulation \cite{Hestenes67} a Dirac spinor is an element $\psi$ of the
@@ -33,11 +33,11 @@ together with a spatial frame. \Cref{ch:ch02_lorentz} meets the same structure: 
 $M_8(\R)$ is again a quaternion algebra with a two-sphere of complex structures (\cref{rem:ambient}). What it adds is a rule that removes
 this freedom under stated requirements. Commutation with the internal bivectors, or with the volume element of the temporal triple, leaves
 $\pm J$ (\cref{thm:i}). Here $J$ is an element of the ambient algebra, the rotation generator of the surplus plane, rather than a right
-action on an ideal. The equivalence with complex Dirac theory is inherited (\cref{thm:realification,cor:nopredict}). What the arena
+action on an ideal; Carroll \cite{Carroll04} uses an element of the same kind, the bivector of a transverse temporal plane (\cref{sec:rel:times}). The equivalence with complex Dirac theory is inherited (\cref{thm:realification,cor:nopredict}). What the arena
 contributes is the selection rule and its conditions.
 
 \paragraph{Algebraic approaches to Standard-Model structure.} Several programmes extract Standard-Model structure from division and Clifford
-algebras \cite{Furey,Gresnigt}. The representation-theoretic limits of embedding all of it in a single exceptional group are discussed in
+algebras \cite{Furey,Gresnigt}. The representation-theoretic limits of embedding all of it in $E_8$, under the hypotheses stated there, are discussed in
 \cite{DistlerGaribaldi}. This manuscript shares the method of reading internal symmetry off centralisers of a Lorentz action in a Clifford
 algebra. It differs in the algebra, the split real algebras $\Cl(3n,3n)$, and in its emphasis. It records which choices the algebra removes
 under stated requirements and which it leaves, and it treats a fit of Standard-Model content as a consistency result, not as evidence
@@ -55,10 +55,12 @@ of mass kernels are $2\dim_\C\operatorname{Sym}^2(\C^{16})=2(10+126)$. With the 
 $\operatorname{Sym}^2(\mathbf{16})$, as befits the coefficients of the mass bilinears of one family. These labels, and the seesaw and
 Georgi--Jarlskog structures of \cref{ch:ch07_vacuum}, are standard model building. What is specific here is that they occur inside the
 realisation $V_*=\operatorname{im}P_*$ and are computed in it. The radiative vacuum analysis of \cref{ch:ch07_vacuum} is to be compared with
-that of the minimal non-supersymmetric $SO(10)$ models \cite{BertoliniDiLuzioMalinsky10,BertoliniDiLuzioMalinsky12}.
+that of the minimal non-supersymmetric $SO(10)$ models, \cite{BertoliniDiLuzioMalinsky10} at one loop and \cite{BertoliniDiLuzioMalinsky12}
+through its leading non-logarithmic correction; the approximation of \cref{ch:ch07_vacuum} is the leading logarithm.
 
 \paragraph{Gravity and unification in split signature.} Nesti and Percacci \cite{NestiPercacci10} and Maraner \cite{Maraner04} proposed
-embedding one generation, together with the Lorentz group, in a single orthogonal group, $SO(3,11)$ and $SO(7,7)$ respectively. Krasnov's
+embedding one generation, together with the Lorentz group, in a single orthogonal group: Nesti and Percacci developed $SO(3,11)$, and Maraner
+preferred $SO(7,7)$, among the same four candidate groups. Krasnov's
 construction (\cref{sec:rel:krasnov}) realises the $SO(7,7)$ case on forms. The tower $\Cl(3n,3n)$ at $n=3$ has eighteen generators, not
 fourteen, and its matter block is selected by a projector rather than by a Weyl condition. None of these embeddings is reproduced here; the
 comparison at the level of the chiral block is made in \cref{rem:krasnovpointer} and \cref{sec:rel:krasnov}. Nor does this manuscript derive
@@ -74,7 +76,7 @@ manuscript uses no form realisation.
 \paragraph{Electromagnetism.} The comparisons for the field-strength reading are made in \cref{ch:ch03_readings}, each with its class:
 \begin{itemize}
 \item the Chevalley--Mukai pairing and the pure-spinor criterion \cite{Chevalley54,Gualtieri03};
-\item Rainich's identity \cite{Rainich1925};
+\item Rainich's identity \cite{Rainich1925}, \cite[pp.~329--330]{PenroseRindler84};
 \item the energy--inertia identities of a field point, due to Kaiser \cite{Kaiser11} (\cref{sec:energy});
 \item duality rotations of one and of several Maxwell fields \cite{GaillardZumino81};
 \item the ModMax family \cite{BandosLechnerSorokinTownsend20,Kosyakov20};
@@ -103,6 +105,21 @@ background field, not $Sp(2,\R)$;
 \item it is shown for a test worldline only.
 \end{itemize}
 No two-time relation between different one-time systems is claimed.
+
+\paragraph{Transverse time and the complex unit.} Carroll \cite{Carroll04} works in the geometric algebra of signature $(3,3)$. The observed
+direction of time is augmented by two orthogonal temporal directions forming a complex plane, whose bivector is $i$; variations in this
+transverse time are identified with the rest mass, and real fields arise by averaging over a contour in transverse time. Arcod\'{\i}a and
+Bellini \cite{ArcodiaBellini19} obtain the complex structure of Dirac theory from one extra time direction in the real $\Cl(2,3)$, and
+identify particle and antiparticle states at rest with eigenstates of the rotation in the time--time plane, tied to the $U(1)$ charge. The
+overlap with this manuscript is the clock with its surplus plane (\cref{assum:clockred}), the imaginary unit $\wI=J$ (\cref{thm:i}) and $J$ as
+fermion number on the chiral block (\cref{sec:pstar}). Neither paper has the tower $\Cl(3n,3n)$, the projector $P_*$ or the selection by
+commutation.
+
+\paragraph{A temporal three-vector.} Oliveira \cite{Oliveira26} also works in $\Cl(3,3)$ with time a three-vector. The time read by a clock
+is the magnitude of the temporal vector; its direction, a unit-quaternion field transported along worldlines (the `flag'), is measured from
+a projected temporal axis (the `pole'), whose four-dimensional sector carries the light cone. He obtains the Dirac equation from an
+$8\times8$ representation of $\Cl(3,3)$ by projecting onto one spinor block. This manuscript instead selects a clock (\cref{assum:clockred}) and
+the imaginary unit from a commutant (\cref{thm:i}); the radial reading of \cref{sec:radial-time} is compared there.
 
 \paragraph{Three-dimensional time.} Chen \cite{Chen05} posits three time dimensions and argues that quantum phenomena (non-locality, spin,
 gauge invariance) arise from motion in them. He also proposes a $3+3$ Kaluza--Klein unification of gravity, electromagnetism and the strong
@@ -167,7 +184,7 @@ forms or Clifford module & forms on a null half (Chevalley); $D$ by wedge and co
 complex structure, chirality & fixed even parity; real Weyl spinor & $J$, the product of the 14 internal generators; $\Gamma=J\Omega$ (\cref{thm:selector3}) & analogous; mechanisms differ\\
 Lorentz embedding & a second splitting, not dynamical & the interior $\so{1,3}$ after a clock, imposed (\cref{assum:clockred}) & analogous: both are choices\\
 lowest rung & $SO(3,3)$: commutant $SO(2)$, one charged Weyl fermion (\S4) & $n=1$: internal centraliser $\uu1=\langle J\rangle$, $J$ the imaginary unit of the Dirac module (\cref{prop:6plus8plus1,thm:i}) & equivalent as a Lie-algebra statement; field content differs\\
-Pati--Salam rung & $\so{4,6}\supset\so4\oplus\so6$ acts on the whole $64$ & $P_*$ preserved by the $21$ compact generators only; each of the $24$ non-compact ones maps $V_*$ to its complement (\cref{rem:krasnovpointer}, z3-9) & not the same action on $\so{4,6}$; for the common algebra an intertwiner exists after compatible identification, but no explicit map is supplied\\
+Pati--Salam rung & $\so{4,6}\supset\so4\oplus\so6$ acts on the whole $64$ & $P_*$ preserved by the $21$ compact generators only; each of the $24$ non-compact ones maps $V_*$ to its complement (\cref{rem:krasnovpointer}, \chk{z3-9}) & not the same action on $\so{4,6}$; for the common algebra an intertwiner exists after compatible identification, but no explicit map is supplied\\
 one generation & SM generation with $\nu_R$: $\xi^{aI}$, $\bar\xi^{aI}$, one Lorentz chirality & one Pati--Salam family with $\nu_R$ (\cref{thm:PS,cor:PSfamily}) & same content, the realification of $(\mathbf2,\mathbf1)\otimes[(\mathbf4,\mathbf2,\mathbf1)\oplus(\bar{\mathbf4},\mathbf1,\mathbf2)]$: equivalent for $\so{1,3}\oplus\so4\oplus\so6$; explicit map not constructed\\
 projector & Weyl condition & $P_*=\tfrac18(\id+\mathcal X)(\id+\mathcal Z)(\id+\mathcal U)$, \cref{eq:Pstar} & different mechanisms\\
 kinetic term & $SU(2)_L$ and $SU(2)_R$ with opposite signs, eq.~(219), stated to coincide with the SM kinetic term & $K^\mu=P_*\gamma^0\gamma^\mu P_*$, $K^0=\id$ on $V_*$, one sign & kinetic equivalence not established; comparison needs a dictionary\\
@@ -295,18 +312,19 @@ another setting), or \emph{compared} (the source treats a related question, and 
 \cite{Gualtieri03,Gualtieri11}, inherited. The $SO(3,3)$ case with its Lorentz embedding and extra $SO(2)$ (\cref{prop:6plus8plus1}): Krasnov
 \cite[\S4]{Krasnov18}, equivalent as a Lie-algebra statement. The algebras $\Cl(p,q)$: \cite{AtiyahBottShapiro64,Floerchinger21}, inherited.
 \item \Cref{ch:ch02_lorentz}. Real spinor fields and the imaginary unit (\cref{thm:i,rem:ambient,thm:realification}): Hestenes
-\cite{Hestenes67}, inherited for the real form and compared for the selection (\cref{sec:rel:work}).
+\cite{Hestenes67}, inherited for the real form and compared for the selection (\cref{sec:rel:work}); Carroll \cite{Carroll04} and
+Arcod\'{\i}a--Bellini \cite{ArcodiaBellini19}, prior art for a time--time bivector as complex unit or charge (\cref{sec:rel:times}).
 \item \Cref{ch:ch03_readings}. The rest-energy and inertia identities of a field point (\cref{sec:energy}): Kaiser \cite{Kaiser11}, inherited.
 \item \Cref{ch:ch04_rigidbody}. A complex structure anti-isometric for the form forces neutral signature, and the complex-orthogonal
 centraliser (\cref{thm:neutral,thm:so9C}): the linear algebra of Norden (anti-K\"ahler) geometry \cite{BorowiecFrancavigliaVolovich00},
-inherited.
+inherited. The positive-form shift with antisymmetric $g$ (\cref{sec:shifted}): free motion in a rotating frame \cite{LandauLifshitz1}, inherited.
 \item \Cref{ch:ch05_tower}.
   \begin{itemize}
   \item The copy--diagonal dual pair and its Casimir constants (\cref{cor:howe,thm:casid,e3:thm:dual}): Howe \cite{Howe89} and Neerg{\aa}rd
   \cite{Neergard19,Neergard20}, inherited. The Clifford-algebra proof is an independent derivation in the real realisation.
   \item The chirality strings: Jordan--Wigner \cite{JordanWigner28}, inherited.
   \item Duality rotations of several Maxwell fields: Gaillard--Zumino \cite{GaillardZumino81}, inherited.
-  \item The pair invariant (\cref{d6:thm:pair}): compared with Kaiser \cite{Kaiser11} and with Thompson's results on complex symmetric matrices
+  \item The pair invariant (\cref{d6:thm:pair}): compared with Kaiser's incoherence function \cite[Def.~1]{Kaiser11} and with Thompson's results on complex symmetric matrices
   \cite{Thompson79}; priority not established.
   \end{itemize}
 \item \Cref{ch:ch06_chiral}. One chiral family with the Lorentz group in one orthogonal algebra (\cref{thm:PS,thm:PSalg,cor:PSfamily,prop:PSledger}):
@@ -315,8 +333,9 @@ model \cite{ChamseddineConnesVanSuijlekom13}, prior art. With Krasnov's module, 
 $\so{1,3}\oplus\so4\oplus\so6$ (\cref{sec:rel:krasnov}). What the realisation adds is the projector $P_*$ and the computations inside $V_*$.
 \Cref{rem:krasnovpointer} distinguishes the ambient actions only.
 \item \Cref{ch:ch07_vacuum}. The radiative vacuum analysis (\cref{thm:oneloop1013,thm:fullsecond}): Bertolini, Di Luzio and Malinsk\'y
-\cite{BertoliniDiLuzioMalinsky10,BertoliniDiLuzioMalinsky12}, compared. The exclusion of an electroweak-scale axion (\cref{thm:axion}):
-Konaka et al.\ \cite{Konaka86} and Peccei, Wu and Yanagida \cite{PecceiWuYanagida86}, inherited. The value $\sin^2\theta_W=\tfrac38$ from
+\cite{BertoliniDiLuzioMalinsky10,BertoliniDiLuzioMalinsky12}, compared (one loop and a leading non-logarithmic correction there, the
+leading logarithm here). The exclusion of an electroweak-scale axion (\cref{thm:axion}):
+Konaka et al.\ \cite{Konaka86} and Peccei, Wu and Yanagida \cite{PecceiWuYanagida86}, inherited under the standard-coupling assumption. The value $\sin^2\theta_W=\tfrac38$ from
 the single coupling of the adopted action (\cref{thm:compat}): compared with the spectral action \cite{ChamseddineConnesMarcolli07}
 (\cref{sec:rel:connes}).
 \item \Cref{ch:ch08_photon}. Sigma models on homogeneous spaces and their gauging (\cref{sec:fields,p2:sec:main}): Coleman, Wess and Zumino
@@ -335,7 +354,7 @@ fields (\cref{p3:rem:anomaly,thm:photonmass}): Preskill \cite{Preskill91}, inher
   \cite{ZyczkowskiSommers01}, inherited.
   \item Oscillating birefringence and its washout (\cref{e7:sec:rate}; the duality--helicity relation is \cref{e7:prop:dualrot}): Fedderke, Graham and Rajendran \cite{FedderkeGrahamRajendran19},
   compared.
-  \item Oscillation searches with atomic clocks (\cref{e7:sec:timeodd}): Van Tilburg et al.\ \cite{VanTilburg15}, compared.
+  \item Oscillation searches with atomic spectroscopy (\cref{e7:sec:timeodd}): Van Tilburg et al.\ \cite{VanTilburg15}, compared.
   \item The ACT DR6 angle $0.215^\circ\pm0.074^\circ$: Diego-Palazuelos and Komatsu \cite{DiegoPalazuelosKomatsu26}, quoted with its
   authors' caution on systematics.
   \end{itemize}
@@ -352,6 +371,10 @@ unimodular formulation: \cite{HenneauxTeitelboim89}, compared.
   \item A universal evolution parameter (\cref{sec:universaltau}): Horwitz--Piron \cite{HorwitzPiron73} and Horwitz \cite{Horwitz20}, prior art.
   \item The general architecture: Dartora--Cabrera \cite{DartoraCabrera10}, prior art.
   \item The sum-over-histories motivation of the causal programme: Feynman \cite{Feynman48}, motivation only.
+  \item Radial reduction, spherical means and \'Asgeirsson's theorem (\cref{sec:radial-time}): \cite[Ch.~VI]{CourantHilbert62}, \cite{Asgeirsson37,John38},
+  inherited. Locking temporal rotations to weak isospin: the temporal analogue of \cite{JackiwRebbi76,HasenfratzTHooft76}, compared; time--time
+  bivector as complex unit or charge: \cite{Carroll04,ArcodiaBellini19}, prior art; physical time as the radius of the temporal vector:
+  \cite{Oliveira26}, prior art.
   \end{itemize}
 \item \Cref{ch:ch16_conclusions}. The coupling relation at the cut-off (\cref{sec:testapplied}): Chamseddine, Connes and Marcolli
 \cite{ChamseddineConnesMarcolli07}, compared (\cref{sec:rel:connes}). An index theorem on Lorentzian manifolds (\cref{sec:open}): B\"ar and
@@ -389,11 +412,13 @@ Centraliser computations are standard methods; their results along the tower are
   \item the chiral projector $P_*$ built from three commuting involutions, with the normal charge on an extra positive four-plane;
   \item the field-strength reading, with $G$ as the Hodge star and the duality phase of the curvature as a Barbero--Immirzi angle;
   \item the interior dynamics, its closure within the stated ansatz, and its rigid-body realisation;
-  \item the worldline gauge symmetry of \cref{thm:wlgauge} for a test worldline.
+  \item the worldline gauge symmetry of \cref{thm:wlgauge} for a test worldline;
+  \item the radial reading of the temporal triple and its locking to weak isospin (\cref{sec:radial-time}).
   \end{itemize}
 \item \emph{Fixed by the algebra, within this realisation: classifications that could have come out otherwise.}
   \begin{itemize}
-  \item the selection of the imaginary unit under the stated commutation requirements (\cref{thm:i});
+  \item the selection of the imaginary unit under the stated commutation requirements (\cref{thm:i}) (the use of a temporal bivector as
+  the complex unit is prior art \cite{Carroll04,ArcodiaBellini19}; the selection is what is fixed here);
   \item the internal centralisers along the tower;
   \item the $272$-dimensional kernel space with its complex structure (\cref{thm:kernelspace}).
   \end{itemize}
@@ -403,7 +428,8 @@ Centraliser computations are standard methods; their results along the tower are
   \item hypercharge from anomaly cancellation in the class of three involutions;
   \item colour in the effective bivector algebras of the axial members of the five-projector family (\cref{cor:nocolour});
   \item the normal $U(1)$ as the photon, each objection in its own model;
-  \item causal type selection by an unconstrained adjoint scalar with an invariant bilinear kinetic term (\cref{sec:typesel}).
+  \item causal type selection by an unconstrained adjoint scalar with an invariant bilinear kinetic term (\cref{sec:typesel});
+  \item isotropic spinors at one constituent, and a Dirac mass inside the locked sector (\cref{sec:radial-time}).
   \end{itemize}
 The vacuum selections of \cref{ch:ch07_vacuum,ch:ch08_photon} depend on the coefficients of the adopted potentials and are conditional
 results. In \cref{ch:ch07_vacuum} global minimality on the full kernel space below $x_*$ is a numerically supported conjecture; in

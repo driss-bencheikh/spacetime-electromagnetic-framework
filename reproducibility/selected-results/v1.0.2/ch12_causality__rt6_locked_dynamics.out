@@ -1,0 +1,17 @@
+PASS rt6-1: [u3, E1] = E2 and [-u2, E1] = E3: G3 and -G2 rotate the clock towards e2 and e3
+PASS rt6-2: locked generators close: [G1, G2] = G3 (cyclic)
+PASS rt6-3: V0 = ker G1 ∩ im P* has dimension 16 (16)
+PASS rt6-4: V0 lies in PL (Gamma = -1)
+PASS rt6-5: B^i = P* E1 E_{3+i} map V0 into V0
+PASS rt6-6: A = P* E1 (E2 G3 - E3 G2) maps V0 into V0 (consistency of the locked block equation)
+PASS rt6-7: B^i B^j + B^j B^i = 2 delta_ij on V0: the reduced spatial operator is a Weyl/Dirac operator
+PASS rt6-8: A = 1 on V0: the reduced equation has no 1/s term beyond the Jacobian, psi0 = phi/s
+     [A, B^i] = 0 for each i: [True, True, True] ; {A, B^i} = 0: [False, False, False]
+     tr A = 16
+     minimal polynomial of A: x^1 -1 x^0
+PASS rt6-9: four-plane part: E1, E4, E5, E6 map V0 into im P*' (no leak)
+PASS rt6-10: angular part: (1 - P*') (E2 G3 - E3 G2) is injective on V0, so D psi = 0 has no nonzero locked solution in the block (rank 16)
+PASS rt6-11: off-ray finite differences: D psi = U(R) [E1 d_s + (1/s)(E2 G3 - E3 G2) + E4 d_x] psi0 (max relative error 6.9e-11 at 3 random points, numerical, tol 1e-6)
+PASS rt6-12: psi0 = phi/s, phi = f(x-s)(1+B1)c + f(x+s)(1-B1)c, solves P*(t^) n^ D psi = 0 off the ray (max |block residual| / |D psi| = 1.2e-09, numerical, tol 1e-6; |D psi| itself = 0.52, 0.09, 1.06 (the leak))
+PASS rt6-13: locked to su(2)_R: V0 is 16-dim, right-handed, and A = 1 there as well (dim 16)
+13/13 checks passed

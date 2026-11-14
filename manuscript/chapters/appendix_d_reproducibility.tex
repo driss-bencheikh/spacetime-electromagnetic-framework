@@ -4,7 +4,7 @@
 This appendix states what the executable checks of the manuscript compute, by which algorithms, under which conventions and with which
 limitations, and maps every labelled statement to the checks that test it. The mathematics of the manuscript does not depend on this
 appendix: every definition, theorem and proof is in the chapters or in \crefrange{app:A}{app:branching}, and a check is evidence for a
-coded assertion, not a proof of the statement it tests. The scripts are supplementary material in the project repository, under \path{verification/chNN_<topic>/} (one directory per chapter, shared code in \path{verification/common/}) of the repository \url{https://github.com/driss-bencheikh/spacetime-electromagnetic-framework}, at the commit of version 1.0.0 recorded in \texttt{release/README.md}; this appendix gives what is needed to rerun and to judge them.
+coded assertion, not a proof of the statement it tests. The scripts are supplementary material in the project repository, under \path{verification/chNN_<topic>/} (one directory per chapter, shared code in \path{verification/common/}) of the repository \url{https://github.com/driss-bencheikh/spacetime-electromagnetic-framework}, at the commit of the released version recorded in \texttt{release/README.md}; this appendix gives what is needed to rerun and to judge them.
 
 \section{Status vocabulary}
 \label{app:repro:status}
@@ -15,7 +15,8 @@ rationals, algebraic numbers, or symbolic expressions simplified to zero); \emph
 arithmetic, a random sample or a numerical integration, with a stated tolerance; \emph{conditional} when it rests on an explicit
 assumption; \emph{obstructed} or \emph{refuted} when a no-go or a counterexample is proved; \emph{unresolved} otherwise. A \texttt{PASS} line
 certifies only the assertion printed with it: a check on one example verifies that example, and a check of an identity at a point does not
-verify the theory built on it.
+verify the theory built on it. The checks of each statement are named at its end (Checks: \dots) and listed in \path{verification/THEOREM_CODE.tsv};
+the location of every identifier cited in the text is recorded in \path{verification/CHECK_LOCATIONS.tsv}.
 
 \section{Realisations and conventions}
 \label{app:repro:conv}
@@ -70,12 +71,12 @@ over all of $M_8(\R)$; the commutants and invariant forms of \cref{cor:Gselected
 \cref{prop:censusint}; $\Tr P_*=64$ and the seven traceless products of \cref{thm:PS}; the projector-family table of \cref{thm:table}; the
 $8192=4\times2048$ blades of \cref{thm:fourclasses}; the centraliser dimensions $72$, $30$ and the Casimir $3\,\id$ of
 \cref{thm:so9C,thm:nocommon}; the curvature identities of \cref{ch:ch11_curvature} for general operators and the stated metrics; the
-first-class bracket algebra of \cref{prop:constraints} for a general metric and potential. The release audit adds: the kernel spaces and
+first-class bracket algebra of \cref{prop:constraints} for a general metric and potential. The audit scripts a6 and a7 add: the kernel spaces and
 internal algebras of \cref{thm:subkernels} on the blades of $\Cl(3,3)$; the $CP$, $C$ and $P$ images of $\Phi_0$ in \cref{thm:vacCP}, with $\Phi_0$
 rebuilt in integer arithmetic; the counts of \cref{thm:Bcounts} graded by $F$ and by the $J\Gamma$ charge; the centre and generators of the Lorentz
 commutant (\cref{prop:config}); the basis of $\Pfam\mathcal C\Pfam$ by blade classes and the exact rank of the curvature values in
 \cref{thm:holonomy,prop:chiralpreserved}; the second-rung family of \cref{thm:towervac,thm:S4,thm:towercurved,prop:towermatter}; and the
-weights of the Weyl block at $n=3$ in \cref{prop:spectator} (a6, a7).
+weights of the Weyl block at $n=3$ in \cref{prop:spectator}.
 
 \section{Numerical checks and limitations}
 \label{app:repro:num}
@@ -97,14 +98,17 @@ Python~3 with \texttt{numpy}, \texttt{scipy}, \texttt{sympy} and \texttt{mpmath}
 \item \texttt{python3} \path{verification/run_all.py} \texttt{-{}-out} \path{<directory>} \texttt{-j 3} runs every script and writes one output file
 per script, a summary and the software environment;
 \item \texttt{python3} \path{verification/tools/make_manifest.py} \texttt{-{}-runs} \path{<directory>} rebuilds \path{verification/MANIFEST.tsv} from
-the outputs; \path{verification/tools/coverage.py} maps statements to cited checks; \path{verification/tools/make_appendix_d.py} regenerates
+the outputs, attributing a check to the statement whose closing \emph{Checks} line names it, and otherwise to the location recorded in
+\path{verification/CHECK_LOCATIONS.tsv}; \path{verification/MANIFEST.tsv} has one row per check: identifier, script and command, chapter, the
+label it supports where known, and whether it is exact or numerical; a passing check shows that the coded assertion holds and does not
+change the class of a statement; \path{verification/tools/coverage.py} maps statements to the checks named in their \emph{Checks} lines and recorded for them in
+\path{verification/CHECK_LOCATIONS.tsv}; \path{verification/tools/make_appendix_d.py} regenerates
 the theorem-to-code table \path{verification/THEOREM_CODE.tsv} and the list of scripts \path{verification/SCRIPTS.tsv}; and \path{verification/tools/make_reproducibility_index.py} writes \path{reproducibility/manifest.json} and
 the indexes of exact and numerical checks in \path{reproducibility/selected-results/};
 \item the manuscript is built from \path{manuscript/} with \texttt{pdflatex}, \texttt{bibtex} and two further passes of \texttt{pdflatex} on
 \path{main.tex}.
 \end{itemize}\par}
-The run records of this version are in \path{reproducibility/selected-results/v1.0.1/}; those of version 1.0.0 are kept in
-\path{reproducibility/selected-results/v1.0.0/}.
+The run records are in \path{reproducibility/selected-results/v1.0.2/}.
 
 The theorem-to-code table is kept in the repository, not printed: \path{verification/THEOREM_CODE.tsv} lists every labelled statement with
 its environment, the checks that test it (cited in its text, added by the audit, or related without citation) and its evidence, which is

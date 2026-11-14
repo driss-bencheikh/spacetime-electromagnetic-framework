@@ -4,7 +4,8 @@
 The question of this chapter is how the statements of this manuscript were produced and what kind of evidence stands behind each of them.
 \Cref{sec:ai} describes the AI-assisted workflow, the author's role and the limits of AI review. \Cref{app:methods} describes the verification:
 the classes of evidence, the scripts and what a passing check shows, and the parts that have no executable evidence. The verification
-manifest, one row per check with its script, command, method and supporting label, is \cref{app:manifest}.
+manifest, one row per check with its script, command, method and supporting label, is kept in the repository as
+\path{verification/MANIFEST.tsv} (\cref{app:repro}).
 
 \section{The AI-assisted workflow}
 \label{sec:ai}
@@ -71,14 +72,14 @@ above; it is not itself evidence.
 Each script prints one line \texttt{PASS <id>: <claim>} or \texttt{FAIL <id>: <claim>} per check and exits with status zero only if every check
 passes; in version 1.0.0 one script, \texttt{p2\_alignment.py}, did not yet enforce this, and it does since version 1.0.1. They need Python~3 with NumPy, SciPy, SymPy and mpmath and run from any directory, for example
 \begin{center}
-\small\mbox{\texttt{python3 verification/run\_all.py -{}-out reproducibility/selected-results/v1.0.1 -j~3}}
+\small\mbox{\texttt{python3 verification/run\_all.py -{}-out reproducibility/selected-results/v1.0.2 -j~3}}
 \end{center}
 which runs all of them and writes one record per script. The scripts are kept by chapter in \path{verification/chNN_<topic>/}; by origin they are:
 \begin{enumerate}[label=(\roman*),leftmargin=2.2em]
 \item \emph{Two readings} (\cref{ch:ch03_readings}): derivation scripts \texttt{r1}--\texttt{r4} and referee scripts \texttt{s1}--\texttt{s4}. The
 Grassmann-valued Dirac field is handled by an exact Grassmann jet algebra in \texttt{r1}, and independently in \texttt{s1} by polarisation, which
-encodes a quadratic Grassmann expression as an antisymmetric bilinear in two commuting fields. Nine checks are floating-point: r2-10c, r2-10d
-and the random part of r2-18; s1-15, s1-31, s1-38; s2-10b, the random part of s2-14b, and s2-15.
+encodes a quadratic Grassmann expression as an antisymmetric bilinear in two commuting fields. Nine checks are floating-point: \chk{r2-10c, r2-10d}
+and the random part of \chk{r2-18; s1-15, s1-31, s1-38; s2-10b}, the random part of \chk{s2-14b}, and \chk{s2-15}.
 \item \emph{Rest energy} (\cref{ch:ch03_readings,ch:ch04_rigidbody,ch:ch05_tower,ch:ch09_bfield}): derivation scripts \texttt{d1}--\texttt{d7} and
 referee scripts \texttt{x1}--\texttt{x7}. Spectra and Jordan structure are checked with rational data, since floating-point inputs give false
 negatives in semisimplicity tests; dynamics is integrated with relative tolerances $10^{-11}$ to $10^{-12}$, and elliptic and Mathieu quantities
@@ -93,7 +94,7 @@ was corrected and reviewed in two passes; its observational inputs were checked 
 others were not rechecked.
 \item \emph{Photon selection} (\cref{ch:ch08_photon}): derivation scripts \texttt{p1}--\texttt{p3} and the adjudication script \texttt{z2}, which
 rebuilds the $512$-dimensional realisation independently. No referee script exists for \texttt{p1} or \texttt{p2}. The global minimisations
-p2-16 and p3-22 are numerical.
+\chk{p2-16 and p3-22} are numerical.
 \item \emph{Global manuscript} (\cref{ch:ch01_clifford,ch:ch06_chiral,ch:ch07_vacuum}): the scripts \texttt{z3} and \texttt{z4} (\path{verification/ch06_chiral_matter}, \path{verification/ch07_mass_vacuum}), written to adjudicate the CORE review items; \texttt{z4} computes the Molien--Weyl counts of invariants on the
 kernel space in exact integer arithmetic.
 \item \emph{Rigid body} (\cref{ch:ch04_rigidbody}): \path{verification/ch04_rigid_body/rb1}--\texttt{rb3}, including the numerical orbital examples with
@@ -105,18 +106,21 @@ asserts a spectral gap at every rank it reads.
 \item \emph{Corrections audit} (\cref{ch:ch04_rigidbody,ch:ch05_tower,ch:ch06_chiral,ch:ch07_vacuum,ch:ch09_bfield,ch:ch12_causal}): written for version 1.0.1 in
 answer to the external reviews. \texttt{a9} and \texttt{a10} are exact certificates for statements whose decisive step had been asserted
 (\cref{thm:blockgamma,thm:table,thm:PSalg,cor:PSfamily}); \texttt{a11} is numerical, for the corrected complex structure of the kernel space and
-the strata of \cref{thm:axion}; the checks a3-9 and a3-10 became exact, c1-12 was added, c1-4 now samples $S^+$, and c2-8 derives the mass shell
-instead of inserting it. \texttt{a12} and the checks a3-11 and d7-4c record, exactly, the boundary cases and counterexamples found by a review of
-this version (\cref{prop:howmuch,d7:prop:boost,e4:prop:rotor,e5:prop:carry}), d6-8 now states $M_{\rm pair}=|\sin\varphi|$, and a11-3 adds the
+the strata of \cref{thm:axion}; the checks \chk{a3-9 and a3-10} became exact, \chk{c1-12} was added, \chk{c1-4} now samples $S^+$, and \chk{c2-8} derives the mass shell
+instead of inserting it. \texttt{a12} and the checks \chk{a3-11 and d7-4c} record, exactly, the boundary cases and counterexamples found by a review of
+this version (\cref{prop:howmuch,d7:prop:boost,e4:prop:rotor,e5:prop:carry}), \chk{d6-8} now states $M_{\rm pair}=|\sin\varphi|$, and \chk{a11-3} adds the
 condensate stratum of \cref{thm:axion}. \texttt{a13} is exact: it builds the isomorphism $\iota$ of \cref{prop:tensor} and certifies the constant $\tfrac38$
-of \cref{thm:potential}(ii).
+of \cref{thm:potential}(ii). \texttt{a14} is exact: it certifies \cref{thm:fullsecond} and \cref{tab:271} in rational arithmetic, from the kernel
+basis to the invariant blocks of the second variation. The radial-time checks \texttt{rt1}--\texttt{rt7} of \path{verification/ch12_causality} test
+\cref{sec:radial-time} and the remarks of \cref{ch:ch04_rigidbody} that follow from it.
 \end{enumerate}
 The independent review checks (\path{verification/ch15_ai_methodology}) add $22$ checks, the vacuum checks (\path{verification/ch07_mass_vacuum},
-v1--v3) $31$, the gravity and causality checks (g1--g3, c1--c2) $44$, the adversarial audit (a1--a5, \cref{app:repro}) $59$, the release audit
-(a6--a8) $20$, of which $9$ are numerical, and the corrections audit (a9--a13) $13$, of which $3$ are numerical. The complete suite, $66$ scripts, is
-run by \path{verification/run_all.py}; in the runs of \path{reproducibility/selected-results/v1.0.1/} the manifest of \cref{app:manifest} lists
-$1405$ checks, all passing, of which $171$ are numerical, and every script with an earlier recorded run reproduces its identifiers and outcomes. The
-runs record the interpreter and library versions. Of the $1405$ checks, $662$ are cited in the manuscript by identifier; \path{verification/THEOREM_CODE.tsv}
+v1--v3) $31$, the gravity and causality checks (g1--g3, c1--c2) $44$, the radial-time checks (rt1--rt7) $62$, of which $12$ are numerical, the adversarial audit (a1--a5, \cref{app:repro}) $59$, the release audit
+(a6--a8) $20$, of which $9$ are numerical, and the corrections audit (a9--a14) $19$, of which $3$ are numerical. The complete suite, $74$ scripts, is
+run by \path{verification/run_all.py}; in the runs of \path{reproducibility/selected-results/v1.0.2/} the manifest \path{verification/MANIFEST.tsv} lists
+$1473$ checks, all passing, of which $183$ are numerical, and every script with an earlier recorded run reproduces its identifiers and outcomes. The
+runs record the interpreter and library versions. Of the $1473$ checks, $697$ are cited in the manuscript by identifier, at the end of the statement they test or, for those cited in prose, in
+\path{verification/CHECK_LOCATIONS.tsv}; \path{verification/THEOREM_CODE.tsv}
 maps the others to the statements they test.
 
 \paragraph{What a passing check shows.} A \texttt{PASS} line shows that the coded assertion holds: exactly, for identities, ranks and symbolic
@@ -128,21 +132,21 @@ since derivation and referee scripts check many statements twice.
 \subsection{What has no executable evidence}
 
 \begin{enumerate}[label=(\roman*),leftmargin=2.2em]
-\item \emph{Statements without a cited check.} Of the $438$ theorems, propositions, lemmas and corollaries of the manuscript, the
+\item \emph{Statements without a cited check.} Of the $444$ theorems, propositions, lemmas and corollaries of the manuscript, the
 claim-by-claim map \path{verification/COVERAGE.tsv} lists those that cite a current check, those with a written proof in the text, and those
 that rest on the argument given where they are stated, on the review adjudication scripts \texttt{z1}--\texttt{z5}, or on a check that the
 text does not yet cite. The algebraic identities and the explicit reductions of \cref{ch:ch11_curvature,ch:ch12_causal} are checked exactly by
-the scripts of \path{verification/ch11_curvature_gravity} and \path{verification/ch12_causality} (g1--g3, c1--c2); their gravitational and causal
+the scripts of \path{verification/ch11_curvature_gravity} and \path{verification/ch12_causality} (g1--g3, c1--c2, rt1--rt7); their gravitational and causal
 readings are not, since no gravitational action, interacting causal theory or stability analysis is constructed.
 \item \emph{The vacuum analysis.} Since the audit of this version, the second variation on the tensor model, the $271$-dimensional angular
 Hessian, the random-start minimisations on $\mathcal T$ and on $\mathcal M$ and the crossing value $x_*$ are reproduced by
-\path{verification/ch07_mass_vacuum/} (v1, v2, v3), with archived seeds and tolerances; the audit found and corrected one wrong entry of
-\cref{thm:secondvar}. The minimisations remain numerical experiments, and the global statements that rest on them remain conjectures
-(\cref{prop:randomstart}). The invariant-theory multiplicities quoted after \cref{thm:potential} are certified exactly by z4-4.
+\path{verification/ch07_mass_vacuum/} (v1, v2, v3), with archived seeds and tolerances, and the second variation on all of $\mathcal M$ is also certified exactly (a14); the audit found and
+corrected one wrong entry of \cref{thm:secondvar}. The minimisations remain numerical experiments, and the global statements that rest on them remain conjectures
+(\cref{prop:randomstart}). The invariant-theory multiplicities quoted after \cref{thm:potential} are certified exactly by \chk{z4-4}.
 \item \emph{What the release audit leaves.} The electroweak statements of \cref{ch:ch07_vacuum} (\cref{prop:tensor,prop:EW,prop:rankfive,prop:bidoublet}
 and the structural part of \cref{thm:mA}) are recomputed numerically (a8), not certified exactly, except that the isomorphism $\iota$ of
-\cref{prop:tensor} and the spectral identity it carries are now certified exactly (a13-2), as is the constant $\tfrac38$ of \cref{thm:potential}(ii)
-(a13-1); the one-loop formula of
+\cref{prop:tensor} and the spectral identity it carries are now certified exactly (\chk{a13-2}), as is the constant $\tfrac38$ of \cref{thm:potential}(ii)
+(\chk{a13-1}); the one-loop formula of
 \cref{prop:coupled3} is inherited; and \cref{ex:subC} has no check.
 \item \emph{Literature.} Bibliographic data were confirmed on publisher, repository or citing pages; where only secondary confirmation was
 possible, the author's literature record says so. One attribution, the precise theorem for Howe's skew duality, could

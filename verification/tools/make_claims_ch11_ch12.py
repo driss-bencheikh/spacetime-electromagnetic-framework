@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Write the claim-level manifests of Chapters 11 and 12 (Phase 9C, 2 November 2026).
 
-    python3 verification/tools/make_claims_ch11_ch12.py [--runs reproducibility/selected-results/v1.0.1]
+    python3 verification/tools/make_claims_ch11_ch12.py [--runs reproducibility/selected-results/v1.0.2]
 
 For every check of verification/ch11_curvature_gravity and verification/ch12_causality it writes one row of CLAIMS.tsv in that directory: the manuscript
 label, the source code, the mathematical assumptions, the method, the expected output, the observed output (the PASS/FAIL line of the most
-run record given by --runs, by default reproducibility/selected-results/v1.0.1), the software dependencies, the verification status and the remaining limitations.
+run record given by --runs, by default reproducibility/selected-results/v1.0.2), the software dependencies, the verification status and the remaining limitations.
 Status vocabulary: exactly verified (an identity over the stated general parameters), verified on the stated example, numerically supported,
 conditional, obstructed (a no-go that is itself verified), unresolved. A PASS is never read as more than its coded assertion.
 """
@@ -14,7 +14,7 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-RUNS = ROOT / (sys.argv[sys.argv.index("--runs") + 1] if "--runs" in sys.argv else "reproducibility/selected-results/v1.0.1")
+RUNS = ROOT / (sys.argv[sys.argv.index("--runs") + 1] if "--runs" in sys.argv else "reproducibility/selected-results/v1.0.2")
 DEPS = "Python 3, sympy (numpy for c1-4, c1-5)"
 X = "exactly verified"
 META = {

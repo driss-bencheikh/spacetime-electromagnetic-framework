@@ -1,0 +1,43 @@
+PASS rt5-1: realisation: Clifford relations of Cl(3,3)
+--- R2-1  isotropic Dirac sector psi = A/s + n B/s
+PASS rt5-2: psi = k j0(ks) alpha - j1(ks) n.(D_x alpha) solves the 6-d massless Dirac equation (max |D psi|/|psi| = 2.0e-10, finite differences with h = 1e-5, numerical, tol 1e-6)
+     ks =     1 : |exact - clock| = |sin(ks)/(ks)| = 8.41e-01
+     ks =    10 : |exact - clock| = |sin(ks)/(ks)| = 5.44e-02
+     ks =   100 : |exact - clock| = |sin(ks)/(ks)| = 5.06e-03
+     ks =  1000 : |exact - clock| = |sin(ks)/(ks)| = 8.27e-04
+     => the 1/s term changes the solution at relative order 1/(ks): wavelength / elapsed time.
+--- R2-2  psi = A s^-a + n B s^-a gives (d_s - a/s) and (d_s + (2-a)/s): both vanish for no a
+PASS rt5-3: no common rescaling removes the radial terms
+--- R2-3  one constituent, S = R^8
+PASS rt5-4: commutant of spin(3)_+ in M8(R) has dimension 16 (= Cl(0,4) on e4, e5, e6, e1e2e3)
+PASS rt5-5: commutant of all six generators (the Dirac symbol) is the scalars: dimension 1
+     => at n = 1 no internal operator commutes with the Dirac operator, so a temporal rotation
+        can only be compensated by something that also moves x (spatial rotation) or by a gauge field.
+--- R2-4  the tower at n = 3, S3 = R^512
+PASS rt5-6: tower generators E1..E18 satisfy the Cl(9,9) relations
+PASS rt5-7: J^2 = -1, Gamma^2 = 1
+PASS rt5-8: X, Z, U: commuting symmetric traceless involutions (Theorem 6.10)
+PASS rt5-9: Tr P* = 64 (64)
+PASS rt5-10: Weyl blocks: Tr PL = Tr PR = 32
+PASS rt5-11: on the block qA = J (the clock rotation of constituent 1 is fermion number)
+PASS rt5-12: [tL_i, tL_j] = eps_ijk tL_k
+PASS rt5-13: -sum (T^L_i)^2 = 3/4 PL and T^L PR = 0 (reproduces Theorem 6.11: conventions match)
+PASS rt5-14: su(2)_L commutes with E1..E6, hence with the 6-d Dirac operator of constituent 1
+PASS rt5-15: su(2)_L commutes with P*
+PASS rt5-16: u_k = -1 x (1/2) e_i e_j close on su(2): [u1,u2] = u3 cyclically
+PASS rt5-17: u_k commute with su(2)_L
+PASS rt5-18: u1 (rotation about the clock e1) commutes with P*
+PASS rt5-19: u2, u3 (rotations that move the clock) do NOT commute with P*
+PASS rt5-20: locked rotation u_k + tL_k: invariant spinors on R^512 (dimension 64 (expected 4 x 16 = 64))
+PASS rt5-21: locked to T3_L: the survivors at the clock all have -J T3_L = +1/2 (upper member of each L doublet) (dim 16, of which -J T3 = +1/2: 16)
+PASS rt5-22: unlocked: no spinor is invariant under u_k alone
+PASS rt5-23: on im P*: ker(u1 + tL1) has dimension 16, all in PL; ker(u1 + tR1) has dimension 16, all in PR; ker u1 = 0 (dimensions (total, PL, PR): [(16, 16, 0), (16, 0, 16), (0, 0, 0)])
+--- R2-6  s^2 (d_s (w/s))^2 = (d_s w)^2 - d_s (w^2/s), exact for polynomial w
+PASS rt5-24: R4: the isotropic action reduces to the standard Klein-Gordon action of w, up to [w^2/s]
+PASS rt5-25: R4: the boundary term w^2/s -> 0 at s = 0 for regular w (w(0) = 0)
+--- R2-5  massive case
+     u = cos(w t1) cos(k x1), w^2 = k^2 + M^2, R = 0.5: future-sphere mean 0.899041, past-sphere mean 0.931056
+     u = cos(w t1) cos(k x1), w^2 = k^2 + M^2, R = 1.0: future-sphere mean 0.632422, past-sphere mean 0.741199
+     u = cos(w t1) cos(k x1), w^2 = k^2 + M^2, R = 2.0: future-sphere mean -0.006541, past-sphere mean 0.198270
+PASS rt5-26: Asgeirsson's equality fails for M != 0: for u = cos(w t1) cos(k x1), w^2 = k^2 + M^2, the two means are sin(wR)/(wR) and sin(kR)/(kR) (numerical, tol 1e-3)
+26/26 checks passed

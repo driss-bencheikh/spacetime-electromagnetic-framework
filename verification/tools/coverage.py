@@ -15,7 +15,9 @@ that are not in the manifest.
 
 What this measures is citation, not proof. A statement with a cited check is one for which some coded assertion exists; whether the
 assertion is the statement is a matter for the audit (Phase 9D). A statement with no cited check may still be proved in the text, be
-inherited from the literature, or be checked by a script that the text does not cite by identifier. Identifier ranges written in
+inherited from the literature, or be checked by a script that the text does not cite by identifier. Since version 1.0.2 the
+identifiers of a statement stand in its closing \\checks{...} line, inside its span; identifiers that version 1.0.1 cited in running prose
+outside every statement span are recorded in verification/CHECK_LOCATIONS.tsv and do not enter this count, as before. Identifier ranges written in
 the text (such as d1-4a--c) count only through the identifiers spelled out in full.
 """
 import pathlib

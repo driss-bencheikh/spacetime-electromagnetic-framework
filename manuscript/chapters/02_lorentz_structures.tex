@@ -291,9 +291,10 @@ parametrised by the clock sphere modulo $\pm$, a two-dimensional family inside t
 (i) $\pr_{\hat n}+\pr^{\perp}_{\hat n}=\pi_++\pi_-=\id$, $\pr_{\hat n}n=\hat n$, $\pr_{\hat n}s_a=s_a$, $\pr^{\perp}_{\hat n}u_a=u_a$, and the Gram matrices are
 $\operatorname{diag}(1,-1,-1,-1)$ on $(\hat n,s_1,s_2,s_3)$ and $\id$ on $(u_1,u_2)$. (ii) Since $V^-$ is nondegenerate, $E=V^-\oplus(E\cap V^+)$, and
 $E\cap V^+$ is a line on which $\eta$ is positive, spanned by a unit $\hat n$ determined up to sign.
+\checks{r2-1a, r2-1b, r2-5a}
 \end{proof}
 
-Fixed (r2-1a, symbolic for a general frame in the quaternion parametrisation of $SO(3)$; r2-1b). Taking $X$ ``in the three directions $(-,-,-)$''
+Fixed (symbolic for a general frame in the quaternion parametrisation of $SO(3)$). Taking $X$ ``in the three directions $(-,-,-)$''
 therefore leaves exactly one choice, that of a clock, and every observer of the three lengths is an $E_{\hat n}$.
 
 \paragraph{The six-momentum.} The covector $K=K_A\,dY^A$ conjugate to $Y$ has the raised form
@@ -306,7 +307,7 @@ With the phase-space form $K_A\,dY^A=E\,dt_{\hat n}-\sum_ap_a\,dx^a+\sum_aq_a\,d
 \[
 \{ct_{\hat n},E/c\}=1,\qquad \{x^a,p_b\}=-\delta_{ab},\qquad \{u^a,q_b\}=\delta_{ab},
 \]
-and all other brackets among these twelve functions vanish (fixed; r2-5a, for the clocks $e_1$, $(2,3,6)/7$ and $(-1,4,8)/9$). So $\bp$ is conjugate to the three lengths, $E/c$
+and all other brackets among these twelve functions vanish (fixed; for the clocks $e_1$, $(2,3,6)/7$ and $(-1,4,8)/9$). So $\bp$ is conjugate to the three lengths, $E/c$
 to the converted time $ct_{\hat n}$ of the clock and $q_a$ to the surplus coordinates; the relative sign between the first two is the Lorentzian lowering
 $K_{a+3}=-p_a$. This is the convention of \cref{thm:wlgauge}; the action $-Mc\int ds$ has the opposite overall
 sign, which exchanges which pair carries the minus sign and changes no equation of motion.
@@ -331,11 +332,12 @@ $\so{E_{\hat n}}\oplus\so{U_{\hat n}}$, of dimension $6+1$. (ii) $\Lambda$ commu
 =\eta(u_a,K^\sharp)$. (iii) $\eta$ is positive on $U_{\hat n}$, so contravariant and covariant components of $U_{\hat n}$ rotate alike; for an isometry $R$ the
 contragredient on $K_A$ is $R^{-\top}=\eta R\eta^{-1}$, so $K^\sharp$ moves as $Y$ and $K_A\,dY^A$ is invariant. (iv) A generator of $E_{\hat n}\wedge U_{\hat n}$
 maps $U_{\hat n}$ into $E_{\hat n}$; the example is a direct computation.
+\checks{r2-2a, r2-2b, r2-2c}
 \end{proof}
 
 Nothing here gives covariance under the whole
-of $SO(3,3)$ (r2-2a for seven clocks including $\widehat W$, the dimension count for six rational clocks; r2-2b for a finite boost and the $SO(2)$ at
-$\hat n=(2,3,6)/7$; r2-2c). Part (i) is the case $C=J(\hat n)$ of \cref{thm:selector}(iii).
+of $SO(3,3)$ (for seven clocks including $\widehat W$, the dimension count for six rational clocks; for a finite boost and the $SO(2)$ at
+$\hat n=(2,3,6)/7$). Part (i) is the case $C=J(\hat n)$ of \cref{thm:selector}(iii).
 
 \begin{proposition}[The clock, the surplus plane and $J(\hat n)$]
 \label{r2:prop:J}
@@ -357,10 +359,11 @@ $\Omega_{-\hat n}=-\Omega_{\hat n}$ for $\Omega_{\hat n}:=ns_1s_2s_3$, so that $
 commute, so $J(\hat n)^2=I_T^2\hat n^2=-|\hat n|^2$; $I_T$ and $\hat n$ both commute with $\hat n$ and both anticommute with each $s_a$. (iii) $nu_1u_2$ is the volume element of
 an oriented orthonormal frame of $V^+$, which is $\det(\hat n,u_1,u_2)\,e_1e_2e_3=I_T$; then $u_1u_2=\hat n^{-1}I_T=\hat nI_T=I_T\hat n$. (iv) $\pr_{\hat n}$ is even in $\hat n$,
 $J$ and $\Omega$ are odd.
+\checks{r2-3a, r2-3c, r2-3b, r2-3d}
 \end{proof}
 
-Checks: r2-3a and r2-3c for symbolic $\hat n$, r2-3b for a
-symbolic frame, r2-3d). The formula $J(\hat n)=I_T\hat n$ is the identity $J=\gamma^0T$ of \cref{rem:ambient} with $\gamma^0=\hat n$. Item (iv) says that time orientation and the sign of the complex structure are tracked together.
+Checked for symbolic $\hat n$ and for a
+symbolic frame (Appendix~D). The formula $J(\hat n)=I_T\hat n$ is the identity $J=\gamma^0T$ of \cref{rem:ambient} with $\gamma^0=\hat n$. Item (iv) says that time orientation and the sign of the complex structure are tracked together.
 
 \begin{theorem}[The selected complex structure at every clock]
 \label{r2:thm:i}
@@ -380,10 +383,11 @@ A rotor $R$ of $\mathrm{Spin}(V^+)$ with $R\hat nR^{-1}$ prescribed exists for e
 blade rule, $\Ad_R$ fixes $s_1,s_2,s_3$ and $I_T$. It therefore carries $(e_1,e_2,e_3)$ to an oriented frame $(\hat n,u_1,u_2)$, $\lint(e_1)$ to $\lint(\hat n)$,
 $e_2e_3$ to $u_1u_2=J(\hat n)$ and $\Omega$ to $\Omega_{\hat n}$. Conjugation is an automorphism of $M_8(\R)$, so (i) and (ii) are \cref{thm:i} and \cref{rem:ambient} transported. For (ii), $I_T$ commutes with $u_a$ and anticommutes with $\Omega_{\hat n}$. (iii) $\hat n$ commutes with $I_T$ and $\hat n^2=\id$; the square of
 $H_{\hat n}$ is that of equation~\cref{eq:Hp} with $\gamma^0=\hat n$.
+\checks{r2-4a,b, r2-4c, r2-4d}
 \end{proof}
 
-Fixed. Each part is checked directly, not only through the transport: r2-4a,b compute the commutants and solve $x^2=-\id$ exactly at
-$\hat n=e_1,e_2,(1,2,2)/3,(2,3,6)/7,(-1,4,8)/9$; r2-4c is symbolic in a general frame; r2-4d checks the transport by the rotor
+Fixed. Each part is checked directly, not only through the transport: checks compute the commutants and solve $x^2=-\id$ exactly at
+$\hat n=e_1,e_2,(1,2,2)/3,(2,3,6)/7,(-1,4,8)/9$; another is symbolic in a general frame; a third verifies the transport by the rotor
 $\cos\frac\theta2-\sin\frac\theta2\,e_1e_2$. So the Dirac spinor read by the clock $\hat n$ has imaginary unit $J(\hat n)$, its sign fixed by the orientation of
 $V^+$ and of $\hat n$, and its energy for momentum $\bp$ is the $E$ of the four-momentum below. The commutant conditions therefore hold at every clock $\hat n$. That the mass form does not depend on the clock is consistent with \cref{cor:fullmass}, where
 $T=e_1e_2e_3$ is the mass kernel invariant under all of $\so{3,3}$.
@@ -394,9 +398,10 @@ The sign triple has three meanings in the arena, and only the first bears on the
 here (interpretive: a reading of the question). (b) The sign sector $(-,-,-)$ of the temporal $\R^3$, which was proposed, in an earlier and superseded version of the programme, as the carrier of the Lorentzian interior: by
 \cref{r2:prop:J}(iv) the clocks of that sector give the same four-planes and surplus planes as those of the Fisher--Rao octant $(+,+,+)$, with the
 opposite time orientation, the opposite energy and the opposite complex structure, so the sector carries nothing the Fisher--Rao octant does not
-(fixed). (c) In the spinor module the joint eigenline of the pole operators with signs $(-,-,-)$ is the filled Fock line $N=3$ (r2-0b), a spinor and not a
+(fixed). (c) In the spinor module the joint eigenline of the pole operators with signs $(-,-,-)$ is the filled Fock line $N=3$, a spinor and not a
 direction of $V$. The octant readings are the subject of \cref{r3:sec:main}.
 \end{remark}
+\checks{r2-0b}
 
 
 \subsection{The clock reduction is an assumption}
@@ -471,6 +476,12 @@ and $J=\gamma^0T$ is recovered from the clock and the temporal orientation, up t
 tower the commutant of the gamma matrices alone acquires a matrix multiplicity algebra; at $n=3$ the Lorentz commutant is
 $M_{128}(\C)$, whose own complex structure is $\Omega$ and not $\wI$ (\cref{prop:config}). Selection tracks the conditions imposed,
 and every uniqueness statement in this paper is made with them.
+
+That a time--time bivector can act as the imaginary unit, or as the charge, of relativistic field equations has precedents. Carroll
+\cite{Carroll04} takes $i$ to be the bivector of the two temporal directions transverse to the observed time in signature $(3,3)$. Arcod\'{\i}a
+and Bellini \cite{ArcodiaBellini19}, in $\Cl(2,3)$, identify particle and antiparticle states at rest with eigenstates of the rotation in
+the plane of the two times, tied to the $U(1)$ charge. What \cref{thm:i} adds is the selection of $\pm\wI$ by the stated commutation
+conditions, at every rung.
 \end{remark}
 
 That the imaginary unit is not adjoined but read off the algebra is the cleanest structural result at one constituent. It has an
@@ -580,7 +591,7 @@ is old \cite{Hestenes67}; what is specific here is that the bivector is the surp
 
 \cref{sec:dirac} fixes the kernels and the conditions they must meet, not a normalised Lagrangian: the mass form $T=\gamma^0J$
 is antisymmetric, the kinetic kernels $K^\mu=(\gamma^0J)(J\gamma^\mu)=-\gamma^0\gamma^\mu$ are symmetric with $K^0=-\id$, and
-$(\gamma^0J)\gamma^\mu$ is antisymmetric (\cref{prop:kernels1}; r1-14, which also checks $T^2=-\id$, $[K^\mu,J]=[T,J]=0$ and that
+$(\gamma^0J)\gamma^\mu$ is antisymmetric (\cref{prop:kernels1}; which also checks $T^2=-\id$, $[K^\mu,J]=[T,J]=0$ and that
 $K^\mu J$ is antisymmetric). The normalised one-constituent Lagrangian is that of \cref{mb:massless}(iii). For a real Grassmann
 field $\psi:\R^{1,3}\to S\otimes\Lambda$, in Heaviside--Lorentz units with $\hbar=c=1$,
 \begin{equation}
@@ -590,7 +601,7 @@ D_\mu=\partial_\mu+qA_\mu J ,
 \end{equation}
 the real form of $\bar\psi(i\gamma^\mu D_\mu-m)\psi$ with $J$ in the place of $i$ \cite{Hestenes67}, the charge $q$ being dimensionless in
 these units ($D_\mu=\partial_\mu+\tfrac q\hbar A_\mu J$ with $[q]=\mathrm C$ in SI); in SI units the density is
-$\tfrac12\hbar c\,\psi^{\!\top}(K^\mu\partial_\mu-\tfrac{mc}\hbar T)\psi$ with $x^0=ct$ and $[\psi]=\mathrm m^{-3/2}$ (r1-36).
+$\tfrac12\hbar c\,\psi^{\!\top}(K^\mu\partial_\mu-\tfrac{mc}\hbar T)\psi$ with $x^0=ct$ and $[\psi]=\mathrm m^{-3/2}$.
 
 \begin{proposition}[The real Dirac field]
 \label{r1:prop:dirac}
@@ -609,7 +620,8 @@ $\partial_\mu\Theta^\mu{}_\nu=-(\partial_\nu\psi)^{\!\top}\mathcal E_D$ identica
 $\Theta^0{}_0=\tfrac12\psi^{\!\top}\bigl(\gamma^0\gamma^a\partial_a+mT\bigr)\psi$; on a mode with $\partial_a\psi=Jp_a\psi$ it is
 $\tfrac12\psi^{\!\top}JH(p)\psi$, with $H(p)=\gamma^0\gamma^ap_a+m\gamma^0$ the free Hamiltonian of equation~\cref{eq:Hp}.
 \item On shell $\Theta^{\mu\nu}-\Theta^{\nu\mu}=\partial_\rho S^{\rho\mu\nu}$ with the totally antisymmetric spin tensor
-$S^{\rho\mu\nu}=\tfrac14\psi^{\!\top}\gamma^0\gamma^{[\rho}\gamma^\mu\gamma^{\nu]}\psi$, so the Belinfante tensor
+$S^{\rho\mu\nu}=\tfrac14\psi^{\!\top}\gamma^0\gamma^{[\rho}\gamma^\mu\gamma^{\nu]}\psi$, where the antisymmetrisation has unit weight (the
+mean over the $3!$ orderings with signs), so that $\gamma^{[\rho}\gamma^\mu\gamma^{\nu]}=\gamma^\rho\gamma^\mu\gamma^\nu$ for distinct indices and $0$ otherwise; the Belinfante tensor
 $T_B^{\mu\nu}=\Theta^{\mu\nu}-\tfrac12\partial_\rho S^{\rho\mu\nu}=\tfrac14\psi^{\!\top}(K^\mu\partial^\nu+K^\nu\partial^\mu)\psi-\eta^{\mu\nu}L_D$ is
 symmetric, conserved on shell, and has $T_B^{00}=\Theta^{00}$.
 \end{enumerate}
@@ -618,11 +630,34 @@ symmetric, conserved on shell, and has $T_B^{00}=\Theta^{00}$.
 \begin{proof}
 For a Grassmann $\psi$, $\psi^{\!\top}M\delta\psi=\delta\psi^{\!\top}M\psi$ when $M$ is antisymmetric and $\psi^{\!\top}A\partial\delta\psi=
 \partial(\psi^{\!\top}A\delta\psi)+\delta\psi^{\!\top}A^{\!\top}\partial\psi$; collecting the left variations gives (i), which the jet algebra
-confirms for random integer kernels (r1-15). (ii) $K^\mu=TJ\gamma^\mu$ and $T$ is invertible (r1-16). (iii) $(K^\mu J)^{\!\top}=-K^\mu J$,
+confirms for random integer kernels (Appendix~D). (ii) $K^\mu=TJ\gamma^\mu$ and $T$ is invertible. (iii) $(K^\mu J)^{\!\top}=-K^\mu J$,
 and $\partial_\mu j^\mu=\psi^{\!\top}K^\mu J\partial_\mu\psi=\psi^{\!\top}J(\mathcal E_D+mT\psi)$ with $\psi^{\!\top}JT\psi=0$ because $JT$ is
-symmetric (r1-17). (iv) Exchanging Grassmann factors and using the symmetry of $K^\mu$;
-$\gamma^0\gamma^aJ=J\gamma^0\gamma^a$ and $mT=Jm\gamma^0$ give the mode form (r1-18). (v) The coefficient $\tfrac14$ is solved
-for, and the identity holds for all six pairs $(\mu,\nu)$ after the time derivatives are eliminated with the field equation (r1-19).
+symmetric. (iv) Exchanging Grassmann factors and using the symmetry of $K^\mu$;
+$\gamma^0\gamma^aJ=J\gamma^0\gamma^a$ and $mT=Jm\gamma^0$ give the mode form. (v) Take $q=0$, as in (ii), and $\mu\neq\nu$; write
+$\Gamma^{\rho\mu\nu}=\gamma^{[\rho}\gamma^\mu\gamma^{\nu]}$. Since $K^\mu=-\gamma^0\gamma^\mu$,
+\[
+\Theta^{\mu\nu}-\Theta^{\nu\mu}=\tfrac12\bigl(\psi^{\!\top}\gamma^0\gamma^\nu\partial^\mu\psi-\psi^{\!\top}\gamma^0\gamma^\mu\partial^\nu\psi\bigr).
+\]
+Three facts are used: $\gamma^0\gamma^\rho$ is symmetric (it is $-K^\rho$); $J$ is antisymmetric and commutes with every $\gamma^\mu$; and
+for Grassmann $\psi$, $(\partial\psi)^{\!\top}M\psi=-\psi^{\!\top}M^{\!\top}\partial\psi$. The Clifford relations give, for $\mu\neq\nu$,
+\[
+\Gamma^{\rho\mu\nu}=\gamma^\rho\gamma^\mu\gamma^\nu-\eta^{\rho\mu}\gamma^\nu+\eta^{\rho\nu}\gamma^\mu
+=\gamma^\mu\gamma^\nu\gamma^\rho+\eta^{\mu\rho}\gamma^\nu-\eta^{\nu\rho}\gamma^\mu .
+\]
+Use the first form in the term where $\partial_\rho$ acts on the left factor and the second where it acts on the right:
+\[
+\partial_\rho S^{\rho\mu\nu}=\tfrac14\Bigl[(\gamma^0\gamma^\rho\partial_\rho\psi)^{\!\top}\gamma^\mu\gamma^\nu\psi
++\psi^{\!\top}\gamma^0\gamma^\mu\gamma^\nu\,\gamma^\rho\partial_\rho\psi\Bigr]
++\tfrac12\bigl(\psi^{\!\top}\gamma^0\gamma^\nu\partial^\mu\psi-\psi^{\!\top}\gamma^0\gamma^\mu\partial^\nu\psi\bigr).
+\]
+On shell $\gamma^\rho\partial_\rho\psi=-mJ\psi$ by (ii), so the bracket is
+$\tfrac m4\bigl[\psi^{\!\top}J\gamma^0\gamma^\mu\gamma^\nu\psi-\psi^{\!\top}\gamma^0\gamma^\mu\gamma^\nu J\psi\bigr]=0$, and
+$\partial_\rho S^{\rho\mu\nu}=\Theta^{\mu\nu}-\Theta^{\nu\mu}$; the factor $\tfrac14$ is the one that makes the two sides agree. Then
+$T_B^{\mu\nu}=\Theta^{\mu\nu}-\tfrac12(\Theta^{\mu\nu}-\Theta^{\nu\mu})$ is the symmetric part of $\Theta$, which is the stated
+expression; $\partial_\mu T_B^{\mu\nu}=\partial_\mu\Theta^{\mu\nu}-\tfrac12\partial_\mu\partial_\rho S^{\rho\mu\nu}$ vanishes on shell, the second
+term because $S$ is antisymmetric in $\rho,\mu$; and $S^{\rho00}=0$ gives $T_B^{00}=\Theta^{00}$. The identity is also checked for all six
+pairs $(\mu,\nu)$ in the jet algebra.
+\checks{r1-15, r1-16, r1-17, r1-18, r1-19, r1-37}
 \end{proof}
 
 Item (i) is fixed and turns the admissibility conditions of \cref{prop:kernels1} into a theorem of the variation: a Grassmann field
@@ -632,10 +667,10 @@ $\gamma^\mu\partial_\mu\psi=-mJ\psi$ follows from $K^0=-\id$ and $T=\gamma^0J$, 
 (iv)--(v) are inherited \cite{Belinfante40,WeinbergQFT}. Equation~\cref{eq:Saction}, on the rank-$64$ block of $P_*$ in the
 three-constituent module, uses the kinetic kernels $P_*\gamma^0\gamma^\mu P_*$, which are minus the compressed $K^\mu$, with $K^0=+\id$ on its
 block, and the Yukawa term $+\tfrac y2\psi^{\!\top}\Phi\psi$ in place of a mass term: with $y\Phi$ in the place of $mT$ its fermion Lagrangian is
-minus \eqref{r1:eq:LD}, and its field equation $P_*\gamma^0\gamma^\mu P_*D_\mu\psi+y\Phi\psi=0$ has the same form (r1-16). For Grassmann
+minus \eqref{r1:eq:LD}, and its field equation $P_*\gamma^0\gamma^\mu P_*D_\mu\psi+y\Phi\psi=0$ has the same form. For Grassmann
 fields $\Theta^0{}_0$ is not a number, and the sign of the energy is decided only after quantisation. On the state space that
 \crefrange{thm:module}{thm:spectra} construct from outside the real module, the one-momentum Hamiltonian has the spectrum
-$\{0,\pm E,\pm2E\}$ with multiplicities $6,4,4,1,1$, symmetric about zero and bounded below (r1-37); a positive energy requires measuring
+$\{0,\pm E,\pm2E\}$ with multiplicities $6,4,4,1,1$, symmetric about zero and bounded below; a positive energy requires measuring
 it from the lowest state, the usual choice of vacuum.
 
 % --- source: tex/s05_discrete#0 ((head))

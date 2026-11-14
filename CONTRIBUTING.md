@@ -6,7 +6,7 @@ Challenges to this work are welcome. The most useful contribution is a report of
 
 Open an [issue](https://github.com/driss-bencheikh/spacetime-electromagnetic-framework/issues) and include:
 
-1. **Where.** The version (currently 1.0.1), the theorem, proposition, lemma, corollary, definition or equation number, and the printed
+1. **Where.** The version (currently 1.0.2), the theorem, proposition, lemma, corollary, definition or equation number, and the printed
    page number of the PDF in `release/`.
 2. **What kind of problem.** One of the categories used in [`docs/errata.md`](docs/errata.md):
    - **Error**: a statement false as written;

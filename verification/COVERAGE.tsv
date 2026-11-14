@@ -32,7 +32,7 @@ file	environment	label	provenance	exact_checks	numerical_checks	written_proof	ci
 02_lorentz_structures	example	ex:Hp	tex/s04_dirac	0	0	no	no		
 02_lorentz_structures	proposition	r1:prop:dirac	two_readings/r1_lagrangians	6	0	yes	no		r1-15 r1-16 r1-17 r1-18 r1-19 r1-37
 02_lorentz_structures	theorem	thm:C	tex/s05_discrete	0	0	yes	no		
-02_lorentz_structures	corollary	(unlabelled, line 677)	tex/s05_discrete	0	0	no	no		
+02_lorentz_structures	corollary	(unlabelled, line 712)	tex/s05_discrete	0	0	no	no		
 02_lorentz_structures	theorem	thm:PT	tex/s05_discrete	0	0	no	no		
 02_lorentz_structures	theorem	thm:CPT	tex/s05_discrete	0	0	no	no		
 02_lorentz_structures	proposition	prop:gauge1	tex/s05_discrete	0	0	no	no		
@@ -173,7 +173,7 @@ file	environment	label	provenance	exact_checks	numerical_checks	written_proof	ci
 04_rigid_body	proposition	cl:omega	tex/s17b_rest	0	0	yes	no		
 04_rigid_body	corollary	cl:flat	tex/s17b_rest	0	0	yes	no		
 04_rigid_body	proposition	cl:budget	tex/s17b_rest	0	0	yes	no		
-04_rigid_body	proposition	mb:restflow	tex/s17b_rest	0	0	yes	no		
+04_rigid_body	proposition	mb:restflow	tex/s17b_rest	3	0	yes	no		rt7-1 rt7-2 rt7-3
 04_rigid_body	proposition	cl:norel	tex/s17b_rest	0	0	yes	no		
 04_rigid_body	proposition	cl:scalings	tex/s17b_rest	0	0	yes	no		
 04_rigid_body	proposition	cl:noscale	tex/s17b_rest	0	0	yes	yes		
@@ -227,7 +227,7 @@ file	environment	label	provenance	exact_checks	numerical_checks	written_proof	ci
 05_clifford_tower	proposition	e2:prop:bogo	emergence/e2_processes	1	2	yes	no		e2-14 e2-16 y2-17
 05_clifford_tower	proposition	e2:prop:copyboost	emergence/e2_processes	0	1	yes	no		e2-17
 05_clifford_tower	proposition	e2:prop:invstates	emergence/e2_processes	1	0	yes	no		e2-18
-05_clifford_tower	theorem	e2:thm:invnumber	emergence/e2_processes	17	9	yes	no		e2-1 e2-10 e2-11 e2-12 e2-13 e2-14 e2-16 e2-17 e2-18 e2-19 e2-2 e2-20 e2-21 e2-22 e2-23 e2-25 e2-26 e2-3 e2-4 e2-5 e2-6 e2-7 e2-8 e2-9 y2-8 z1-2a
+05_clifford_tower	theorem	e2:thm:invnumber	emergence/e2_processes	4	0	yes	no		e2-19 e2-20 e2-21 e2-22
 05_clifford_tower	proposition	e2:prop:hop	emergence/e2_processes	1	2	yes	no		e2-23 e2-24 e2-25
 05_clifford_tower	theorem	d6:thm:balance	rest_energy/d6_pair	2	0	yes	no		d6-1a d6-1c
 05_clifford_tower	corollary	d6:cor:nopair	rest_energy/d6_pair	1	0	yes	no		d6-3
@@ -286,7 +286,7 @@ file	environment	label	provenance	exact_checks	numerical_checks	written_proof	ci
 07_mass_vacuum	theorem	thm:subfs	tex/s18_subfields	0	0	no	no		
 07_mass_vacuum	theorem	thm:subfock	tex/s18_subfields	0	0	yes	no		
 07_mass_vacuum	example	ex:subC	tex/s18_subfields	0	0	no	no		
-07_mass_vacuum	theorem	thm:kernelspace	tex/s19_kernels	0	4	yes	no		a11-1 v2-1 v2-3 z3-8
+07_mass_vacuum	theorem	thm:kernelspace	tex/s19_kernels	1	4	yes	no		a11-1 a14-1 v2-1 v2-3 z3-8
 07_mass_vacuum	theorem	thm:symcrit	tex/s19_kernels	0	0	yes	no		
 07_mass_vacuum	proposition	prop:fermionnumber	tex/s19_kernels	0	0	no	no		
 07_mass_vacuum	proposition	prop:coupled3	tex/s19_kernels	1	0	no	yes		a6-3
@@ -300,7 +300,7 @@ file	environment	label	provenance	exact_checks	numerical_checks	written_proof	ci
 07_mass_vacuum	theorem	thm:tracepot	tex/s20_selection	0	0	no	no		
 07_mass_vacuum	theorem	thm:oneloop1013	tex/s20_selection	0	4	no	no		v1-12 v1-13 v1-14 v3-2
 07_mass_vacuum	proposition	prop:LR	tex/s20_selection	0	1	no	no		v2-10
-07_mass_vacuum	theorem	thm:fullsecond	tex/s20_selection	1	2	no	no		v2-4 v2-8 v2-9
+07_mass_vacuum	theorem	thm:fullsecond	tex/s20_selection	3	2	no	no		a14-2 a14-6 v2-4 v2-8 v2-9
 07_mass_vacuum	proposition	prop:randomstart	tex/s20_selection	0	2	no	no		v3-3 v3-7
 07_mass_vacuum	theorem	thm:compat	tex/s21_matter	0	0	no	yes		
 07_mass_vacuum	proposition	prop:EW	tex/s21_matter	0	4	no	yes		a8-2 a8-3 a8-4 a8-5
@@ -464,3 +464,10 @@ file	environment	label	provenance	exact_checks	numerical_checks	written_proof	ci
 12_causality	corollary	cor:weak	tex/s30_constraints	0	0	no	yes	inherited	
 12_causality	theorem	thm:ghostvec	tex/s30_constraints	1	0	no	no		g2-7
 12_causality	proposition	prop:wltau	tex/s30_constraints	1	0	yes	no		c2-8
+12_causality	proposition	prop:radial-reduction	tex/s30_constraints	3	0	yes	no		rt1-1 rt5-24 rt5-25
+12_causality	proposition	prop:radial-light-cone	tex/s30_constraints	1	5	no	no		rt1-2 rt2-2 rt2-3 rt2-4 rt2-5 rt5-26
+12_causality	proposition	prop:radial-modes	tex/s30_constraints	0	2	no	no		rt2-1 rt2-6
+12_causality	proposition	prop:radial-no-cone	tex/s30_constraints	2	0	yes	no		rt3-4 rt3-5
+12_causality	proposition	prop:radial-spinor-n1	tex/s30_constraints	7	1	no	no		rt3-1 rt3-2 rt3-3 rt3-6 rt5-2 rt5-3 rt5-4 rt5-5
+12_causality	theorem	thm:radial-locking	tex/s30_constraints	2	0	no	no		rt5-23 rt5-6
+12_causality	theorem	thm:radial-dynamics	tex/s30_constraints	3	2	yes	no		rt6-1 rt6-10 rt6-11 rt6-12 rt6-13

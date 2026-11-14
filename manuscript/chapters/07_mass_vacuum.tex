@@ -235,8 +235,8 @@ symmetry & broken by a mass? & where\\
 \midrule
 interior Lorentz $\lint$ & no: $P^2$ and $T$ are invariant; the little group of a momentum is three-dimensional with or without mass & inherited
 \cite{WeinbergQFT}; \cref{sec:energy}\\
-frame Lorentz $\lG$ & no: $q$ is invariant; the stabiliser of a nonzero field point is two-dimensional with or without $q$ & inherited
-\cite{PenroseRindler84}; \cref{sec:energy}\\
+frame Lorentz $\lG$ & no: $q$ is invariant; the stabiliser of a nonzero field point is two-dimensional with or without $q$ & fixed
+(\cref{thm:axis}); background \cite{PenroseRindler84}; \cref{sec:energy}\\
 $\mathrm{Spin}(3,3)$ & no: $T$ is invariant; the kinetic term keeps seven dimensions & fixed; \cref{cor:fullmass}, \cref{mb:Tinv}\\
 duality $U(1)_G$ & yes, to $\{\pm\id\}$ on Lorentz orbits, exactly when $q\neq0$; for a configuration, not a vacuum & inherited; \cref{sec:orth,sec:energy}\\
 axial $U(1)_\Omega$ & yes, to $\{\pm\id\}$ & inherited; \cref{prop:massangle,prop:gauge1}, \cref{mb:massless}\\
@@ -446,7 +446,7 @@ algebra $\mathfrak g_I=\langle J,\Omega,e_2\Omega,e_3\Omega\rangle=\uu1_\Omega\o
 
 \noindent Every entry is a finite computation on the $64$ blades of $\Cl(3,3)$: the kernel conditions are diagonal on blades, $\mathfrak g_W$ is the
 commutant of $\so W$ in the kernel-preserving algebra, and the decomposition and the invariant kernels follow from the commutant of $\mathfrak g_W$ on
-$\mathcal M_W$. Executable check: a6-1 (exact symbolic or integer arithmetic; \cref{app:methods}).
+$\mathcal M_W$. \checks{a6-1; exact}
 
 \begin{corollary}[The full algebra has one mass term]
 \label{cor:fullmass}
@@ -727,10 +727,11 @@ A kernel commuting with $\Gamma$ preserves the two chirality halves, which carry
 $\Gamma$ exchanges them. A bilinear in two $(\mathbf4,\mathbf2,\mathbf1)$ is an $\su2_R$ singlet and one in two $(\mathbf4,\mathbf1,\mathbf2)$ an $\su2_L$ singlet, while a
 bilinear between the halves is a doublet of both. So $(\mathbf{15},\mathbf2,\mathbf2)$ and $(\mathbf1,\mathbf2,\mathbf2)$ are of the second type and the others of
 the first, and $60+60+24=144$ and $120+8=128$ agree with the counts. The dimension, the components with their Casimir labels and types,
-and $\Phi_0$ are checked in v2-1 to v2-3 and z3-8, and the complex structure $\widetilde{\mathcal C}$ with its cubic trace in a11-1. A complex structure
+and $\Phi_0$ are checked (Appendix~D), the dimension $272$ also exactly, from the $2176$ blade compressions of (i), and the complex structure $\widetilde{\mathcal C}$ with its cubic trace exactly (Appendix~D). A complex structure
 that acts as $J$ on the Majorana-type kernels and as $\widetilde{\mathcal C}$ on the Dirac-type ones also preserves $\mathcal M$ and commutes with the $23$
 generators, but it gives both tens the same conjugation and a cubic trace $\pm1152$, so it does not realise a branching of $\mathrm{Sym}^2(\mathbf{16})$ or of its
 conjugate.
+\checks{v2-1 to v2-3, z3-8, a14-1, a11-1}
 \end{proof}
 
 \begin{figure}[t]
@@ -858,7 +859,7 @@ $\{K^i,\Phi_0\}=0$ and $-\Phi_0^2=P_\nu$,
 \mathcal H(p)^2=|p|^2+y^2r^2P_\nu :
 \end{equation}
 one Majorana fermion, the right-handed neutrino, with four real components and mass $|y|r$, and sixty massless real components.
-Executable check: a6-3 for the three identities used here (exact symbolic or integer arithmetic; \cref{app:methods}). The Euler--Lagrange
+\checks{a6-3 for the three identities used here; exact} The Euler--Lagrange
 equations are a direct variation of \eqref{eq:Saction}, and \eqref{eq:V1} is the inherited Coleman--Weinberg formula; neither is the subject of a check.
 
 \Cref{thm:symcrit} settles stationarity for the whole coupled quantum system along $\Phi_0$. Which orbit is the \emph{minimum} is decided by the
@@ -900,15 +901,15 @@ N:=\Tr\Phi^{\!\top}\Phi=4|S|^2,\qquad Q:=\Tr(\Phi^{\!\top}\Phi)^2=4\Tr(S^\dagger
 \]
 \end{proposition}
 
-\noindent Executable check: a8-1 (numerical; \cref{app:methods}). It recomputes that the component is $J$-invariant of dimension $60$, that its
+\checks{a13-2; a8-1 (numerical)} It recomputes that the component is $J$-invariant of dimension $60$, that its
 Pati--Salam commutant is spanned by $\id$ and $J$, so that it is irreducible over $\C$ and $\iota$ is unique up to a complex scale, which the normalisation
 fixes up to a phase, that $\Phi_0$ lies in it with $\Phi_0^{\!\top}\Phi_0=P_\nu$, and that $\Phi^{\!\top}\Phi$ is supported on $\Gamma=+1$ with every eigenvalue
-four times. The map $\iota$ is explicit and checked exactly in a13-2. On the $\Gamma=+1$ half $V_+$ of the block, with $J$ as the imaginary unit, an
+four times. The map $\iota$ is explicit and checked exactly (Appendix~D). On the $\Gamma=+1$ half $V_+$ of the block, with $J$ as the imaginary unit, an
 intertwiner $U$ identifies $V_+$ with $\C^2\otimes\C^4\otimes\C^2$ (Lorentz Weyl index, colour, $\su2_R$), as a scaled isometry. In this basis every kernel
 of the component is the real antilinear map $v\mapsto(\varepsilon\otimes S)\bar v$, $\varepsilon=\bigl(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\bigr)$, with
 $S\in\mathcal T$, and $\iota(\Phi)=S$. Then $\Phi^{\!\top}\Phi$ is the realification of $\id_2\otimes SS^\dagger$, whose eigenvalues are those of $S^\dagger S$,
 each four times; $\Tr\Phi^{\!\top}\Phi=4|S|^2$ holds exactly on a basis, and $\iota(\Phi_0)$ is of rank one with $\BmL=-2$, $T^R_3=1$, the tensor $S_0$ up to
-scale (a13-2, exact).
+scale (exact).
 
 Let $P_1,\dots,P_5$ be the orthogonal projectors of $\mathrm{Sym}^2\mathcal T$ onto its five irreducible components
 \[
@@ -936,18 +937,19 @@ $S=\id_4\otimes\id_2$.
 under fermion number if and only if $\kappa=0$. $\mathcal D$ has $\BmL=0$ and fermion number $8$, hence baryon number $2$.
 \end{enumerate}
 \end{theorem}
+\checks{a13-1, v1-5, v1-6, v1-7, z4-4}
 
 The bound in (ii) follows from Schur's lemma. The $(\mathbf{20}',\mathbf1)$ component carries, up to scale, one invariant complex-bilinear symmetric
 form $\beta$; $\mathcal D(S)=c\,\beta(w,w)$ with $w$ the $(\mathbf{20}',\mathbf1)$ component of $S\otimes S$; and $\beta^\dagger\beta$ commutes with the irreducible action,
 so all singular values of $\beta$ are equal and $|\mathcal D(S)|\le|c|\,\sigma\,|w|^2=|c|\,\sigma\,I_4(S)$. The constant is computed exactly
-(a13-1): the $(\mathbf{20}',\mathbf1)$ component is the $\su2_R$ singlet $\varepsilon_{su}\varepsilon_{tv}+\varepsilon_{sv}\varepsilon_{tu}$ times the tensors of
+(Appendix~D): the $(\mathbf{20}',\mathbf1)$ component is the $\su2_R$ singlet $\varepsilon_{su}\varepsilon_{tv}+\varepsilon_{sv}\varepsilon_{tu}$ times the tensors of
 $\mathrm{Sym}^2(\mathrm{Sym}^2\C^4)$ with vanishing total symmetrisation, which has an integer basis; on it the matrix $Q$ of the quartic form and the Gram
 matrix $G$ satisfy $QG^{-1}Q=(\tfrac38)^2G$, so $|c|\sigma=\tfrac38$, and $\mathcal D(\id_4\otimes\id_2)=4$, $I_4(\id_4\otimes\id_2)=\tfrac{32}3$, so equality holds
-there (also v1-5, v1-6 in floating point). The invariance and the phase degree of $\mathcal D$ are checked in v1-5,
-the vanishing of $\mathcal D$ to second order at $S_0$ in v1-7.
+there (also in floating point). The invariance and the phase degree of $\mathcal D$ are checked (Appendix~D),
+the vanishing of $\mathcal D$ to second order at $S_0$ (Appendix~D).
 
 The trivial representation occurs in $\mathcal T\otimes\bar{\mathcal T}$, $\mathrm{Sym}^2\mathcal T$, $\mathrm{Sym}^3\mathcal T$, $\mathrm{Sym}^2\mathcal T\otimes\bar{\mathcal T}$,
-$\mathrm{Sym}^4\mathcal T$, $\mathrm{Sym}^3\mathcal T\otimes\bar{\mathcal T}$ and $\mathrm{Sym}^2\mathcal T\otimes\mathrm{Sym}^2\bar{\mathcal T}$ with multiplicities $1,0,0,0,1,0,5$ (z4-4, exact),
+$\mathrm{Sym}^4\mathcal T$, $\mathrm{Sym}^3\mathcal T\otimes\bar{\mathcal T}$ and $\mathrm{Sym}^2\mathcal T\otimes\mathrm{Sym}^2\bar{\mathcal T}$ with multiplicities $1,0,0,0,1,0,5$ (exact),
 which is the content of the theorem. The phase of $\kappa$ can be removed by $S\mapsto e^{i\alpha}S$, so only $|\kappa|$ matters. The contraction of four
 $(\mathbf{10},\mathbf1,\mathbf3)$ fields with two $SU(4)$ $\epsilon$ tensors is the baryon-number-violating coupling of Pati--Salam models through which diquark
 components mediate neutron--antineutron oscillation \cite{MohapatraMarshak80,ChackoMohapatra99}.
@@ -960,8 +962,9 @@ Schur--Weyl duality on $(\C^4)^{\otimes4}\otimes(\C^2)^{\otimes4}$. The second c
 For $S\in\mathcal T\setminus0$ the following are equivalent: $S\otimes S$ lies in $(\mathbf{35},\mathbf5)$; $\Tr(S^\dagger S)^2=|S|^4$; $\operatorname{rank}S=1$;
 $S=(a\otimes b)(a\otimes b)^{\!\top}$ with $a\in\C^4$, $b\in\C^2$; $S$ lies on the orbit $\mathcal O_{\rm hw}$ of $\C^\times S_0$.
 \end{lemma}
+\checks{v1-3}
 
-This is the Kostant--Lichtenstein description of the highest-weight orbit by quadrics \cite{Lichtenstein82} (checked in v1-3). On $\mathcal O_{\rm hw}$ the colour factor of $S$
+This is the Kostant--Lichtenstein description of the highest-weight orbit by quadrics \cite{Lichtenstein82} (checked in Appendix~D). On $\mathcal O_{\rm hw}$ the colour factor of $S$
 has rank one, so $\mathcal D$ vanishes there; more precisely $\mathcal D$ and its first and second derivatives vanish at $S_0$, and
 \[
 \mathcal D(s_0S_0+\delta)=s_0\Bigl(\tfrac13\epsilon_{ijk}\epsilon_{lmn}U_{il}D_{jm}D_{kn}-\tfrac1{12}\epsilon_{ijk}\epsilon_{lmn}M_{il}M_{jm}D_{kn}\Bigr)+\mathcal D(\delta),
@@ -970,8 +973,9 @@ with $U$, $M$, $D$ the symmetric $3\times3$ matrices of the colour sextets $u_Ru
 nothing to the masses and produces the cubic couplings $\kappa v\,\epsilon\epsilon\,\Delta_{uu}\Delta_{dd}\Delta_{dd}$ and $\kappa v\,\epsilon\epsilon\,\Delta_{ud}\Delta_{ud}\Delta_{dd}$ of
 diquarks of hypercharges $\tfrac43,\tfrac13,-\tfrac23$, each of baryon number two. With the Yukawa couplings of the diquarks to quark pairs, here the
 single coupling $y$ of \eqref{eq:Saction}, the vertex closes into a six-quark $\Delta B=2$ operator, the Pati--Salam mechanism of neutron--antineutron
-oscillation; the present limits on the free-neutron oscillation time are $8.6\times10^7$\,s from free neutrons \cite{BaldoCeolin94} and
-$4.7\times10^8$\,s inferred from the search with neutrons bound in $^{16}$O \cite{SuperK21}, which is not a lifetime of bound neutrons.
+oscillation; the free-neutron limit is $8.6\times10^7$\,s (90\% CL, 1994) \cite{BaldoCeolin94}, and $4.7\times10^8$\,s (90\% CL) is
+inferred from the search with neutrons bound in $^{16}$O through a nuclear suppression factor \cite{SuperK21}, which is not a lifetime of
+bound neutrons.
 
 % --- source: tex/s20_selection#3 (Where the Standard-Model orbit is the global minimum)
 \subsection{Where the Standard-Model orbit is the global minimum}
@@ -994,12 +998,13 @@ Standard-Model algebra.
 
 \begin{proof}
 $\Lambda\ge\lambda_1$, with equality iff $f_2=\dots=f_5=0$, that is iff $S\in\mathcal O_{\rm hw}$ by \cref{lem:hw}; the unit-norm part of $\mathcal O_{\rm hw}$ is a single
-orbit, of dimension $18-9$; the orbit dimension and the stabiliser are checked in v1-4.
+orbit, of dimension $18-9$; the orbit dimension and the stabiliser are checked (Appendix~D).
+\checks{v1-4}
 \end{proof}
 
 The unbroken $\uu1$ is an output, computed as the stabiliser: the weights of the vacuum, not a choice of embedding, fix the hypercharge. This is the
-vacuum of Pati--Salam and left--right models with a $(\mathbf{10},\mathbf1,\mathbf3)$ field \cite{PatiSalam,MohapatraSenjanovic81}; the theorem says for which couplings
-the dynamics chooses it.
+vacuum of left--right and Pati--Salam models with a $(\mathbf{10},\mathbf1,\mathbf3)$ field \cite{MohapatraMarshak80} (for the Pati--Salam
+framework, \cite{PatiSalam}); the theorem says for which couplings the dynamics chooses it.
 
 \begin{theorem}[Selection with the holomorphic quartic]
 \label{thm:selectk}
@@ -1014,12 +1019,13 @@ $\Delta_2+2\Delta_3+\Delta_4\ge\tfrac34|\kappa|$.
 \item The second variation at the Standard-Model orbit does not depend on $\kappa$.
 \end{enumerate}
 \end{theorem}
+\checks{v3-1}
 
 At the benchmark couplings $\lambda=(1,1.7,2.3,3.1,2.9)$ the bounds read: $\tfrac43\Delta_4=2.8$, sufficient for selection; $\tfrac43(\Delta_2+2\Delta_3+\Delta_4)=7.2$,
 necessary for selection and equal to the computed threshold; $\tfrac43\lambda_4=4.13$, sufficient for boundedness; and $\tfrac43(2\lambda_1+\lambda_2+2\lambda_3+\lambda_4)=15.2$,
 necessary for boundedness. Minimisations from random starts are consistent with the transition at $|\kappa|=7.2$: at $|\kappa|=6,7,7.5,8$ the runs end on the
 Standard-Model orbit, which is always a local minimum, or on the orbit of $\id_4\otimes\id_2$, which is the higher of the two for $|\kappa|\le7$ and the lower for
-$|\kappa|\ge7.5$, and no run ends below both (v3-1; sixteen archived starts per value, numerical): at the benchmark,
+$|\kappa|\ge7.5$, and no run ends below both (sixteen archived starts per value, numerical): at the benchmark,
 $f(\id_4\otimes\id_2)=(\tfrac13,\tfrac16,\tfrac13,\tfrac16,0)$ and $d(\id_4\otimes\id_2)=\tfrac1{16}$, so
 $\Lambda_\kappa(\id_4\otimes\id_2)-\Lambda_\kappa(S_0)=0.9-\tfrac18|\kappa|$, which changes sign at $|\kappa|=7.2$.
 
@@ -1050,8 +1056,9 @@ strictly contains the cone of \cref{thm:select0}; and, independently of the coup
 m_{de}^2=m_{ue}^2+\tfrac12m_{ee}^2,\qquad m_{ud}^2=m_{ue}^2+\tfrac12m_{uu}^2 .
 \end{equation}
 \end{theorem}
+\checks{v1-9 to v1-11}
 
-The table is checked against the full $60\times60$ mass matrix at the benchmark and at random couplings (v1-9 to v1-11). The $d_Rd_R$ entry is
+The table is checked against the full $60\times60$ mass matrix at the benchmark and at random couplings. The $d_Rd_R$ entry is
 $\tfrac19(2\Delta_2+2\Delta_3+4\Delta_4+9\Delta_5)$, whose positivity is the last local-minimum condition stated in the theorem, and with the one-loop gaps of
 \cref{thm:oneloop1013} it gives $m_{dd}^2=120-4x$, as in \cref{tab:271}.
 
@@ -1099,7 +1106,8 @@ generate $\kappa$ in perturbation theory. Write $L=\ln(\Lambda_{\rm UV}^2/v^2)$.
 \]
 where for the degenerate tree potential $\Tr M_S^4$ depends on $|S|$ only. Here and in \cref{sec:fullK} the field is normalised canonically. The analysis is
 to be compared with that of the quantum vacuum of the minimal non-supersymmetric $SO(10)$ models \cite{BertoliniDiLuzioMalinsky10,BertoliniDiLuzioMalinsky12},
-in which one-loop corrections likewise decide the vacuum. All radiative statements
+in which radiative corrections likewise decide the vacuum (\cite{BertoliniDiLuzioMalinsky10} at one loop, \cite{BertoliniDiLuzioMalinsky12}
+through its leading non-logarithmic correction; the approximation here is the leading logarithm). All radiative statements
 of this section share four limitations: they keep the leading logarithm only, with orbit-independent and non-logarithmic terms dropped and their effect not
 estimated; vectors are counted with three polarisations, as in Landau gauge, and the scheme dependence away from stationary points is not examined; the
 masses are curvature masses of the effective potential, not pole masses; and the couplings are taken equal where stated, as in \cref{ass:field}. By
@@ -1119,12 +1127,13 @@ Gauge fluctuations favour the Standard-Model orbit in the directions $k=2,3,5$, 
 orbit is a non-degenerate local minimum on $\mathcal T$ iff $x<30$, the binding conditions being those of $\Delta_{ee}$ and $\Delta_{dd}$. The configuration $\id_4\otimes\id_2$
 has excess $\tfrac L{64\pi^2}g^4(48-\tfrac74x)$ over the Standard-Model orbit, negative for $x>\tfrac{192}7\approx27.43$.
 \end{theorem}
+\checks{v1-12, v1-13, v3-2, v1-14}
 
-At $x=0$ the radiatively generated masses are, in units of $\tfrac L{64\pi^2}g^4v^2$, $m_{ee}^2=120$, $m_{ue}^2=84$, $m_{de}^2=144$, $m_{uu}^2=144$, $m_{ud}^2=156$ and
-$m_{dd}^2=120$, which satisfy \eqref{eq:sumrules} (v1-12, v1-13); the fifty massive scalars are pseudo-Goldstone bosons of the accidental $O(60)$ symmetry of the tree potential
-\cite{Weinberg72,GildenerWeinberg76}. Minimisation on the unit sphere of $\mathcal T$ from random starts finds no configuration below the Standard-Model
-orbit at $x=0,20,27$, and at $x=28,29$ finds the orbit of $\id_4\otimes\id_2$ as the lowest end point (v3-2; sixteen archived starts per value, numerical); its excess
-$48-\tfrac74x$ crosses zero at $x=192/7$ (v1-14); between $192/7$ and $30$ the Standard-Model vacuum is metastable on $\mathcal T$. We conjecture that on $\mathcal T$ the Standard-Model orbit is the global minimum of the one-loop potential exactly
+At $x=0$ the radiatively generated masses \cite{GildenerWeinberg76} are, in units of $\tfrac L{64\pi^2}g^4v^2$, $m_{ee}^2=120$, $m_{ue}^2=84$, $m_{de}^2=144$, $m_{uu}^2=144$, $m_{ud}^2=156$ and
+$m_{dd}^2=120$, which satisfy \eqref{eq:sumrules}; the fifty massive scalars are pseudo-Goldstone bosons of the accidental $O(60)$ symmetry of the tree potential
+\cite{Weinberg72}. Minimisation on the unit sphere of $\mathcal T$ from random starts finds no configuration below the Standard-Model
+orbit at $x=0,20,27$, and at $x=28,29$ finds the orbit of $\id_4\otimes\id_2$ as the lowest end point (sixteen archived starts per value, numerical); its excess
+$48-\tfrac74x$ crosses zero at $x=192/7$; between $192/7$ and $30$ the Standard-Model vacuum is metastable on $\mathcal T$. We conjecture that on $\mathcal T$ the Standard-Model orbit is the global minimum of the one-loop potential exactly
 for $x<192/7$.
 
 With $M_N=yv$ and $M_{W_R}=gv$, $x=\sum_{\rm fam}(M_N/M_{W_R})^4$; in the couplings of \eqref{eq:Saction} and \cref{thm:compat},
@@ -1145,8 +1154,9 @@ Let $O=E_1E_7E_8$ restricted to $V_*$. It commutes with $P_*$ and with the rotat
 $OJO^{\!\top}=J$, and maps $t^L_i$ to $\pm t^R_i$ and each colour bivector to $\pm$ itself. Hence $\psi(t,\mathbf x)\mapsto O\psi(t,-\mathbf x)$, $\Phi\mapsto O\Phi O^{\!\top}$,
 with the corresponding map of the gauge fields, is a symmetry of the kinetic, Yukawa and gauge terms of \eqref{eq:Saction}, and of the trace invariants. The image
 $\Phi_0'=O\Phi_0O^{\!\top}$ is a kernel in $(\bar{\mathbf{10}},\mathbf3,\mathbf1)$ orthogonal to $\Phi_0$, the mirror vacuum of left--right models, and along the great circle
-$\hat u(\theta)=\cos\theta\,\hat u_0+\sin\theta\,\hat u_0'$, $Q=\tfrac14-\tfrac18\sin^22\theta$ (v2-10).
+$\hat u(\theta)=\cos\theta\,\hat u_0+\sin\theta\,\hat u_0'$, $Q=\tfrac14-\tfrac18\sin^22\theta$.
 \end{proposition}
+\checks{v2-10}
 
 The Standard-Model vacuum and its mirror are exchanged by a symmetry of the action, so an $O$-invariant potential cannot prefer one of them; the choice between
 breaking $\su2_R$ and breaking $\su2_L$ is spontaneous, as in models of spontaneous parity violation \cite{SenjanovicMohapatra75}.
@@ -1172,11 +1182,17 @@ block, of rank $32$ on the $272$-dimensional kernel space and of rank $31$ on th
 become massless, and for $x>27$ they are tachyonic.
 \end{enumerate}
 \end{theorem}
+\checks{v2-4 to v2-8, v2-9, a14-2 to a14-6}
 
 The second variation is computed from the definitions on the $272$-dimensional kernel space, and every entry of \cref{tab:271} is reproduced at
-several values of $x$ (v2-4 to v2-8); its restriction to $(\mathbf{10},\mathbf1,\mathbf3)$ reproduces the tensor-model spectrum of \cref{thm:oneloop1013}, which ties
-the two normalisations together (v2-9). This is floating-point linear algebra on exactly specified matrices; (iii) follows from the table, in which the
-left-handed triplet, $108-4x$, gives the first loss of positivity, at $x=27$ (at small $x$ another line is lower, $84$ at $x=0$).
+several values of $x$ (Appendix~D); its restriction to $(\mathbf{10},\mathbf1,\mathbf3)$ reproduces the tensor-model spectrum of \cref{thm:oneloop1013}, which ties
+the two normalisations together. That computation is floating-point linear algebra. The table is also certified in exact rational arithmetic
+(Appendix~D): $H_G$ and $H_F$ are rational matrices, $H_F^2=-8H_F$ with kernel exactly the image of $\Pi_\nu$, and $H_G$ is diagonalisable with the
+integer eigenvalues of the table at $x=0$. The joint eigenspaces of $H_G$ and $H_F$ are the rows with a linear entry, with their multiplicities and
+components. On their $20$-dimensional complement $H(x)$ splits into invariant blocks of dimensions $12$ and $8$ on which
+$H(x)^2-2\operatorname{tr}(M)\,H(x)+4\det(M)=0$ for every $x$, with $M=M_3$ and $M=M_2$, and the traces fix the multiplicities $6+6$ and $4+4$. So (ii) holds exactly,
+and (iii) follows from the table, in which the left-handed triplet, $108-4x$, gives the first loss of positivity, at $x=27$ (at small $x$ another line is lower,
+$84$ at $x=0$).
 
 \begin{table}[t]
 \centering
@@ -1279,9 +1295,10 @@ rank at least eight: colour is broken. There four right-handed Weyl fermions car
 optimiser (nonlinear conjugate gradient) reaches the same energy. Followed in $x$, this minimum crosses the energy of the Standard-Model orbit at
 $x_*=24.88405$ (to the stated digits), where it is a local minimum on the sphere.
 \end{proposition}
+\checks{v3-3 to v3-7}
 
 The proposition reports numerical experiments; it is not a certificate. They are archived with their seeds, start distribution, optimisers, tolerances and
-residuals in the third script (v3) of \path{verification/ch07_mass_vacuum}, checks v3-3 to v3-7: the largest final Riemannian gradient is below $10^{-5}$, the Goldstone zero modes are
+residuals in the third script (v3) of \path{verification/ch07_mass_vacuum}, checks (Appendix~D): the largest final Riemannian gradient is below $10^{-5}$, the Goldstone zero modes are
 left to the optimiser (the energies of the end points agree to $10^{-9}$ between runs and optimisers), and $x_*$ is located by Brent's method on warm-started
 minimisations with tolerance $10^{-10}$, giving $24.8840501$. The fraction of runs that reaches the competitor depends on the start distribution; with standard Gaussian starts it is $22\%$. At $x=24.5$ no run of forty ends below the Standard-Model energy. Only the local statement,
 \cref{thm:fullsecond}, is a theorem about the stated approximation; a random search does not establish a global minimum.
@@ -1330,7 +1347,7 @@ $X$) and $\pm1$ (the two $W_R^\pm$); the one at $5g^2v^2$ is neutral, a $Z'$.
 \[
 \sin^2\theta_W=\frac{|t^L_3|^2}{|t^L_3|^2+|t_Y|^2}=\frac38
 \]
-at the matching scale, the value of the Pati--Salam and $\so{10}$ embeddings \cite{GeorgiQuinnWeinberg74}.
+at the matching scale, the $SU(5)$ value of \cite{GeorgiQuinnWeinberg74}, which the trace above gives for the Pati--Salam block.
 \item \emph{Dirac operator.} The kinetic kernels are symmetric with $K^0=\id$ and are preserved by the twelve unbroken generators, and the block Hamiltonian
 $\mathcal H(p)$ of \eqref{eq:blockH} satisfies $\mathcal H(p)^2=|p|^2+y^2r^2P_\nu$.
 \item \emph{Chirality.} The massless fermions are $(3,2)_{1/6}\oplus(1,2)_{-1/2}$ with $\Gamma=-1$ and $(3,1)_{2/3}\oplus(3,1)_{-1/3}\oplus(1,1)_{-1}$ with $\Gamma=+1$:
@@ -1374,7 +1391,7 @@ and $Q$ annihilates $\Phi$ (at $v_u=v_d=0$ it is twelve-dimensional, \cref{thm:a
 \end{proposition}
 
 \noindent Here $K_{1u}$ and $K_{1d}$ are up- and down-type $(\mathbf1,\mathbf2,\mathbf2)$ kernels of (i), normalised to $|K|^2=n_K=32$; each is fixed up to a
-rotation in its two-dimensional space, which changes none of the statements. Executable check: a8-2, a8-3, a8-4, a8-5 (numerical; \cref{app:methods}).
+rotation in its two-dimensional space, which changes none of the statements. \checks{a8-2, a8-3, a8-4, a8-5; numerical}
 
 \begin{example}[An electroweak spectrum]
 \label{ex:EWspectrum}
@@ -1408,7 +1425,7 @@ opposite chirality, and no vacuum value of a field with values in $\mathcal A$, 
 The block is selected by $\mathcal X=\Gamma\chi_W$, which contains the spacetime orientation through $\Gamma=J\gamma^0\gamma^1\gamma^2\gamma^3$ and is not in $\mathcal A$. The kernel field
 is defined on $V_*$ and presupposes it, so it does not escape the proposition either. The Standard-Model vacuum of \cref{thm:select0} is chiral because the
 matter on which it acts already is; this is the arena's form of the fact that a vector-like gauge theory does not generate chirality through its vacuum
-\cite{VafaWitten84b}.
+\cite{VafaWitten84,VafaWitten84b}.
 
 \begin{proposition}[Hermitian order parameters keep rank five]
 \label{prop:rankfive}
@@ -1418,10 +1435,9 @@ value in it commutes with $T^R_3$ and $\BmL$, so its stabiliser contains $\su3\o
 rank four, is not the unbroken algebra of such an order parameter.
 \end{proposition}
 
-\noindent The spin-up part is an eigenspace of $Je_4e_5$ on the block. Executable check: a8-7 (numerical; \cref{app:methods}), which also finds the six
-multiplet projectors with multiplicities $12,4,6,6,2,2$.
+\noindent The spin-up part is an eigenspace of $Je_4e_5$ on the block. \checks{a8-7, which also finds the six multiplet projectors with multiplicities $12,4,6,6,2,2$; numerical}
 
-This is the block version of the statement that order parameters of adjoint type do not lower the rank \cite{Li74}. The kernel field escapes it because a
+This is the block version of the statement that order parameters of adjoint type do not lower the rank, cf.~\cite{Li74}. The kernel field escapes it because a
 Grassmann bilinear carries charge: $[t^R_3,\Phi_0]=J\Phi_0\neq0$.
 
 \begin{proposition}[Gauge alignment does not see chirality]
@@ -1444,7 +1460,8 @@ Alignment prefers $P_{\rm lep}$ to $P_*$, and $V(P_*)=V(P_L)+V(P_R)$ with $V(P_L
 chirality.
 \end{proposition}
 
-Vacuum alignment \cite{Peskin80,Preskill81} selects among projectors only by the amount of gauge symmetry they keep; it neither selects the Pati--Salam block nor
+Vacuum alignment \cite{Peskin80,Preskill81} selects the vacuum that minimises a gauge-induced energy, a weighted trace of the vector-boson
+masses; it neither selects the Pati--Salam block nor
 distinguishes a chiral block from a vector-like one of the same rank. Finally, with the single Yukawa coupling of \cref{ass:field}, matter opposes the
 Standard-Model vacuum: on $(\mathbf{10},\mathbf1,\mathbf3)$ every $F_k$
 of \cref{thm:oneloop1013} is positive, and on all of $\mathcal M$ the Yukawa part of the second variation is $-8x(\id-\Pi_\nu)\le0$. The fermion loop lowers the energy
@@ -1517,7 +1534,7 @@ At the generic electroweak vacuum ($v_R\neq0$, both bidoublet values nonzero) th
 and $J-J\Gamma$, of charge $1-\Gamma$, does not.
 \end{theorem}
 
-\noindent Executable check: d2-24 (exact); the rows with $v_R=0$, a11-2; the row $v_u=v_d=0$, a11-3 (numerical; \cref{app:methods}).
+\checks{d2-24 (exact); a11-2 for the rows with $v_R=0$ and a11-3 for the row $v_u=v_d=0$ (numerical)}
 
 The mechanism is simple. $J\Gamma$ acts on every Dirac-type kernel as the complex structure $2J\Gamma$, so it rotates the up-type and the down-type lines by the
 same phase, while the only Standard-Model generator that moves within these lines, the $Z$ direction, rotates them by opposite phases. When both values are
@@ -1534,9 +1551,11 @@ $4B=1+(\BmL)$ & $0$ & $2$ & $-2$ & --- & $0$ & unbroken\\
 \end{tabular}
 \end{center}
 The current of the broken charge has a colour anomaly, so its classical Goldstone direction is a pseudo-Goldstone boson of Peccei--Quinn--Weinberg--Wilczek
-type \cite{PecceiQuinn77,Weinberg78,Wilczek78}: an axion. Since its only order parameter is the bidoublet, its decay constant is of the electroweak scale, and such an
-axion is excluded experimentally \cite{Konaka86,PecceiWuYanagida86,PDG}. Within this field content, leaving $U(1)_{1-\Gamma}$ intact is therefore a phenomenological obstruction, and the
-electroweak-stage potential must break it explicitly. The trace potential and the one-loop gauge and Yukawa potential of \cref{sec:selection} are invariant
+type \cite{PecceiQuinn77,Weinberg78,Wilczek78}: an axion. Since its only order parameter is the bidoublet, its decay constant is of the electroweak scale. An axion with the standard
+Peccei--Quinn--Weinberg--Wilczek couplings and an electroweak-scale decay constant is excluded \cite{PDG,Konaka86}; Peccei, Wu and Yanagida
+\cite{PecceiWuYanagida86} show that the exclusion rests on those couplings. The couplings of this candidate to quarks, leptons and photons are
+not derived here, so the exclusion is conditional: if they are the standard ones, leaving $U(1)_{1-\Gamma}$ intact within this field content is a
+phenomenological obstruction, and the electroweak-stage potential must break it explicitly. The trace potential and the one-loop gauge and Yukawa potential of \cref{sec:selection} are invariant
 under every orthogonal conjugation commuting with the Pati--Salam algebra, hence under $\exp\theta(J-J\Gamma)$, and the holomorphic quartic lives on the
 $\Gamma=+1$ half, where $J-J\Gamma=0$; none of them lifts the axion.
 
@@ -1551,7 +1570,7 @@ B_e\bigl(e^{\theta\ad J\Gamma}\Phi\bigr)=-v_uv_d\cos4\theta,\qquad B_o\bigl(e^{\
 the analogues of $\Re$ and $\Im\Tr\tilde\Phi^\dagger\Phi$ in left--right models.
 \end{proposition}
 
-\noindent Executable check: a8-8 (numerical; \cref{app:methods}): the three forms, the $CP$ eigenvalues, and the dependence $A\cos(4\theta+\varphi)$,
+\checks{a8-8; numerical} It verifies the three forms, the $CP$ eigenvalues, and the dependence $A\cos(4\theta+\varphi)$,
 $A\sin(4\theta+\varphi)$ along the orbit with $A$ proportional to $v_uv_d$ and $B_{\rm inv}$ constant. The amplitude $-v_uv_d$ and $\varphi=\pi$ of the
 display are a choice of normalisation of $B_e$, $B_o$ and of the relative phase of $K_{1u}$ and $K_{1d}$.
 
@@ -1570,12 +1589,13 @@ has no Majorana component. For $v_u^2+v_d^2>0$ (the continuous extension to $v_u
 $J$ and $J\Gamma$ are orthogonal, so $|a|^2=|\Phi_0|^2=4$ and $|e_{u,d}|^2=|K_{1u,1d}|^2=n_K$. The three vectors are orthogonal because $a$ lies in
 $(\mathbf{10},\mathbf1,\mathbf3)$ and $e_u,e_d$ in $(\mathbf1,\mathbf2,\mathbf2)$, and the up- and down-type kernels have disjoint charge sectors. $\Phi_0$
 anticommutes with $J$ and is supported on $\Gamma=+1$, and $K_{1u},K_{1d}$ anticommute with $J\Gamma$, which gives the expression for $t$. These facts and
-the orthogonal splitting of the gauge tangent space, with the part in the span equal to $\operatorname{span}\{a,z\}$ for $v_R\neq0$, are recomputed in a8-6
+the orthogonal splitting of the gauge tangent space, with the part in the span equal to $\operatorname{span}\{a,z\}$ for $v_R\neq0$, are recomputed (Appendix~D)
 (numerical; \cref{app:methods}). Given them, $t$ lies in the span, so its projection onto the gauge tangent space is its projection onto $\operatorname{span}\{a,z\}$,
 with $a\perp z$; at $v_R=0$ the span is that of $z$ alone, and since $\langle t,a\rangle=8v_R=0$ the same expression results; and $\langle t,a\rangle=8v_R$, $\langle t,z\rangle=2n_K(v_u^2-v_d^2)$, $|z|^2=n_K(v_u^2+v_d^2)$, $|t|^2=16v_R^2+4n_K(v_u^2+v_d^2)$, so
 \[
 \bigl|P_\perp t\bigr|^2=4n_K(v_u^2+v_d^2)-\frac{4n_K(v_u^2-v_d^2)^2}{v_u^2+v_d^2}=\frac{16\,n_K\,v_u^2v_d^2}{v_u^2+v_d^2}.\qedhere
 \]
+\checks{a8-6, a6-5}
 \end{proof}
 
 The heavy-condensate component of $t$ is a gauge direction, which is why $v_R$ drops out. If $\mu_e^2B_e$ is the only term breaking $U(1)_{1-\Gamma}$, with canonical
@@ -1586,7 +1606,7 @@ m_A^2=\frac{\partial_\theta^2V}{|P_\perp[J\Gamma,\Phi]|^2}=\frac{m_{12}^2}{\sin\
 the pseudoscalar mass of the two-Higgs-doublet model with a soft $m_{12}^2$ term \cite{Branco12}. Phase-dependent quartics add to it, and whether this curvature
 is a mass eigenvalue once mixing with the other neutral scalars is included requires the complete Hessian of a specified potential. With $CP$ imposed
 ($\mu_o^2=0$) every extremum of the breaking mass terms has $\sin4\theta=0$, so no quadratic term can break $CP$ spontaneously; that needs terms of charge $\pm8$
-under $J\Gamma$, and the potential has $31+31$ of them among its quartics (a6-5), the analogues of the phase-dependent quartics of left--right models \cite{DGKO91}.
+under $J\Gamma$, and the potential has $31+31$ of them among its quartics, the analogues of the phase-dependent quartics of left--right models \cite{DGKO91}.
 
 \begin{figure}[t]
 \centering
@@ -1641,7 +1661,7 @@ $P\Phi_0P^{\!\top}$ is the $e_Le_L$ kernel. Both images lie on the mirror orbit 
 discrete symmetries.
 \end{theorem}
 
-\noindent Executable check: a6-2 (exact symbolic or integer arithmetic on the $512$-dimensional module, with $\Phi_0$ rebuilt exactly; \cref{app:methods}).
+\checks{a6-2; exact symbolic or integer arithmetic on the $512$-dimensional module, with $\Phi_0$ rebuilt exactly}
 
 Invariance of the order parameter is not invariance of the theory. The kinetic, gauge and Yukawa terms and the trace invariants are $CP$-invariant; the general
 potential on $\mathcal M$ is invariant only for couplings satisfying reality conditions; and on $(\mathbf{10},\mathbf1,\mathbf3)$ the holomorphic quartic needs a generalised $CP$,
@@ -1678,8 +1698,8 @@ $4$ & $402$ & $127+127$ & $15+15$, including $\mathcal D$ & $686$\\
 With $U(1)_F$ imposed the couplings number $12+402$; with $U(1)_{1-\Gamma}$, $8+228$; with both $F$ and $J\Gamma$-charge, $6+162$.
 \end{theorem}
 
-\noindent Executable check: z4-3, a6-4, a6-5 (exact Molien--Weyl integrals; \cref{app:methods}), with the charges of the components under $J$ and $J\Gamma$
-read from the realisation in a8-9 (numerical). $U(1)_{1-\Gamma}$ is generated by $J-J\Gamma$, so its invariants are those with equal charges under $J$ and
+\checks{a8-9; z4-3, a6-4, a6-5 (exact Molien--Weyl integrals), with the charges of the components under $J$ and $J\Gamma$
+read from the realisation (numerical)} $U(1)_{1-\Gamma}$ is generated by $J-J\Gamma$, so its invariants are those with equal charges under $J$ and
 $J\Gamma$.
 
 Pati--Salam gauge invariance alone does not forbid baryon-number violation. The six $F=\pm4$ quadratic invariants are holomorphic bilinears in the complex sextets

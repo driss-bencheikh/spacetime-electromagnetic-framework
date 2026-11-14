@@ -41,7 +41,7 @@ para-K\"ahler, equivalently bi-Lagrangian, if and only if $\nabla^{\rm LC}\cK=0$
 then each eigendistribution is parallel, involutive and totally geodesic, and $\Omega(X,Y)=g(\cK X,Y)$ is skew and closed.
 \end{proposition}
 
-\noindent Executable check: g3-1 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{g3-1; exact}
 
 The para-complex structure is identified with the grading root of \cref{prop:twoK}, $\cK(v)=\tfrac12[\varpi,v]$ with $\varpi=\sum_ie_ie_{i+3}$, once a pairing of the
 positive and negative directions is chosen; its eigenspaces are the two totally null three-planes spanned by $e_i\mp e_{i+3}$. The pairing is not canonical
@@ -74,7 +74,7 @@ the plane orthogonal to $\widehat W$ inside the positive triple, so it commutes 
 $(u_1u_2)^2=-u_1^2u_2^2=-\id$.
 \end{proof}
 
-\noindent Executable check: g3-2 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{g3-2; exact}
 
 The normal plane therefore carries a compact $\uu1$ commuting with the physical generators. Give it a connection, $\nabla^\perp u_1=-Au_2$,
 $\nabla^\perp u_2=Au_1$, with spin connection $\Omega_N=\tfrac12AJ_N$. The model metric is
@@ -90,7 +90,7 @@ $R^u{}_{v\mu\nu}|_\Sigma=(dA)_{\mu\nu}$. For $g^{(4)}$ flat and $A=Bx\,dz$ one f
 vanishes.
 \end{proposition}
 
-\noindent Executable check: g2-1 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{g2-1; exact}
 
 This is the Kaluza--Klein construction for a rank-two real bundle with structure group $SO(2)$, and $R^u{}_{v\mu\nu}=F_{\mu\nu}$ is the standard formula for
 the curvature of a normal bundle \cite{AppelquistChodosFreund87,ONeill83}. Two consequences are easy to misread in either direction: ambient curvature does
@@ -108,7 +108,7 @@ so the constraints are first class for every $A_\mu(x)$ and every $g^{(4)}$. The
 $H_{\rm red}=\tfrac12g_{(4)}^{\mu\nu}p_\mu p_\nu$.
 \end{proposition}
 
-\noindent Executable check: c2-5 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{c2-5; exact}
 
 The potential has cancelled from the reduced Hamiltonian, and not by accident: the constraints generate translations in $(u,v)$, so the normal $U(1)$
 acts trivially on the reduced phase space and a spinless test particle in the reduced sector ($p_u=p_v=0$) cannot see it; before the reduction,
@@ -145,12 +145,12 @@ its tangential block is the four-dimensional Einstein tensor exactly, with no st
 The projection onto $(M,h)$ is a semi-Riemannian submersion with flat, totally geodesic fibres: for $U,V\in\{\partial_r,\partial_\phi\}$ and the horizontal lifts
 $E_\mu=\partial_\mu+A_\mu\partial_\phi$ one has $[U,E_\mu]=0$ and $E_\mu\,g(U,V)=0$, so the Koszul formula gives $g(\nabla_UV,E_\mu)=0$. The integrability tensor is
 $\tfrac12[E_\mu,E_\nu]^{\rm vert}=\tfrac12F_{\mu\nu}\partial_\phi$ with $|\partial_\phi|^2=r^2$. O'Neill's formulas, valid for semi-Riemannian submersions with nondegenerate
-fibres \cite{ONeill66,ONeill83,Besse87}, then give $R^{(6)}_{\mu\nu}=R_{\mu\nu}[h]-\tfrac{r^2}2F_{\mu\rho}F_\nu{}^\rho$, $R^{(6)}_{\mu\hat\phi}=\tfrac r2\nabla^\rho F_{\rho\mu}$,
+fibres \cite{ONeill66,ONeill83} (Riemannian case: \cite{Besse87}), then give $R^{(6)}_{\mu\nu}=R_{\mu\nu}[h]-\tfrac{r^2}2F_{\mu\rho}F_\nu{}^\rho$, $R^{(6)}_{\mu\hat\phi}=\tfrac r2\nabla^\rho F_{\rho\mu}$,
 $R^{(6)}_{\hat\phi\hat\phi}=\tfrac{r^2}4F^2$ and $R^{(6)}_{rr}=0$, from which the Einstein components follow. They have also been checked symbolically on a Friedmann base
 $h=\operatorname{diag}(1,-t^2,-t^2,-t^2)$ with $A=z\,dt+\tfrac12x^2dy$, which carries both electric and magnetic fields.
 \end{proof}
 
-\noindent Executable check: g2-2 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{g2-2; exact}
 
 \begin{corollary}[Sign, reduction and rigidity]
 \label{cor:ein6}
@@ -169,7 +169,7 @@ forces $F=0$ because $-W_{00}$ is positive definite.
 \end{enumerate}
 \end{corollary}
 
-\noindent Executable check: g2-3 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{g2-3; exact}
 
 Reduction on directions of timelike sign is known to give fields whose kinetic terms have the wrong sign \cite{Hull98}, and the negative-energy vector
 found here is an instance. The two mechanisms of rigidity can be separated by changing the fibre. With a normal fibre of constant size,
@@ -187,7 +187,7 @@ $\mathcal G_{UU}=-2W_{UU}=+2a^2>0$: the wave is negative-energy radiation. With 
 tangential component graded in $r$ that forces $a=0$.
 \end{example}
 
-\noindent Executable check: g2-4, g2-5 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{g2-4, g2-5; exact}
 
 More generally, with $ds_6^2=h+e^{2\alpha(x)}(d\psi-A)^2+e^{2\beta(x)}d\chi^2$,
 \[
@@ -220,7 +220,7 @@ which degenerates at $|x|=1/|k|$, where its curvature diverges, and has signatur
 contains no circle of radius larger than $2/(r_0|b|)$.
 \end{example}
 
-\noindent Executable check: g2-6 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{g2-6; exact}
 
 % --- source: tex/s23_curved#6 (Holonomy acting on the bound orbits)
 \subsection{Holonomy acting on the bound orbits}
@@ -237,7 +237,7 @@ does: a zero-momentum orbit $X(\tau)=e^{-\kappa G\tau}X_0$ carried once around b
 \alpha_+(hX)=\kappa\,(G-hGh^{-1})\,hX ,
 \]
 which vanishes for every $X_0$ only when $\Phi\in2\pi\Z$. Normal curvature therefore converts bound orbits of zero momentum into orbits that carry momentum, through
-exactly the failure of the normal $U(1)$ to centralise the binding root. Executable check: g3-3 (exact symbolic arithmetic; \cref{app:methods}).
+exactly the failure of the normal $U(1)$ to centralise the binding root. \checks{g3-3; exact}
 
 % --- source: tex/s23_curved#7 (Flows do not transfer)
 \subsection{Flows do not transfer}
@@ -246,7 +246,8 @@ In DeTurck gauge Ricci flow reads $\partial_tg_{MN}=\Delta_gg_{MN}+Q(g,\partial 
 definite \cite{Hamilton82,DeTurck83}. In signature $(3,3)$ it has signature $(3,3)$: the operator is ultrahyperbolic, the gauge-fixed flow is not parabolic, and the
 standard Ricci--DeTurck theory does not apply. In the para-K\"ahler case the metric comes locally from a potential depending on coordinates along both
 foliations, $g_{i\bar\jmath}=\partial^2\Phi/\partial x^i\partial y^j$ \cite{Shima07}, but suppressing one set of variables degenerates the metric rather than producing a Hessian
-one; a real Monge--Amp\`ere flow on a convex locus \cite{Cao85} would need its own domain, data and a proof that it preserves the arena's structures, and is a
+one; a real Monge--Amp\`ere flow on a convex locus, the real counterpart of the complex Monge--Amp\`ere flow of K\"ahler
+geometry \cite{Cao85}, would need its own domain, data and a proof that it preserves the arena's structures, and is a
 programme rather than a result.
 
 % --- source: tex/s24_curvop#0 ((head))
@@ -271,7 +272,7 @@ so the first Bianchi identity is the single linear condition $\Tr(G\cR)=0$, and 
 the dimension of the space of Riemann tensors in four dimensions.
 \end{proposition}
 
-\noindent Executable check: g1-1, g1-2 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{g1-1, g1-2; exact}
 
 Pair symmetry is the same condition $G=G^\dagger$ that makes the interior shift factorise (\cref{thm:neutral}), imposed on an operator of another type: the frame
 is shared, not the object. The binding root, which is $\eta$-self-adjoint, is itself in $\mathcal S$ but not in $\mathcal V$, since $\Tr(G\cdot G)=-6$; it is the one
@@ -301,7 +302,7 @@ $\eta$-self-adjoint, so is $e^{\theta G}$, and $\cR_\theta\in\mathcal S$.
 The map $\cR\mapsto e^{\theta G}\cR\,e^{\theta G}$ is a congruence, not a similarity, and it acts on algebraic curvature operators at a point: it is not a map
 between metrics or between solutions. Duality rotations of linearised gravity are a different structure \cite{HenneauxTeitelboim05}.
 
-\noindent Executable check: g1-3 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{g1-3; exact}
 
 \begin{example}[A maximally symmetric curvature]
 \label{ex:dS}
@@ -311,7 +312,7 @@ $\Ric(\cR_{\pi/2})=R_{ab}-\tfrac12Rg_{ab}=3kg_{ab}-6kg_{ab}=-3kg_{ab}$, the Eins
 dual of a constant-curvature operator is minus itself, and the trace reversal that turns Ricci into Einstein is the sign change $G^2=-\id$.
 \end{example}
 
-\noindent Executable check: g1-4 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{g1-4; exact}
 
 \begin{corollary}[What selects the endpoint]
 \label{cor:phasesel}
@@ -326,7 +327,7 @@ $G\cR G=\operatorname{grad}_{\mathcal V}Q$.
 \end{enumerate}
 \end{corollary}
 
-\noindent Executable check: g1-5 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{g1-5; exact}
 
 The gradient in (iii) does not lift to a field equation. The spacetime integral of the Gauss--Bonnet density has identically vanishing metric variation in four
 dimensions, which is Lanczos's identity \cite{Lanczos38,Lovelock71}: the Euler--Lagrange tensor $P_a{}^{cde}R_{bcde}-\tfrac12g_{ab}\mathcal E_{\rm GB}-2\nabla^c\nabla^dP_{acdb}$ with
@@ -342,7 +343,7 @@ on a neighbourhood of flat space, whose Euler--Lagrange expression is $H(\theta)
 
 \begin{proof}
 An Euler--Lagrange operator has a formally self-adjoint Fr\'echet derivative at every point of its domain, the necessity half of the Helmholtz conditions
-\cite{Vainberg64,Olver93}. At $g=\eta$, $H(\theta)[\eta]=0$, so the density factor does not contribute and the linearisation acts on plane waves $h_{ab}e^{ik\cdot x}$ with a
+\cite{Vainberg64}, \cite[Thm~5.68]{Olver86}. At $g=\eta$, $H(\theta)[\eta]=0$, so the density factor does not contribute and the linearisation acts on plane waves $h_{ab}e^{ik\cdot x}$ with a
 symbol quadratic in $k$. Pairing it with a second perturbation $q_{ab}$, the antisymmetric part of the bilinear form is
 \[
 q^{ab}\,\delta H_{ab}[h]-h^{ab}\,\delta H_{ab}[q]=\tfrac12\cos^2\theta\bigl[(k\cdot q\cdot k)\,\tr h-(k\cdot h\cdot k)\,\tr q\bigr],
@@ -356,7 +357,7 @@ $\sqrt{|g|}\,L$. It does not exclude other actions, constrained variations or eq
 $\tr H(\theta)=\cos2\theta\,R$, for $\cos2\theta\neq0$ the equations $H(\theta)=0$ and $\Ric=0$ have the same solutions, and at $\sin^2\theta=\tfrac12$ the equation is
 the traceless one of the unimodular formulation \cite{HenneauxTeitelboim89}.
 
-\noindent Executable check: g1-6 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{g1-6; exact}
 
 For a diffeomorphism-invariant action Noether's second theorem makes the Euler--Lagrange tensor divergence-free, so \cref{cor:phasesel}(i) is the covariant
 necessary condition and \cref{thm:helmholtz} the full condition, obtained without assuming covariance. Both select the same phase.
@@ -387,7 +388,7 @@ and, for an invertible tetrad, vanishing torsion.
 \end{enumerate}
 \end{proposition}
 
-\noindent Executable check: g1-7, g1-8 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{g1-7, g1-8; exact}
 
 \begin{figure}[t]
 \centering
@@ -462,7 +463,7 @@ $[\mathcal R_{\mu\nu},\Pi]=\tfrac12(F_N)_{\mu\nu}[J_N,\Pi]\neq0$ wherever the no
 $D^2\Pi=[\mathcal R,\Pi]$ for any section of the endomorphism bundle, so $D\Pi=0$ forces the condition. The rank is a direct computation in the $8\times8$ realisation.
 \end{proof}
 
-\noindent Executable check: g3-4 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{g3-4; exact}
 
 This statement is about the spinor projector and the spin curvature, and the corresponding tangent-level statement is false; the two must not be run together.
 At the tangent level $J_N$ commutes with every generator of $E$ (\cref{lem:JN}), so the rotation it generates fixes $E$ pointwise, and in \eqref{eq:kk} the
@@ -489,7 +490,7 @@ anticommute. The Levi-Civita connection is the unique torsion-free metric connec
 does not preserve carries torsion.
 \end{proof}
 
-\noindent Executable check: g3-5, g3-6 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{g3-6; g3-5, g3-6 (exact)}
 
 The adapted generator is not an internal charge. In the model, with $\Omega=\tfrac12AJ_+$ and $J_+=J_N$, the adapted connection on $\Sigma$ is
 $\widehat\Omega=\tfrac A4(J_+-J_-)$ with $J_-=\tfrac1{\sqrt3}(e_5e_6+e_6e_4+e_4e_5)$, and indeed $[J_+-J_-,\Pi]=0$; but $\bigl[\tfrac12(J_+-J_-),e_4\bigr]=\tfrac1{\sqrt3}(e_6-e_5)\neq0$,
@@ -498,7 +499,7 @@ first of the four conditions of \cref{sec:ym}. The identification of the normal 
 
 Nor is the observed curvature the field-strength module of \cref{prop:bivectorF}. $\mathcal F_{\rm obs}$ takes values in $\End(\operatorname{im}\Pi)$, and the interior
 bivectors are not elements of that space: all six bivectors of the model's four-plane $E=\langle\widehat W,e_4,e_5,e_6\rangle$ fail to commute with $\Pi$, for instance
-$[e_4e_5,\Pi]=\tfrac12(e_2e_4-e_1e_5)$ (g3-6). For the axial clock $e_1$ one of them, the boost $e_1e_4$, does commute with $\Pi$, being one of the pole operators
+$[e_4e_5,\Pi]=\tfrac12(e_2e_4-e_1e_5)$. For the axial clock $e_1$ one of them, the boost $e_1e_4$, does commute with $\Pi$, being one of the pole operators
 whose sum is $\varpi$; the other five do not. Their compressions $\Pi B\Pi$
 are endomorphisms of the image, but compression is not an algebra map and carries no Lie brackets. The model supplies a direct counterexample: with $\Pi$
 constant and $\Omega=\tfrac12AJ_N$, $\mathcal F_{\rm obs}=\tfrac12\,dA\,\Pi J_N\Pi$, and exact expansion gives
@@ -538,7 +539,7 @@ Maxwell term by hand gives a Proca field with $m_A^2=g_A^2f^2$. Here $b=d\theta+
 used $B=d\chi-A$ with $\chi\mapsto\chi+\lambda$; the two conventions are related by $\theta=-\chi$.
 \end{example}
 
-\noindent Executable check: g3-7 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{g3-7; exact}
 
 Read strictly, this is a constraint and not a prediction: neither the Maxwell term nor the scales $g_A$ and $f$ is derived, and a massive normal vector is not the
 photon. A Maxwell term added by hand does not cure the wrong-sign term obtained from the ambient Einstein--Hilbert action (\cref{cor:ein6}), and the positive norm
@@ -625,7 +626,7 @@ is odd in that sign (\cref{thm:ghostvec}). Choosing the normal plane of the sign
 not Lorentzian.
 \end{remark}
 
-\noindent Executable check: g2-8 (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{g2-8; exact}
 
 The results of this chapter are therefore of two kinds. The fixed ones are identities: the para-Hermitian structure, the closed-form
 Einstein tensor of the model, the curvature operator on the frame with the Bianchi identity as one trace, the phase family and its two

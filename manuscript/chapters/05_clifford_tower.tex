@@ -309,7 +309,8 @@ constituents anticommute; against the factor $\varepsilon$ this gives $(\operato
 in the Lorentz labels. Block preservation follows because a copy singlet commutes with $C_{\rm cop}$ and hence, by \eqref{eq:casid}, with
 $C_\Delta$. Finally $\omega_{\mathcal S}$ commutes with $Q_\mu$ and $\omega_{\mathcal S}^2=-\id$, so $\{G_\mu,G_\nu\}=\tfrac1{36}(-\id)(-72\eta_{\mu\nu})$.
 The two restricted identities $\{Q_\mu,Q_\nu\}|_{\mathcal D}=-72\,\eta_{\mu\nu}$ and $\tfrac14[G_a,G_b]=\Delta_{ab}|_{\mathcal D}$ are not derived by hand here;
-they are certified by exact integer computation on the $160$-dimensional block (a9-1, a9-2).
+they are certified by exact integer computation on the $160$-dimensional block (Appendix~D).
+\checks{a9-1, a9-2}
 \end{proof}
 
 The sign flip is not cosmetic. $\Cl(1,3)\cong M_2(\HH)$ has minimal real module of dimension eight, so the four-dimensional Majorana module
@@ -416,7 +417,7 @@ isospin.
 \item At $n=5$, with colour on three surplus planes and weak isospin on two, $S^+$ is one Standard-Model family with a right-handed neutrino,
 $(\mathbf3,\mathbf2)_{1/6}\oplus(\bar{\mathbf3},\mathbf1)_{-2/3}\oplus(\bar{\mathbf3},\mathbf1)_{1/3}\oplus(\mathbf1,\mathbf2)_{-1/2}\oplus(\mathbf1,\mathbf1)_1\oplus(\mathbf1,\mathbf1)_0$,
 the spinor $\mathbf{16}$ of $\so{10}$ \cite{FritzschMinkowski,Slansky}, occurring in $35$ copies. At $n=7$, $S^+$ under $\so{10}\oplus\so4$ is two
-families and two mirror families, the pattern found for the spinor of $\so{18}$ \cite{WilczekZee}.
+families and two mirror families, the pattern of the spinor of $\so{14}$ under $\so{10}\oplus\so4$ \cite{WilczekZee}.
 \item The Dirac block is vector-like at every odd $n$. Its Weyl projection admits no gauge-invariant mass, since no weight of $S^+$ has its negative in
 $S^+$; at $n=3$ it carries a colour anomaly, $\Tr(P_L\mathcal JH^3)=960$ for the colour Cartan element $H=J^{(1)}+J^{(2)}-2J^{(3)}$, and at $n=5$ every
 Standard-Model anomaly sum vanishes and $\so{10}$ has no cubic anomaly \cite{GeorgiGlashow72}.
@@ -458,7 +459,7 @@ doublets, the weak roots carry $Q=\pm1$, the gluons are neutral and the leptoqua
 $\so8\oplus\so6$ and vector-like under the Standard-Model algebra.
 \end{proposition}
 
-\noindent Executable check: e5-3a, e5-3b, e5-3c for $n=2$ and a7-6 for $n=3$ (exact symbolic or integer arithmetic; \cref{app:methods}).
+\checks{e5-3a, e5-3b, e5-3c for $n=2$ and a7-6 for $n=3$; exact}
 
 At $n=3$ the compact spectator algebra therefore already contains the Pati--Salam algebra $\so4\oplus\so6\cong\su2_L\oplus\su2_R\oplus\su4$. The
 projector $P_*$ of \cref{sec:pstar} is a way of cutting one chiral family out of this content.
@@ -518,7 +519,7 @@ Lorentz-invariant vacuum (fixed, partly restated from earlier chapters; \cref{d5
 copy rotation is the only admissible $b$-field between two binding frames that commutes with the binding root and the rotations. When
 the two rates differ it cannot be removed, and it confines a frame that has no rate of its own; it creates no rate where both frames
 are free (fixed, with the mixing formulas inherited; \cref{d5:sec:bfield}). Every finite-dimensional statement was checked by
-\texttt{d5\_duplication\_math.py}; identifiers d5-$n$ refer to its \texttt{PASS} lines (\cref{d5:tab:claims}).
+\texttt{d5\_duplication\_math.py}; identifiers d5-$n$ refer to its \texttt{PASS} lines.
 
 \paragraph{Notation.} $V_2=V\oplus V$ has the basis $e_1,\dots,e_6$ of copy~$1$ followed by that of copy~$2$, the metric
 $\eta_2=\id_2\otimes\eta$, and the binding root $G_2=\id_2\otimes G$ of both copies (as $G_3$ in \cref{thm:so9C}).
@@ -561,10 +562,11 @@ $|I|+|J|-[a\in I]$ is even. For all six $a$ this forces either $I=\emptyset$ and
 each $\pm\id\otimes e_J$. The anticommuting case is the same with the parities reversed. If $e'_a$ anticommutes with all $e_b\otimes\id$, then
 $e'_a=\omega\otimes f_a$, and $(\omega\otimes f_a)(\omega\otimes f_b)=\id\otimes f_af_b$, so the $f_a$ satisfy the relations of $\Cl(3,3)\cong M_8(\R)$. By the
 Skolem--Noether theorem $f_a=ue_au^{-1}$, and conjugation by $\id\otimes u$ fixes $e_a\otimes\id$ and $\omega\otimes\id$.
+\checks{d5-1a to d5-1d}
 \end{proof}
 
-Everything here is inherited: it is the exponential law $\Cl(V\oplus W)\cong\Cl(V)\hat\otimes\Cl(W)$ \cite{Chevalley54,LawsonMichelsohn89}, and
-(i) restates equation~\cref{eq:tower}. The arena contributes only the fixed realisation (d5-1a to d5-1d). The duplication of the
+Everything here is inherited: it is the exponential law $\Cl(V\oplus W)\cong\Cl(V)\hat\otimes\Cl(W)$ \cite{Chevalley54,LawsonMichelsohn}, and
+(i) restates equation~\cref{eq:tower}. The arena contributes only the fixed realisation. The duplication of the
 algebra is not a choice; given copy~$1$, copy~$2$ is determined up to conjugation.
 
 \begin{proposition}[Fock space and Jordan--Wigner strings]
@@ -575,12 +577,14 @@ $N_i=n^+_in^-_i=\tfrac12(\id-\omega_i)$, with $\omega_i=e_ie_{i+3}$ the pole ope
 $\omega\otimes n^\pm_i$, each carrying the string $-(-1)^{N^{(1)}}$ of copy~$1$. The total number has spectrum $0,\dots,6$ with multiplicities
 $1,6,15,20,15,6,1$, and $(-1)^N$ is the volume element of $\Cl(6,6)$.
 \end{proposition}
+\checks{d5-1e}
 
 Inherited. In split signature the vectors $e_i\pm e_{i+3}$ span two maximal isotropic subspaces, and the spinor module is the exterior
-algebra of one of them \cite{Chevalley54}. The string is the Jordan--Wigner transformation \cite{JordanWigner28}, and the Klein factor is the
-device that makes the fields of two subsystems anticommute \cite{Klein38}. On the level of states, the mathematical process behind
+algebra of one of them \cite{Chevalley54}. The string is the Jordan--Wigner transformation \cite{JordanWigner28}, and the Klein factor \cite{Klein38} is
+the device that changes the relative commutation of the fields of two subsystems; Klein uses it to make them commute, and here it is used in
+the inverse direction, to make them anticommute. On the level of states, the mathematical process behind
 ``$\Cl(3,3)\to\Cl(6,6)$'' is the second-quantisation rule $\mathrm{Fock}(\mathcal H\oplus\mathcal H)=\mathrm{Fock}(\mathcal H)\otimes\mathrm{Fock}(\mathcal H)$
-(d5-1e).
+.
 
 % --- source: rest_energy/d5_duplication#3 (Centre-of-mass and relative halves)
 \subsection{Centre-of-mass and relative halves}
@@ -615,10 +619,11 @@ $e^{(1)}_a$ into $\cos\theta\,e^{(1)}_a-\sin\theta\,e^{(2)}_a$, which is $g_a$ a
 in the span of the $f_a$ along the span of the $g_a$, and the product $g_1\cdots g_6$ of an even number of unit vectors implements it by conjugation. The Koszul swap implements
 it too, by the sign rule. The commutant of $\Cl(6,6)=M_{64}(\R)$ is $\R$, so the two agree up to a scalar, which is $+1$. $\Tr\tau_K$ counts
 $\pm1$ over the diagonal states $x_i\otimes x_i$ with sign $(-1)^{\mathsf p_i}$, and $\omega$ is traceless.
+\checks{d5-1f, d5-2a to d5-2c}
 \end{proof}
 
 Inherited: centre-of-mass and relative coordinates, and the graded swap, which is the exchange operator of two fermionic subsystems. The
-identity $\tau_K=g_1\cdots g_6$, with its sign, and the list in (iv) are facts of the realisation (d5-1f, d5-2a to d5-2c). Because $\tau_K$
+identity $\tau_K=g_1\cdots g_6$, with its sign, and the list in (iv) are facts of the realisation. Because $\tau_K$
 anticommutes with the copy rotation, exchanging the constituents reverses the copy charge, as exchanging two real vector fields $W^1,W^2$
 exchanges $W^\pm$ (inherited). The halves are not invariant under the copy rotation. Only the exchange selects them, as its two eigenspaces
 on vectors.
@@ -639,11 +644,12 @@ like $G$.
 a dual pair in $U(6)$.
 \end{enumerate}
 \end{proposition}
+\checks{d5-3a, d5-3b}
 
 Part (i) restates rows three to five of \cref{prop:commutantsn} (fixed there), with the generators named. Row three is stated there for the diagonal $\lG$, whose commutant in $\so{6,6}$ is the same $\so{2,\C}$ (\cref{d5:prop:so6C}(iii)). The four generators are
 those of a lossless beam splitter on two modes \cite{CamposSalehTeich89}: a real splitter $C_v$, an overall phase, a relative phase and a
 symmetric splitter. Their group $U(2)$ is the energy-preserving duality group of two free Maxwell fields \cite{GaillardZumino81}, as
-\cref{sec:spintower} notes. Part (ii) is inherited from Howe duality for $\C^3\otimes\C^2$ \cite{Howe89} (d5-3a, d5-3b).
+\cref{sec:spintower} notes. Part (ii) is inherited from Howe duality for $\C^3\otimes\C^2$ \cite{Howe89}.
 
 \begin{theorem}[Duplication maps]
 \label{d5:thm:dup}
@@ -656,7 +662,7 @@ $\alpha,\beta$ are real with $\alpha^2+\beta^2=1$, which gives a circle, the orb
 \item On the image, $q_2=(\alpha^2+\beta^2)\,q$, $E_0^{(1)}+E_0^{(2)}=(|\alpha|^2+|\beta|^2)E_0$, and the summed Maxwell stress tensor is
 $T(\alpha z)+T(\beta z)=(|\alpha|^2+|\beta|^2)\,T(z)$. Every energy-preserving duplication therefore preserves the summed stress tensor, the sum
 of the copies' rest energies, and the pair invariant $E_{\rm pair}^2:=\tfrac14T_{\rm tot}{}^\mu{}_\nu T_{\rm tot}{}^\nu{}_\mu$, which equals $E_0^2$ by
-Rainich's identity $(T\eta)^2=E_0^2\,\id$ \cite{Rainich1925}. By contrast $|q_2|=|\alpha^2+\beta^2|\,|q|=\bigl(1-4(\Im\alpha\bar\beta)^2\bigr)^{1/2}|q|$ sweeps $[0,|q|]$. The complex invariant $q_2$ is preserved exactly on
+Rainich's identity $(T\eta)^2=E_0^2\,\id$ \cite{Rainich1925}, \cite[pp.~329--330]{PenroseRindler84}. By contrast $|q_2|=|\alpha^2+\beta^2|\,|q|=\bigl(1-4(\Im\alpha\bar\beta)^2\bigr)^{1/2}|q|$ sweeps $[0,|q|]$. The complex invariant $q_2$ is preserved exactly on
 the circle. Its modulus $|q_2|$ is preserved exactly where $\Im\alpha\bar\beta=0$, that is on the torus $(\alpha,\beta)=e^{i\psi}(\cos t,\sin t)$, the orbit of the copy
 rotation and the overall duality rotation $e^{\psi G_2}$; for example $\iota_{i,0}$ gives $q_2=-q$. At the equal split with relative duality angle $\theta$ ($\beta=e^{i\theta}\alpha$), $|q_2|=|\cos\theta|\,|q|$, which vanishes at
 $\theta=\pi/2$.
@@ -678,9 +684,10 @@ tensor form of the identity $E_6^2=E_0^2+|\mathbf S|^2$ of \cref{sec:energy-iden
 the imaginary part from $T^{0i}$, and conversely. So $T(Rz)=T(z)$ for all $z$ iff $R$ commutes with every rank-one Hermitian matrix, iff $R$ is a
 phase. $q(Rz)=q(z)$ for all $z$ iff $R^{\!\top}R=\id$, which for unitary $R$ means $\bar R=R$. If $W^*W=W^{\!\top}W=\id$ the identity gives
 $V^{\!\top}V=0$.
+\checks{d5-3c to d5-3e}
 \end{proof}
 
-All three parts are inherited: they are the linear algebra of a beam splitter acting on $\C^3\otimes\C^2$ (d5-3c to d5-3e). What is not
+All three parts are inherited: they are the linear algebra of a beam splitter acting on $\C^3\otimes\C^2$. What is not
 inherited is the reading.
 
 \begin{remark}[Two rest energies of a duplicate]
@@ -690,8 +697,8 @@ form of $E^2=(pc)^2+(mc^2)^2$ (\cref{sec:energy-identity}). On two copies the tw
 $\sum_kE_0^{(k)}$, $E_{\rm pair}$) is preserved by the whole three-sphere, the holomorphic invariant $q_2$ only by the circle (fixed). Reading this as the
 point where duplication changes the meaning of ``rest energy'' is interpretive. Which one deserves the name depends on the group. The invariants of a pair
 under the diagonal $\so{3,\C}$ are the entries of the complex Gram matrix $Q_{kl}=z_k\cdot z_l$; the copy algebra $\so{2,\C}$ preserves
-$\Tr Q=q_2$ and $\det Q$ but not $Q_{11}$ (d5-3f); and the closure sees $|q_2|$ of the momentum field (\cref{d5:prop:balance}). Two
-counter-propagating null fields, $z_1=(1,i,0)$ and $z_2=(1,-i,0)$, have $E_0^{(k)}=0$ and $q_2=0$, yet $E_{\rm pair}^2=2$ (d5-3i). Their rest energy as a pair is the rest-energy density $M_{\rm pair}=2$ of the summed stress tensor (\cref{d6:thm:pair}), not
+$\Tr Q=q_2$ and $\det Q$ but not $Q_{11}$; and the closure sees $|q_2|$ of the momentum field (\cref{d5:prop:balance}). Two
+counter-propagating null fields, $z_1=(1,i,0)$ and $z_2=(1,-i,0)$, have $E_0^{(k)}=0$ and $q_2=0$, yet $E_{\rm pair}^2=2$. Their rest energy as a pair is the rest-energy density $M_{\rm pair}=2$ of the summed stress tensor (\cref{d6:thm:pair}), not
 $E_{\rm pair}=\sqrt2$: $E_{\rm pair}$ is positive exactly when $M_{\rm pair}$ is, and equals it only when $\det Q=0$, as on every duplicate of one field
 (\cref{d6:thm:pair}). A nonzero $M_{\rm pair}$ is a kinematic analogue, at one field point, of the invariant mass of two photons, which permits $\gamma\gamma\to e^+e^-$
 \cite{BreitWheeler34}; it is a local rest-energy density, not an invariant mass, and the analogy describes no production process. A single null field
@@ -700,6 +707,7 @@ $\gamma\to e^+e^-$ in vacuum (the photon kinematics inherited; both analogies in
 genuine duplication of a quantum, $z\mapsto z\otimes z$, is quadratic; that is the no-cloning theorem \cite{WoottersZurek82} (inherited; treating the field point $z$ as a quantum state is interpretive). A
 linear duplication divides the undivided energy; it does not multiply it.
 \end{remark}
+\checks{d5-3f, d5-3i}
 
 \begin{proposition}[An isometric complex structure exists only on the duplicate]
 \label{d5:prop:cx}
@@ -716,7 +724,8 @@ commuting with the diagonal boosts is $\R\,C_v$.
 
 \begin{proof}
 (i) If $J^{\!\top}\eta J=\eta$ and $J^2=-\id$, then $h(x,y)=\eta(x,y)+i\,\eta(x,Jy)$ is a Hermitian form on $(\R^6,J)\cong\C^3$ with $\Re h=\eta$. A
-Hermitian form of signature $(p,q)$ has real signature $(2p,2q)$, never $(3,3)$. (ii) and (iii) are computed (d5-3g, d5-3h).
+Hermitian form of signature $(p,q)$ has real signature $(2p,2q)$, never $(3,3)$. (ii) and (iii) are computed (Appendix~D).
+\checks{d5-3g, d5-3h}
 \end{proof}
 
 Part (i) is inherited, the signature parity of Hermitian forms. It bites because the arena's triples are odd, and that much is fixed. Read
@@ -743,10 +752,11 @@ preserves $q_2$ and not $E_6\oplus E_6$.
 \item $\Cent(G_2)$ meets $\lint^{(1)}$ in $0$, and the elements of $\so{6,6}$ commuting with both $G_2$ and $\lint^{(1)}$ form $\lG^{(2)}\cong\so{3,\C}$.
 \end{enumerate}
 \end{proposition}
+\checks{d5-4a to d5-4c}
 
 Part (i) is the $n=2$ member of \cref{thm:so9C}, with the same proof, and the dimension $72$ at $n=3$ re-verifies that theorem.
 Part (iii) restates row three of \cref{prop:commutantsn} and \cref{thm:algebra} with $k_B=2$ (fixed there). Parts (ii) and (iv) are fixed,
-and (iv) is the $n=2$ analogue of \cref{thm:nocommon} (d5-4a to d5-4c).
+and (iv) is the $n=2$ analogue of \cref{thm:nocommon}.
 
 \begin{proposition}[Duplicated momentum fields in the closure]
 \label{d5:prop:balance}
@@ -759,9 +769,10 @@ rate is then exactly constant, and nonzero when $h(0)\neq0$, while each copy kee
 the same inertia and $(\nu_1,\nu_2)\neq(0,0)$ a constant nonzero rate requires $E_0(\pi_0)=0$ (\cref{cor:constrate}); for
 $(\nu_1,\nu_2)=(0,0)$ the rate is constant for all data.
 \end{proposition}
+\checks{d5-9f}
 
 This restates \cref{prop:several} and \cref{cor:constrate} (fixed there). The expression of $R_{\rm eff}$ through $q_2$ for duplicates is a
-one-line consequence (fixed; d5-9f). So, for $(\nu_1,\nu_2)\neq(0,0)$, a duplicate can do what one copy cannot: run at an exactly constant rate while its copies carry nonzero
+one-line consequence (fixed). So, for $(\nu_1,\nu_2)\neq(0,0)$, a duplicate can do what one copy cannot: run at an exactly constant rate while its copies carry nonzero
 rest energy in the momentum field, in the sense that $E_0(\pi^{(k)})\neq0$. Reading $E_0(\pi^{(k)})$ as a rest energy is the interpretive dictionary stated after \cref{en:closure}. The identification $mc^2=\hbar\kappa$ concerns the common rate $\kappa=h/I_0$ of both copies, which does not depend on $E_0(\pi^{(k)})$, so it does not make $E_0(\pi^{(k)})$ a mass (interpretive).
 
 % --- source: rest_energy/d5_duplication#6 (The five Lorentz actions at the second rung)
@@ -787,7 +798,7 @@ binding on both & $(0,2,0)$ & $\so{2,\C}$ & $2$ & $1$ & $2\,\Lambda^2V$ & intege
 \end{tabular}
 \caption{The Lorentz actions at $n=2$ and the grade-two elements commuting with them (\cref{thm:algebra}), with their compact parts,
 the content of the vector space (Lorentz Casimir $3$ on a four-vector $V$, $4$ on a field strength $\Lambda^2V$), and the effect of a $2\pi$
-rotation on $S_2$. Every entry was computed in the realisation (d5-5a, d5-5b, d5-6b).}
+rotation on $S_2$. Every entry was computed in the realisation (Appendix~D).}
 \label{d5:tab:actions}
 \end{table}
 
@@ -795,10 +806,10 @@ Read row by row: under the spectator action copy~$2$ is a passenger whose six di
 $\lG$ on copy~$1$, copy~$2$'s whole $\so{3,3}$ becomes internal symmetry and no spin one-half survives. The diagonal interior action gives a
 compact algebra containing the copy rotation $M_{12}$, but only integer spin. The mixed action keeps only $J_1=e^{(1)}_2e^{(1)}_3$. With $\lG$ on both
 copies the frames are two field strengths mixed by $\so{2,\C}$. The table restates \cref{thm:algebra} and \cref{prop:orthospin}, \cref{prop:mixed} and \cref{prop:mixedcost} (fixed there), re-verified. For the mixed rung we also re-verified the Casimir identity
-$(C_{\rm mix}-\tfrac32)(C_{\rm mix}-\tfrac{11}2)=0$ with ranks $16$ and $48$ (d5-5b). We checked the grade-three element $\Theta_F$ of \cref{sec:mixed}, which identifies the frame field of copy~$2$ with $dA$ of copy~$1$. It and $\Theta_F$ followed by $G$ are invariant and span the
+$(C_{\rm mix}-\tfrac32)(C_{\rm mix}-\tfrac{11}2)=0$ with ranks $16$ and $48$. We checked the grade-three element $\Theta_F$ of \cref{sec:mixed}, which identifies the frame field of copy~$2$ with $dA$ of copy~$1$. It and $\Theta_F$ followed by $G$ are invariant and span the
 invariants in $\Lambda^2(\text{four-plane}_1)\otimes V^{(2)}$, of dimension two as stated there. Here $\text{four-plane}_1=\langle e^{(1)}_1,e^{(1)}_4,e^{(1)}_5,e^{(1)}_6\rangle$ is the interior four-plane of copy~$1$ and $V^{(2)}$ is the span of the $e^{(2)}_a$, the space of copy~$2$ alone, which \cref{sec:mixed} writes $V_2$. The full space of invariant grade-three elements has
 dimension four: the other two lie in $\Lambda^3V^{(2)}$, among the trivectors of copy~$2$ alone, the two $\lG$-invariant trivectors of
-$(\Lambda^3\R^6)_\C=2\,(0,0)\oplus2\,(1,1)$ (\cref{sec:readingsexclude}; d5-5c). This is a precision, not a correction. The mixed rung is the only
+$(\Lambda^3\R^6)_\C=2\,(0,0)\oplus2\,(1,1)$ (\cref{sec:readingsexclude}). This is a precision, not a correction. The mixed rung is the only
 action at $n=2$ that houses both readings, at the price of the whole internal algebra.
 
 % --- source: rest_energy/d5_duplication#7 (Spin and statistics of the duplicate)
@@ -818,11 +829,12 @@ $C_{\rm cop}+C_\Delta=4$. The exchange $\tau_K$ commutes with the diagonal Loren
 carry identical Lorentz content, $0,3,4$ on $4,16,12$ dimensions each.
 \end{enumerate}
 \end{proposition}
+\checks{d5-6a, d5-6b, d5-6c}
 
 This restates \cref{prop:orthospin}, \cref{thm:casid} at $n=2$ ($\tfrac12n(n+2)=4$) and the last paragraph of \cref{sec:mixed} (fixed there),
-with the $2\pi$ eigenvalues computed (d5-6a, d5-6b). That two spin-$\tfrac12$ constituents make an integer-spin composite is inherited
+with the $2\pi$ eigenvalues computed (Appendix~D). That two spin-$\tfrac12$ constituents make an integer-spin composite is inherited
 \cite{EhrenfestOppenheimer31}: under the diagonal action the duplicate of a fermion is a boson, and fermions need an odd number of interior
-constituents. The Lorentz isomorphism of the two exchange sectors in (iii) is fixed (d5-6c). It holds because exchange reverses the copy
+constituents. The Lorentz isomorphism of the two exchange sectors in (iii) is fixed. It holds because exchange reverses the copy
 charge, pairing charge $\pm m$, and splits the neutral sector evenly; there is no ``singlet antisymmetric, triplet symmetric'' rule once the
 surplus directions and the Koszul signs are included.
 
@@ -848,9 +860,10 @@ of $\lint^{(1)}$ and the $28$ internal bivectors in $M_{64}(\R)$ is spanned by t
 exactly $\pm\Omega$ and $\pm J$, and only $\pm J$ commute with the gammas.
 \end{enumerate}
 \end{proposition}
+\checks{d5-7a to d5-7c, d5-8, d5-7d}
 
-Parts (i), (ii) and (iv) restate earlier results (fixed there), re-verified in the realisation of $\Cl(6,6)$ (d5-7a to d5-7c, d5-8).
-Part (iii) is fixed but elementary (d5-7d). The vacuum of \cref{thm:towervac} is built on four positive internal directions, two of them the surplus pair $a,b$ of copy~$1$. A
+Parts (i), (ii) and (iv) restate earlier results (fixed there), re-verified in the realisation of $\Cl(6,6)$.
+Part (iii) is fixed but elementary. The vacuum of \cref{thm:towervac} is built on four positive internal directions, two of them the surplus pair $a,b$ of copy~$1$. A
 grade-four blade in the five positive internal generators commutes with $Q$ exactly when it contains both $a$ and $b$, so it straddles the copies.
 Part (iii) covers only these positive blades, not blades that also use the negative internal directions of copy~$2$. At one copy the first rung is
 rigid by the commutant argument of \cref{prop:rigid}, without reference to blades, so the vacuum exists because there are two copies. Part (iv) adds one
@@ -894,7 +907,7 @@ $2/(m\kappa_2)$.
 $S=(iK+\beta\varepsilon)\otimes\id_3$, whose characteristic polynomial is $\lambda^2-i(\kappa_1+\kappa_2)\lambda-\kappa_1\kappa_2+\beta^2$; the sector $G_2=-i$ is
 its conjugate. (iii) $K\varepsilon-\varepsilon K=(\kappa_2-\kappa_1)\sigma_x$. If $\kappa_1=\kappa_2=\kappa$, then $X=e^{-b\tau}Y$ and $\pi=e^{-b\tau}\varpi$ turn
 the system into $b=0$ with rate $\kappa$; if $\beta\neq0$ and $\kappa_1\neq\kappa_2$, this substitution makes the binding $e^{b\tau}(K\otimes G)e^{-b\tau}$ time-dependent. The
-centraliser dimensions are computed. (iv) is a symbolic identity (d5-9c). (v) If $\kappa_1\neq\kappa_2$ and $\kappa_1\kappa_2\neq\beta^2$, then $\omega_+\neq\omega_-$,
+centraliser dimensions are computed. (iv) is a symbolic identity (Appendix~D). (v) If $\kappa_1\neq\kappa_2$ and $\kappa_1\kappa_2\neq\beta^2$, then $\omega_+\neq\omega_-$,
 $\omega_-\neq0$ and $\omega_++\omega_-=\kappa_1+\kappa_2>0$, so the polynomial of (iv) has four simple imaginary roots and $M$ is semisimple with imaginary
 spectrum. If $\kappa_1=\kappa_2=\kappa>0$, use (iii) and the boundedness of the $b=0$ system (\cref{thm:neutral}); if $\kappa=0$ the substituted
 system is free drift. If $\kappa_1\neq\kappa_2$ and $\kappa_1\kappa_2=\beta^2$, then $\omega_-=0$, and $M$ is semisimple at $0$ iff $\ker S^\dagger\subset\operatorname{im}S$.
@@ -902,12 +915,13 @@ Because $S^{\!\top}=-S$ and $S^\dagger=-\eta_2S\eta_2$, this says that $\ker S$ 
 the real parts of $v\otimes c$ in the $G_2=i$ sector, with $c\in\C^3$ in the basis $e_j-ie_{j+3}$ and $v=(\beta,i\kappa_1)$ (or $v=(1,0)$ when $\beta=\kappa_1=0$), and
 $\eta_2(\Re(v\otimes c),\Re(v\otimes c'))=\Re\bigl[(v\cdot v)(c\cdot c')\bigr]$. This vanishes for all $c,c'$ iff $v\cdot v=\beta^2-\kappa_1^2=0$, which together
 with $\kappa_1\kappa_2=\beta^2$ means $\kappa_1=\kappa_2$ or $\beta=\kappa_1=0$, and in the second case $v=(1,0)$ is not isotropic; so there is a Jordan block.
-(vi) Vieta and expansion. The orbit sizes are numerical (d5-9e, d5-9g).
+(vi) Vieta and expansion. The orbit sizes are numerical (Appendix~D).
+\checks{d5-9c, d5-9e, d5-9g, d5-9a to d5-9d}
 \end{proof}
 
 Parts (ii) and the seesaw in (vi) are inherited: two-level mixing with detuning $\tfrac12(\kappa_1-\kappa_2)$ and coupling $\beta$, the generalised Rabi
-splitting, and the seesaw formula \cite{Minkowski77}. Part (i) restates \cref{prop:commutantsn} (fixed there). Parts (iii)--(v) are fixed
-(d5-9a to d5-9d). The exact checks are: bounded at $(\kappa_1,\kappa_2,\beta)=(1,3,\tfrac25),(0,5,\tfrac12),(2,2,\tfrac13),(1,1,1),(2,2,0)$ and
+splitting, and the seesaw formula \cite{Minkowski77,MohapatraSenjanovic80}. Part (i) restates \cref{prop:commutantsn} (fixed there). Parts (iii)--(v) are fixed
+. The exact checks are: bounded at $(\kappa_1,\kappa_2,\beta)=(1,3,\tfrac25),(0,5,\tfrac12),(2,2,\tfrac13),(1,1,1),(2,2,0)$ and
 $(0,\tfrac1{100},1)$; unbounded at $(0,0,\tfrac12),(1,4,2),(1,9,3),(0,3,0)$. At $(0,5,\tfrac12)$, $\omega_-=-0.04951$ against $\beta^2/\kappa_2=0.05$, and
 $\sup_{t\le600}\|e^{Mt}\|=19.86$ against $1/|\omega_-|=20.2$. At $(0,\tfrac1{100},1)$ the lines are $1.00501$ and $-0.99501$, and the supremum over a beat
 period is $200.0=2/(m\kappa_2)$. So the seesaw orbit is bounded, with amplitude of order $1/(m|\omega_-|)$ for $\beta\ll\kappa_2$ and $2/(m\kappa_2)$ for
@@ -936,7 +950,7 @@ Klein factor determined up to conjugation; $S_2=S\otimes S$ as the Fock space of
 to be respected, with the angle $\phi$ free; and the vacuum point on $S^4$. \emph{Added} at $n=2$ (fixed; the copy algebra, the copy charge, the constant-rate closure, the vacuum and the mixed rung restate earlier chapters, while the complex-structure statement of \cref{d5:prop:cx}, the comparison $\so6\supset\uu3'$, the form of $R_{\rm eff}$ through $q_2$ and the inter-copy $b$-field are fixed here): the copy algebra $\so{2,\C}$ on two
 binding frames (dimension $0$ at $n=1$); an $\eta$-isometric complex structure and a compact, Lorentz-invariant copy charge (none at $n=1$); a
 Lorentz-compatible energy symmetry $\so6\supset\uu3'$, against $\so3$; a closure with constant rate and non-null copies, $E_0(\pi^{(k)})\neq0$; a non-rigid,
-Lorentz-invariant vacuum; the mixed rung, which houses both readings; and an inter-copy $b$-field that confines (d5-10 collects the
+Lorentz-invariant vacuum; the mixed rung, which houses both readings; and an inter-copy $b$-field that confines (Appendix~D collects the
 dimensions). \emph{Lost}: spin one-half under the diagonal interior action, and the uniqueness of the photon direction (\cref{cor:tradeoff}).
 
 \paragraph{Processes.} \Cref{d5:tab:processes} lists the physical processes that take one copy to two, and what each preserves.
@@ -974,34 +988,6 @@ the quadratic energy, $(E_6\oplus E_6)(z,z)=2E_6(z)$ (\cref{d5:rem:twoE0}), and 
 energy and divides it equally between the copies. Copying classical field data is well defined; the no-cloning theorem, which concerns the
 universal copying of an unknown quantum state by a physical quantum operation, is a separate statement (inherited).
 
-\begin{table}[t]
-\centering
-\footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{8.1cm}>{\raggedright\arraybackslash}p{5.0cm}>{\raggedright\arraybackslash}p{2.0cm}@{}}
-\toprule
-statement & class & checks\\
-\midrule
-\cref{d5:prop:graded}: graded tensor product, $\Cl(6,6)=M_{64}(\R)$, Klein factor forced & inherited (restated: \eqref{eq:tower}) & d5-1a to d5-1d\\
-\cref{d5:prop:fock}: Fock space, Jordan--Wigner strings, pole operators $=\id-2N_i$ & inherited (reading of \cref{prop:grading}) & d5-1e\\
-\cref{d5:prop:cmrel}: halves, $\pi/4$ copy rotation, $\tau_K=g_1\cdots g_6$, what each half carries & inherited; identities fixed & d5-1f, d5-2a to d5-2c\\
-\cref{d5:prop:energysym}: $\uu2$, $\so{2,\C}$, $\so2$; dual pair & fixed (restated: \cref{prop:commutantsn}); inherited & d5-3a, d5-3b\\
-\cref{d5:thm:dup}: duplication maps, $S^3$ and circle, $q_2$ versus $T$ & inherited; reading fixed & d5-3c to d5-3e\\
-\cref{d5:rem:twoE0}: two rest energies; Gram invariants; pair invariant; no cloning & fixed; inherited; analogies interpretive & d5-3f, d5-3i\\
-\cref{d5:prop:cx}: isometric complex structure only at $n\ge2$; $\so6\supset\uu3'$ & inherited (parity); fixed & d5-3g, d5-3h\\
-\cref{d5:prop:so6C}: $\Cent(G_n)=\so{3n,\C}$; $\mathbf1\oplus\mathbf3\oplus\mathbf5$; copy algebra; analogue of \cref{thm:nocommon} & fixed (restated: \cref{thm:so9C}, \cref{prop:commutantsn}) & d5-4a to d5-4c\\
-\cref{d5:prop:balance}: closure sees $|q_2(\pi)|$; balance with non-null copies & fixed (restated: \cref{prop:several}, \cref{cor:constrate}) & d5-9f\\
-\cref{d5:tab:actions}: five Lorentz actions; mixed rung; $\Theta_F$ (dimension $2$ within $\Lambda^2(\text{four-plane}_1)\otimes V^{(2)}$, $4$ in all) & fixed (restated: \cref{thm:algebra}, \crefrange{prop:mixed}{prop:mixedcost}) & d5-5a to d5-5c\\
-\cref{d5:prop:spin}: spin and statistics, Casimirs, exchange sectors & fixed (restated: \cref{prop:orthospin}, \cref{thm:casid}); inherited & d5-6a to d5-6c\\
-\cref{d5:prop:vacuum}: rigid first rung, $S^4$ vacuum, straddling, $J=J_1\otimes\omega$ & fixed (restated: \cref{prop:rigid}, \cref{thm:towervac}, \cref{thm:S4}, \cref{thm:i}) & d5-7a to d5-7d, d5-8\\
-\cref{d5:thm:bfield2}: inter-copy $b$-field: uniqueness, spectrum, removability, boundedness criterion, seesaw & fixed; mixing and seesaw inherited & d5-9a to d5-9e, d5-9g\\
-\cref{d5:rem:dealbreaker}: the deal-breaker reading & fixed; obstructed for $\kappa_1=\kappa_2=0$; $mc^2=\hbar\kappa$ an identification & ---\\
-\cref{d5:sec:assess}: comparison $n=1$ against $n=2$ & fixed; mostly restated (\cref{prop:commutantsn}) & d5-10\\
-\bottomrule
-\end{tabular}
-\caption{Claims of \cref{d5:sec:main}, their classes, and the checks printed by \texttt{d5\_duplication\_math.py}. ``Restated'': established in an earlier chapter, restated and re-verified here.}
-\label{d5:tab:claims}
-\end{table}
-
 % --- source: emergence/e1_two_from_one#0 ((head))
 % Track e1 -- One particle or two: the second rung Cl(6,6).
 % New references: sections/bib_e1.tex.
@@ -1026,7 +1012,7 @@ $\Cl(6,6)$, and an ungraded exchange that is not the Clifford exchange (construc
 under the diagonal action). The Fock number of the tower counts quanta, not particles. No gauge-admissible field that commutes with the
 binding root changes it (fixed). It is not invariant under the interior Lorentz algebra, under the boosts of $\lG$, or under the
 charge $J$ (fixed), so as a particle number it is an internal reading (interpretive). Identifiers e1-$n$ refer to the \texttt{PASS} lines of
-\texttt{e1\_two\_from\_one.py} (\cref{e1:tab:claims}).
+\texttt{e1\_two\_from\_one.py}.
 
 \paragraph{Notation.} $S=\R^8$ with the realisation of equation~\cref{eq:realisation}, $\omega=e_1\cdots e_6$, $J=e_2e_3$, $T=e_1e_2e_3$,
 $\Omega=e_1e_4e_5e_6$, and $\gamma^\mu=(e_1,e_4,e_5,e_6)$. \cref{app:realisation} records $\omega=J\Omega=\Gamma$, the chirality. On
@@ -1071,11 +1057,12 @@ blades it contains. A blade commutes with all $E_{(1,b)}$ exactly when it is $\G
 parity $\varepsilon$, that is $\pm\id\otimes e_J$ (\cref{d5:prop:graded}(iii)). The uniqueness is the Skolem--Noether theorem in
 $\id\otimes M_8(\R)\cong M_8(\R)$. (iii) $\omega=J\Omega$ by moving $e_1$ past $e_2e_3$, and $(-1)^{N_1+N_2+N_3}=-\omega$ is \cref{d5:prop:fock}. (iv) Distinct blades $B,B'$ have $\Tr(B^{\!\top}B')=0$ because $B^{\!\top}B'$ is $\pm$ a blade other than $\id$. The square is
 a one-line expansion. (v) $\Gamma^{(j)}=\id^{\otimes(j-1)}\otimes\omega\otimes\id^{\otimes(n-j)}$, and the $\omega$'s cancel in pairs.
+\checks{e1-1a to e1-1d}
 \end{proof}
 
 Parts (i)--(iii) restate \cref{d5:prop:graded} and~\cref{d5:prop:fock} (inherited there) and \cref{app:realisation}; naming
-$u_a=\Gamma^{(1)}E_{(2,a)}$ as the commuting copy is a restatement in this notation (e1-1a to e1-1d). The
-Klein--Jordan--Wigner reading is inherited \cite{JordanWigner28,Klein38}, and so is the exponential law \cite{Chevalley54,LawsonMichelsohn89}. Two
+$u_a=\Gamma^{(1)}E_{(2,a)}$ as the commuting copy is a restatement in this notation. The
+Klein--Jordan--Wigner reading is inherited \cite{JordanWigner28,Klein38}, and so is the exponential law \cite{Chevalley54,LawsonMichelsohn}. Two
 remarks organise the rest of the section. First, bivectors do not see the grading: $E_{(2,a)}E_{(2,b)}=\id\otimes e_ae_b$. Hence each
 constituent's $\lint^{(k)}$ and $\lG^{(k)}$, its charge $J^{(k)}=E_{(k,2)}E_{(k,3)}$ and its number $N^{(k)}$ are the same operators in both
 readings, and the two Lorentz algebras commute in both. Second, the readings differ only in their odd elements, the gamma matrices and
@@ -1122,12 +1109,14 @@ multiplicity. (iv) If $E_{(1,1)}\psi=s_1\psi$ and $E_{(2,1)}\psi=s_2\psi$, then 
 distinct constituents anticommute, so the cross terms of $(D_1+D_2)^2$ cancel. (v) $T^{(k)}=J^{(k)}\times(\text{the mass term of copy }k)$, both
 $T^{(k)}$ square to $-\id$, and they commute. $J^{(1)}$ commutes with $E_{(1,1)}$ and $E_{(2,1)}$ and squares to $-\id$, so
 $(J^{(1)}H_g)^2=-H_g^2$. (vi) As (i) and (iii), with $2^n$ joint signs.
+\checks{e1-2a to e1-2g}
 \end{proof}
 
 Parts (i) and (iii) at $m_1=m_2$ restate \cref{d6:prop:dirac}(iv). The general masses, the rotation (ii), the joint mass shells
-(iv), the flows (v) and the ladder (vi) are fixed (e1-2a to e1-2g). The free-particle facts behind (iv) are inherited. A system of two
-particles has two mass-shell conditions, one per particle, imposed simultaneously, as in the two-body Dirac (Breit) equation
-\cite{Breit29}. A single particle in a doubled momentum space has one, $p^{(1)}\cdot p^{(1)}+p^{(2)}\cdot p^{(2)}=M^2$. By (ii) and (iv)
+(iv), the flows (v) and the ladder (vi) are fixed. The free-particle facts behind (iv) are inherited. A system of two
+particles has two mass-shell conditions, one per particle, imposed simultaneously, as in relativistic two-body constraint dynamics \cite{CraterVanAlstine83}; Breit's two-body equation \cite{Breit29}
+is instead a single equation with one time.
+A single particle in a doubled momentum space has one, $p^{(1)}\cdot p^{(1)}+p^{(2)}\cdot p^{(2)}=M^2$. By (ii) and (iv)
 the graded tower is of the second kind. Its two copies admit no simultaneous nonzero-mass Dirac constraints of the graded form, its rest energy is one value $M$, and the second copy
 enters the one particle as further momentum and mass directions. The ungraded operators are of the first kind: the energies add, and
 the pair threshold is $m_1+m_2$.
@@ -1167,9 +1156,10 @@ surplus index; the ungraded gammas $u_\mu=\Gamma^{(1)}E_{(2,\mu)}$ contain both 
 $J^{(2)}$ not at all. Directly, $\id\otimes\gamma$ commutes with $J\otimes\id$ and $\id\otimes J$. (iv) $E_{(1,2)}E_{(2,2)}\omega_S=-E_{(2,2)}E_{(1,3)}E_{(2,2)}E_{(2,3)}=E_{(1,3)}E_{(2,3)}$, by the anticommutation of distinct
 generators. On $W$, $\omega_S=-\id$, so the two surplus terms of $C_b$ cancel. A cross surplus bivector shares one index
 with each $J^{(k)}$.
+\checks{e1-3a, e1-3b, e1-3f}
 \end{proof}
 
-The tensor-product linear algebra of (i) is inherited. Parts (ii)--(iv) are fixed (e1-3a, e1-3b, e1-3f). With the external $i$ of
+The tensor-product linear algebra of (i) is inherited. Parts (ii)--(iv) are fixed. With the external $i$ of
 \cref{d6:prop:dirac}(i), $J^{(1)}+J^{(2)}$ is $2J$ on $W$ and $0$ on $\overline W$. So $W$ carries total charge $\pm2$, two particles
 of equal charge, and $\overline W$ the neutral pairs, among them the particle--antiparticle state $\psi\otimes C\phi$ of that proposition
 (restated; the charge reading interpretive). The question is now whether anything in the algebra selects $W$ and the complex
@@ -1211,11 +1201,12 @@ central idempotent $\half(\id-\omega_S)$, so its commutant on $W$ is the compres
 (iv) The same parity count with $4n$ interior and $2n$ surplus generators: a blade containing all $4n$ interior generators has grade $4n$ or
 $6n$, both even, so it fails. The square follows from equation~\cref{eq:transpose}, and the dimension is $8^n/2^{n-1}$, because the $n-1$
 involutions $J^{(k)}J^{(k+1)}$ commute and have traceless products.
+\checks{e1-3c to e1-3e, e1-3g, e1-3h}
 \end{proof}
 
 Part (i) is fixed, with the quaternion commutant of one copy restated from \cref{rem:ambient}. Part (ii) restates \cref{thm:i} and \cref{d5:prop:vacuum}(iv) (fixed there), and the comparison with $W$ is fixed. Part (iii) is obstructed under the
-stated hypotheses (e1-3c to e1-3e, e1-3g). Part (iv) restates the selection at odd $n$ of \cref{prop:diagtower}(ii) (fixed there)
-and adds that nothing is selected at even $n$ (fixed; e1-3h).
+stated hypotheses. Part (iv) restates the selection at odd $n$ of \cref{prop:diagtower}(ii) (fixed there)
+and adds that nothing is selected at even $n$ (fixed).
 
 \begin{corollary}[No selected two-particle complex structure]
 \label{e1:cor:nocx}
@@ -1258,10 +1249,11 @@ $a^\pm_{k,i}$ is proportional to $e_i\pm e_{i+3}$ in constituent $k$, the $\pm1$
 is one, and the spin representation of $\so{V_n}$ is faithful. Hence $[N,X]=0$ iff $[\ad N,\ad X]=[K_n,\ad X]=0$. Under $\ad K_n$,
 $\so{V_n}\cong\Lambda^2V_n=\Lambda^2L_+\oplus(L_+\otimes L_-)\oplus\Lambda^2L_-$ has eigenvalues $2,0,-2$, and $L_\pm$ are isotropic because
 $\eta(e_i\pm e_{i+3},e_j\pm e_{j+3})=\delta_{ij}-\delta_{ij}$. (iii) Grade parity.
+\checks{e1-4a, e1-4b, e1-4g}
 \end{proof}
 
 Part (i) restates \cref{d5:prop:fock}. The rest is the standard structure of the spin representation on the exterior algebra of
-a maximal isotropic subspace \cite{Chevalley54}, inherited, with its realisation in the tower fixed (e1-4a, e1-4b, e1-4g). The question
+a maximal isotropic subspace \cite{Chevalley54}, inherited, with its realisation in the tower fixed. The question
 is which of these directions are physical.
 
 \begin{theorem}[Compact fields conserve the quanta]
@@ -1287,12 +1279,12 @@ forms are those of \cref{d5:prop:so6C}(i). (ii) $X$ maps $L_\pm$ to $L_\mp$, so 
 $G_n$ commutes with $X$, maps $L_+$ onto $L_-$ (because $G_nK_n=-K_nG_n$) and normalises $\so{\eta}$, so conjugation by $G_n$ carries the $\Lambda^2L_+$
 component of $X$ to its $\Lambda^2L_-$ component. They vanish together. (iii) Gauge admissibility is compactness, the criterion of
 \cref{sec:sigrule}.
+\checks{e1-4c, e1-4d}
 \end{proof}
 
 The theorem is fixed. It was checked exactly on vectors at $n=1,\dots,4$, where $\dim\Cent(K_n)\cap\so{3n,3n}=9,36,81,144$,
 $\dim\Cent(G_n)\cap\so{3n,3n}=6,30,72,132$ and the compact part has half of it. It was checked entry by entry on $S_n$ at $n=1,\dots,4$ for every
-paired rotation $e_ie_j-e_{i+3}e_{j+3}$ and every paired boost $e_ie_{j+3}-e_je_{i+3}$, within one constituent and across two (e1-4c,
-e1-4d). At $n=4$, $S_4$ has dimension $4096$, and the generators were handled as signed permutations.
+paired rotation $e_ie_j-e_{i+3}e_{j+3}$ and every paired boost $e_ie_{j+3}-e_je_{i+3}$, within one constituent and across two. At $n=4$, $S_4$ has dimension $4096$, and the generators were handled as signed permutations.
 
 \begin{proposition}[The quanta and the Lorentz algebras]
 \label{e1:prop:Nlorentz}
@@ -1317,9 +1309,10 @@ $\pm E_{(2,a)}$ (\cref{d5:prop:cmrel}(ii)). The copy
 boost is a paired boost (\cref{d5:prop:so6C}(iii)); apply \cref{e1:thm:Nrule}(ii). (ii) $\lint\cap\mathfrak{gl}(3,\R)$ is computed: of
 the six planes in $\langle e_1,e_4,e_5,e_6\rangle$ only $\langle e_1,e_4\rangle$ is $K$-invariant, and $J$ involves the modes $a^+_2a^+_3$. (iii) is
 \cref{e1:thm:Nrule} at $n=1$, with $\lG=\Cent(G)\cap\so{3,3}$ (\cref{thm:GLorentz}).
+\checks{e1-4e, e1-4f}
 \end{proof}
 
-All three parts are fixed (e1-4e, e1-4f), and (i) gives a precise sense to the copy rotation as a hop of quanta between the constituents
+All three parts are fixed, and (i) gives a precise sense to the copy rotation as a hop of quanta between the constituents
 at fixed total number. Part (ii) corrects an easy expectation. The Fock number is not invariant under the spatial rotations of the
 interior four-plane, only under one of its boosts, and it does not commute with the charge $J$. The quanta counted by $N$ are therefore
 not Lorentz-invariant particles. Within $\lint$ they are invariant only under the one boost $e_1e_4$, the pole operator of the first mode;
@@ -1356,12 +1349,12 @@ $m_1=m_2$, but not with $H_g$.
 while $P(\omega\otimes e_1)P=e_1\otimes\omega$. (ii) The first identity restates \cref{d5:prop:cmrel}(iii). Hence
 $\tau_K\Gamma^{(1)}\tau_K=\Gamma^{(2)}$ and $\tau_Ku_1\tau_K=e_1\otimes\omega\neq u_1$, while bivectors $E_{(1,a)}E_{(1,b)}$ go to $E_{(2,a)}E_{(2,b)}$. (iii) $D$ is
 diagonal with entry $-1$ exactly where both $\omega$-eigenvalues are $-1$.
+\checks{e1-5a, e1-5b, e1-5c}
 \end{proof}
 
-Each swap is a symmetry of its own reading and not of the other: $P$ of the additive Hamiltonian, $\tau_K$ of the graded one (fixed; e1-5a,
-e1-5b). For the Lorentz content let $C=-\sum_{\mu<\nu}\eta^{\mu\mu}\eta^{\nu\nu}\Delta_{\mu\nu}^2$ be the diagonal Casimir, normalised as in \cref{sec:dualpair}. It is $\tfrac32$ on one constituent, it satisfies $C(C-3)(C-4)=0$ on $S_2$, and it takes the values $0$, $3$ and $4$ on
+Each swap is a symmetry of its own reading and not of the other: $P$ of the additive Hamiltonian, $\tau_K$ of the graded one (fixed). For the Lorentz content let $C=-\sum_{\mu<\nu}\eta^{\mu\mu}\eta^{\nu\nu}\Delta_{\mu\nu}^2$ be the diagonal Casimir, normalised as in \cref{sec:dualpair}. It is $\tfrac32$ on one constituent, it satisfies $C(C-3)(C-4)=0$ on $S_2$, and it takes the values $0$, $3$ and $4$ on
 $(0,0)$, $(\half,\half)$ and $(1,0)\oplus(0,1)$. On one constituent each boost is $J\Gamma$ times its dual rotation,
-$e_1e_4=J\Gamma\,e_5e_6$ and cyclically, so $\Gamma=\pm1$ are the two Weyl halves (e1-5c).
+$e_1e_4=J\Gamma\,e_5e_6$ and cyclically, so $\Gamma=\pm1$ are the two Weyl halves.
 
 \begin{proposition}[Statistics sectors]
 \label{e1:prop:stat}
@@ -1378,8 +1371,9 @@ $\tau_K=+1$ lies in $\Gamma^{(1)}=\Gamma^{(2)}=+1$, and that of $\tau_K=-1$ in $
 
 \begin{proof}
 All entries are traces of products of commuting integer matrices: the projectors $\half(\id\pm X)$ for $X\in\{\omega_S,P,\tau_K,\Gamma^{(1)},\Gamma^{(2)}\}$ and
-the spectral projectors of $C$ (e1-5d to e1-5f). (i) $PJ^{(1)}P=J^{(2)}$, which equals $J^{(1)}$ on $W$. (ii) Use \cref{e1:prop:swap}(iii). (iii)
+the spectral projectors of $C$. (i) $PJ^{(1)}P=J^{(2)}$, which equals $J^{(1)}$ on $W$. (ii) Use \cref{e1:prop:swap}(iii). (iii)
 $J^{(2)}=-J^{(1)}$ on $\overline W$, and $J^{(1)}$ commutes with $C$.
+\checks{e1-5d to e1-5f}
 \end{proof}
 
 \begin{table}[t]
@@ -1396,7 +1390,7 @@ $\tau_K=+1$ & $0^2\ 3^8\ 4^6$ & $0^2\ 3^8\ 4^6$ & $0^4\ 3^{16}\ 4^{12}$\\
 \bottomrule
 \end{tabular}
 \caption{Casimir content $c^d$ ($C=c$ on $d$ real dimensions) of the exchange sectors under the diagonal interior Lorentz algebra.
-Checks e1-5d to e1-5f.}
+Checks: Appendix~D.}
 \label{e1:tab:stat}
 \end{table}
 
@@ -1459,33 +1453,8 @@ the process is creation from a field, and the paper's second quantisation of one
 The graded masses add in quadrature and the ungraded ones additively. The rule of \cref{e1:thm:Nrule} holds. The common complex subspace
 $J^{(1)}=\cdots=J^{(n)}$ has dimension $2\cdot4^n$. The diagonal action selects an imaginary unit, $\omega_S=J^{(1)}\cdots J^{(n)}$, exactly at
 odd $n$. On the common subspace it acts as $(-1)^{(n-1)/2}J$, so at odd rungs the selected unit and the common complex structure agree up to
-sign there, while at even rungs there is no selected unit to compare (fixed; e1-1d, e1-2f, e1-3h, e1-4c, e1-4d). The physics of the odd rungs, whose diagonal sector is the vector-like matter of \cref{sec:actions},
+sign there, while at even rungs there is no selected unit to compare (fixed). The physics of the odd rungs, whose diagonal sector is the vector-like matter of \cref{sec:actions},
 is not examined here.
-
-\begin{table}[t]
-\centering
-\footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{8.3cm}>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}p{2.2cm}@{}}
-\toprule
-statement & class & checks\\
-\midrule
-\cref{e1:prop:copies}: commuting copy, commutant $\id\otimes M_8(\R)$, grade-$7$ generators, chirality dressing, rung $n$ & restated (\cref{d5:prop:graded}, \cref{d5:prop:fock}, \cref{app:realisation}); commutant dimension and uniqueness fixed; exponential law inherited & e1-1a to e1-1d\\
-\cref{e1:prop:rest}: quadrature against addition, rotated clock, joint mass shells, rest flows, rung $n$ & fixed; restated at $m_1=m_2$ (\cref{d6:prop:dirac}(iv)); two-body kinematics inherited & e1-2a to e1-2g\\
-\cref{e1:prop:W}: $W=S\otimes_\C S$, $\omega_S$, what preserves $W$, $C_b|_W=M_{12}|_W$ & fixed; tensor algebra inherited & e1-3a, e1-3b, e1-3f\\
-\cref{e1:prop:select}: per-particle units $\pm J^{(k)}$; $J_{\rm sel}=J^{(1)}\Gamma^{(2)}$; no unit at $k_I=2$; parity of $n$ & fixed; restated (\cref{thm:i}, \cref{prop:diagtower}; \cref{d5:prop:vacuum}); obstructed & e1-3c to e1-3e, e1-3g, e1-3h\\
-\cref{e1:cor:nocx}: no selected two-particle complex structure & fixed (as stated); reading interpretive & ---\\
-\cref{e1:prop:Nbiv}: $\ad N=K_n$, $\mathfrak{gl}(3n,\R)$, pairs, parity & restated (\cref{d5:prop:fock}); inherited; realisation fixed & e1-4a, e1-4b, e1-4g\\
-\cref{e1:thm:Nrule}: compact $\Leftrightarrow$ conserves $N$; boosts change it by $\pm2$; no gauge field creates pairs & fixed & e1-4c, e1-4d\\
-\cref{e1:prop:Nlorentz}: copy rotation hops quanta; $N$ against $\lint$, $J$, $\lG$ & fixed; particle reading interpretive & e1-4e, e1-4f\\
-\cref{e1:prop:swap}: $P$ against $\tau_K$ & fixed; $\tau_K$ restated (\cref{d5:prop:cmrel}) & e1-5a, e1-5b\\
-\cref{e1:prop:stat}, \cref{e1:tab:stat}: statistics sectors & fixed; Dirac$\otimes$Dirac inherited; $\tau_K$ on $S_2$ restated (\cref{d5:prop:spin}) & e1-5c to e1-5f\\
-\cref{e1:sec:answer}: which process; up the ladder; dynamical selection of $W$ & constructed; fixed; open & see text\\
-\bottomrule
-\end{tabular}
-\caption{Claims of \cref{e1:sec:main} and their classes. The checks are the \texttt{PASS} lines printed by the script
-\texttt{e1\_two\_from\_one.py}.}
-\label{e1:tab:claims}
-\end{table}
 
 % --- source: emergence/e2_processes#0 ((head))
 % Track e2 -- How one becomes two: vertices, thresholds and pair emergence.
@@ -1512,7 +1481,7 @@ four-plane and the charge $J$. The compact generators that commute with the bind
 common binding action a Lorentz-invariant number of quanta exists exactly at even rungs, and its quanta are shared equally by two constituents
 (fixed; \cref{e2:sec:invnumber}). (5) The copy rotation moves one quantum from one constituent to another and never doubles it; at unequal
 rates it does so by Rabi mixing (fixed; \cref{e2:sec:hop}). \Cref{e2:sec:answer} collects the processes with their classes. Identifiers
-e2-$n$ refer to the \texttt{PASS} lines of \texttt{e2\_processes.py} (\cref{e2:tab:claims}).
+e2-$n$ refer to the \texttt{PASS} lines of \texttt{e2\_processes.py}.
 
 \paragraph{Notation.} As in \cref{e1:sec:main}: $S=\R^8$ with the realisation of equation~\cref{eq:realisation}, the tower generators
 $E_{(k,a)}=\omega^{\otimes(k-1)}\otimes e_a\otimes\id^{\otimes(n-k)}$ on $S_n=S^{\otimes n}$ (equation~\cref{eq:tower}), $V=\R^{3,3}$,
@@ -1524,7 +1493,7 @@ interior four-plane $E=\langle e_1,e_4,e_5,e_6\rangle$ with $\gamma^\mu=(e_1,e_4
 $K_i=\half(e_ke_{j+3}-e_je_{k+3})$ and the rotations $L_k=-[K_i,K_j]$, for $(i,j,k)$ cyclic. $J=e_2e_3$. The Fock modes are
 $a^\pm_{k,i}=\half(E_{(k,i)}\pm E_{(k,i+3)})$, $N^{(k)}=\sum_ia^+_{k,i}a^-_{k,i}$ and $N=\sum_kN^{(k)}$ (\cref{d5:prop:fock}); $a^-_{k,i}$ is the
 transpose of $a^+_{k,i}$. On $S$ the basis vectors of the realisation are the Fock states, and $|n_1n_2n_3\rangle$ denotes the one with
-$N_i=n_i$; the Fock vacuum $|000\rangle$ is the first basis vector, and $|0\rangle$ is the first basis vector of $S_n$ (e2-1). $\varepsilon=\bigl(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\bigr)$
+$N_i=n_i$; the Fock vacuum $|000\rangle$ is the first basis vector, and $|0\rangle$ is the first basis vector of $S_n$. $\varepsilon=\bigl(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\bigr)$
 acts on the copy index. The copy rotation on vectors is $\varepsilon\otimes\id_6$ and the copy boost is $\varepsilon\otimes G$ (\cref{d5:sec:main}). We write
 \[
 \hat C:=\sigma(\varepsilon\otimes\id_6)=-\half\textstyle\sum_a\eta_{aa}E_{(1,a)}E_{(2,a)} ,
@@ -1537,8 +1506,7 @@ spaces of equivariant maps are real dimensions.
 \label{e2:sec:vertex}
 
 A vertex that takes one particle into two is an equivariant linear map from the module of the one into the module of the two. The
-ungraded and graded copies of $\Cl(3,3)$ in $\Cl(6,6)$ have the same bivectors, $E_{(2,a)}E_{(2,b)}=\id\otimes e_ae_b$ (e2-1;
-\cref{e1:prop:copies}), so every Lorentz action built from bivectors is the same operator on $S_2=S\otimes S$ in both readings, and the
+ungraded and graded copies of $\Cl(3,3)$ in $\Cl(6,6)$ have the same bivectors, $E_{(2,a)}E_{(2,b)}=\id\otimes e_ae_b$ (\cref{e1:prop:copies}), so every Lorentz action built from bivectors is the same operator on $S_2=S\otimes S$ in both readings, and the
 statements below hold for both.
 
 \begin{proposition}[Vertices]
@@ -1576,14 +1544,15 @@ equivariance, its failure without $\eta$, and the ranks $8$ of the composites ar
 module under the spectator action, so $S_2\cong8S$ and the count is $8\cdot8$. On $S$ the $\lG$ Casimir is $3\,\id$, the value on a
 four-vector, so $S\otimes\C$ is two copies of $(\half,\half)$, and $\dim\Hom(S,S\otimes2E)=2\cdot8$. $V$ is the field-strength module of $\lG$
 (\cref{thm:emfield}), $V\otimes\C=(1,0)\oplus(0,1)$, so $\Hom(S,S\otimes V^{(2)})\cong\Hom(S,S\otimes\Lambda^2E)$.
+\checks{e2-2, e2-6, e2-3, e2-4, e2-5}
 \end{proof}
 
 Part (i) is the angular-momentum selection rule: a spin-$\half$ state cannot become a state of integer spin, and two spin-$\half$
 constituents have integer spin \cite{EhrenfestOppenheimer31,WeinbergQFT}. It restates \cref{prop:orthospin} and
-\cref{d6:prop:dirac}(v) as a statement about vertices (inherited; verified in the realisation, e2-2, e2-6). Parts (ii) and (iii) are
-inherited Clebsch--Gordan counts, fixed in the realisation (e2-3, e2-4). The vertex $c_1$ is the structure of the coupling
+\cref{d6:prop:dirac}(v) as a statement about vertices (inherited; verified in the realisation). Parts (ii) and (iii) are
+inherited Clebsch--Gordan counts, fixed in the realisation. The vertex $c_1$ is the structure of the coupling
 $\bar\psi\gamma^\mu\psi A_\mu$, and $c_2$ that of the Pauli coupling $\bar\psi\gamma^\mu\gamma^\nu\psi F_{\mu\nu}$. In both the boson is an
-added tensor factor $E$ or $\Lambda^2E$, not a second constituent. Part (iv) is fixed (e2-5). Under the mixed action the second constituent
+added tensor factor $E$ or $\Lambda^2E$, not a second constituent. Part (iv) is fixed. Under the mixed action the second constituent
 itself is the boson. A fermion of constituent~$1$ has an equivariant vertex into $S\otimes V^{(2)}$, where $V^{(2)}$ is read through $\lG$ as a
 field strength, the frame field of constituent~$2$ in the field-strength reading. The mixed action is one of the five Lorentz actions at
 $n=2$ (\cref{thm:algebra}; \cref{d5:sec:actions}), and nothing selects it, so this vertex is constructed. Under the diagonal action a
@@ -1626,18 +1595,19 @@ terms are $m_1^2|\mathbf q|^2$, $m_2^2|\bp|^2$ and $|\bp|^2|\mathbf q|^2$, and t
 $X^2=4b$. Each term is a product of distinct blades, so $X$ is traceless, and $H_g^2$ has the eigenvalues $a\pm2b^{1/2}$ on $32$ dimensions
 each. $W=E_{(1,1)}E_{(2,1)}$ anticommutes with $A$, $B$ and every term of $P$ and $Q$ by the blade rule (equation~\cref{eq:bladecomm}), and
 $W^2=-\id$, so $WH_gW^{-1}=-H_g$; $W$ commutes with $X$, so each eigenspace of $H_g^2$ carries $\pm E_\pm$ on equal halves. (iii) $E_+^2-E_1^2=E_2^2+2b^{1/2}\ge0$, and $(E_1+E_2)^2=a+2E_1E_2=a+2(b+m_1^2m_2^2)^{1/2}$.
+\checks{e2-7, e2-8, y2-8, z1-2a}
 \end{proof}
 
 Part (i) is the threshold of two free particles, inherited: a particle of mass $M$ at rest decays into two of masses $m_1,m_2$ only if
-$M\ge m_1+m_2$, since the final energy at zero total momentum is $E_1(\bp)+E_2(-\bp)\ge m_1+m_2$ (e2-7). Part (ii) extends
+$M\ge m_1+m_2$, since the final energy at zero total momentum is $E_1(\bp)+E_2(-\bp)\ge m_1+m_2$. Part (ii) extends
 \cref{d6:prop:dirac}(iv) and \cref{e1:prop:rest}(i) from rest to all momenta. The closed form and (iii) are fixed and
-elementary (e2-8: $(H_g^2-a)^2=4b$ exactly at four integer data, the inequalities in $200$ random samples to $10^{-9}$). What follows,
+elementary ($(H_g^2-a)^2=4b$ exactly at four integer data, the inequalities in $200$ random samples to $10^{-9}$). What follows,
 and what does not. At rest the graded composite has the single level $M=(m_1^2+m_2^2)^{1/2}$, below the free-pair threshold $m_1+m_2$; the gap
 $m_1+m_2-M$ is positive iff $m_1m_2\neq0$, and it is not proportional to $m_1m_2$ (at $m_1=m_2=m$ it is $(2-\sqrt2)\,m$, linear in $m$); what is
 proportional to the product is $(m_1+m_2)^2-M^2=2m_1m_2$. At equal momentum labels, $E_+(\bp,\mathbf q)<E_1(\bp)+E_2(\mathbf q)$ iff $m_1m_2\neq0$, by (iii).
 It does not follow that the graded composite lies below the threshold of the free pair at the same total momentum. At $m_1=m_2=m$ and
 $\bp=-\mathbf q$, the top level $E_+$ exceeds $m_1+m_2=2m$ as soon as $|\bp|>m/2$ (equality at $|\bp|=m/2$, exactly), and at $\bp=-\mathbf q=(0,0,2)$, $m=1$,
-it is $E_+\approx4.45$ (checks y2-8 and z1-2a); at each total momentum only the lowest graded levels lie below $((m_1+m_2)^2+|\mathbf P|^2)^{1/2}$.
+it is $E_+\approx4.45$ (Appendix~D); at each total momentum only the lowest graded levels lie below $((m_1+m_2)^2+|\mathbf P|^2)^{1/2}$.
 So the inequality is not a bound-state condition, and the graded composite is not shown to be stable against dissociation. Both operators act
 on the same space $S_2$, nothing in the tower turns one into the other, and neither is derived from a common interacting theory with
 asymptotic states; ``binding'' and ``dissociation'' therefore compare two readings and describe no dynamical process. Reading $m_1+m_2-M$
@@ -1661,8 +1631,9 @@ $M_{\rm pair}$ is a rest-energy density, not an invariant mass.
 constant, so no closure dynamics fills an empty constituent or makes a null one massive (\cref{d6:cor:nopair}).
 \end{enumerate}
 \end{corollary}
+\checks{e2-9}
 
-All three are restated (fixed there; re-verified for the Gram matrices, e2-9). Read as one and two: at the field level ``one becomes two''
+All three are restated (fixed there; re-verified for the Gram matrices). Read as one and two: at the field level ``one becomes two''
 covariantly only as ``two become two''. A single null field is shared between the constituents as literal replicas, and a massive pair
 needs a second, non-collinear field or a non-covariant third body that takes the momentum (\cref{d6:ex:R1}).
 
@@ -1691,8 +1662,8 @@ it changes $N$ by exactly $\pm2$.
 $\bigl(\begin{smallmatrix}R&0\\0&R\end{smallmatrix}\bigr)$, $R\in\so{3n}$, in the basis of the temporal directions followed by their partners. The
 restriction to $\so{3n}\oplus\so{3n}$ is needed: the element $\bigl(\begin{smallmatrix}A&B\\B&A\end{smallmatrix}\bigr)$ with $A$ the rotation of
 $(e_1,e_2)$ and $B=\operatorname{diag}(\half,-\half,0)$ lies in $\so{3,3}$, generates a periodic one-parameter group and commutes with $K$ and $N$, but
-not with $G$ (y2-13).
-\item Let $X\in\so{3n,3n}$ be compact in this sense or Euclidean-symmetric (a pure boost); for other $X$ the conclusion fails (y2-14). If $X\notin\Cent(K_n)$, then $\sigma(X)|0\rangle$ has a nonzero
+not with $G$.
+\item Let $X\in\so{3n,3n}$ be compact in this sense or Euclidean-symmetric (a pure boost); for other $X$ the conclusion fails. If $X\notin\Cent(K_n)$, then $\sigma(X)|0\rangle$ has a nonzero
 component with $N=2$: $e^{t\sigma(X)}|0\rangle$ contains a pair at first order in $t$.
 \end{enumerate}
 \end{lemma}
@@ -1707,13 +1678,14 @@ $\eta_{aa}=\eta_{bb}$, which are antisymmetric matrices, and a Euclidean-symmetr
 $\sigma(X)^{\!\top}=\mp\sigma(X)$. Write $\sigma(X)=R+Z+L$ with $[N,R]=2R$, $[N,Z]=0$, $[N,L]=-2L$, by (ii). Transposition exchanges raising and
 lowering parts ($a^-=(a^+)^{\!\top}$), so $L=\mp R^{\!\top}$, and $X\notin\Cent(K_n)$ gives $R\neq0$. $R=\sum_{i<j}c_{ij}a^+_ia^+_j$ in the $3n$ modes,
 and the states $a^+_ia^+_j|0\rangle$, $i<j$, are linearly independent, so $R|0\rangle\neq0$; it is the $N=2$ component of $\sigma(X)|0\rangle$.
+\checks{y2-13, y2-14, e2-10, e2-11, e2-12, e2-26, e2-13}
 \end{proof}
 
 (i) and (ii) are inherited, the spin representation on the exterior algebra of a maximal isotropic subspace \cite{Chevalley54}, and fixed
-in the realisation at $n=1,2,3$ (e2-10, e2-11). (iii) and (iv) are fixed (e2-12, e2-26). Part (iii) sharpens \cref{e1:thm:Nrule}, which works
+in the realisation at $n=1,2,3$. (iii) and (iv) are fixed. Part (iii) sharpens \cref{e1:thm:Nrule}, which works
 inside $\Cent(G_n)$: among all compact elements, the number-conserving ones are exactly the compact binding-compatible ones. By (iv) a
 compact element that does not commute with $G_n$ creates a pair from the vacuum. \Cref{e2:prop:bogo} gives the examples, and
-e2-13 records which generators of $\lint$, $\lG$ and the copy algebras lie where: $\lint\cap\Cent(K)=\R\,T_1$, the pole boost; every
+A check (Appendix~D) records which generators of $\lint$, $\lG$ and the copy algebras lie where: $\lint\cap\Cent(K)=\R\,T_1$, the pole boost; every
 other generator of $\lint$, and $J$, has a pair part; $\lG\cap\Cent(K)$ is spanned by the $L_k$, and the $K_i$ lie in $\mathrm{Anti}(K)$; the copy
 rotation $\varepsilon\otimes\id_6$ lies in $\Cent(K_2)$ and the copy boost $\varepsilon\otimes G$ in $\mathrm{Anti}(K_2)$.
 
@@ -1738,16 +1710,17 @@ $e_1e_5=\varepsilon\otimes\varepsilon\otimes\id$, $e_5e_6=\id\otimes\sigma_x\oti
 $|000\rangle$ to the basis vector with two occupation numbers flipped, $|110\rangle$, $|011\rangle$ and $|011\rangle$, and $(e_1e_5)^2=\id$,
 $(e_5e_6)^2=(e_2e_3)^2=-\id$. The terms $\half e_3e_5$ and $-\half e_2e_6$ of $K_1$ commute, square to $\tfrac14\id$ and both flip modes $2$ and $3$, so
 $e^{\zeta K_1}|000\rangle=(\cosh^2\tfrac\zeta2+\sinh^2\tfrac\zeta2\,s)|000\rangle+\cosh\tfrac\zeta2\sinh\tfrac\zeta2\,(e_3e_5-e_2e_6)|000\rangle$ with $s=-e_3e_5e_2e_6$ on
-$|000\rangle$; the signs, $s=1$ and $(e_3e_5-e_2e_6)|000\rangle=-2|011\rangle$, are computed (e2-14 to e2-16).
+$|000\rangle$; the signs, $s=1$ and $(e_3e_5-e_2e_6)|000\rangle=-2|011\rangle$, are computed (Appendix~D).
+\checks{e2-14 to e2-16, y2-17}
 \end{proof}
 
-All three parts are fixed (e2-14 to e2-16, at $\zeta=0.3,1,2.5$ and $\theta=0.4,1.3,\pi$, to $10^{-11}$). The amplitudes have the form of a
+All three parts are fixed (at $\zeta=0.3,1,2.5$ and $\theta=0.4,1.3,\pi$, to $10^{-11}$). The amplitudes have the form of a
 fermionic Bogoliubov transformation \cite{Bogoliubov58,Berezin66}, inherited. A boost of rapidity $\zeta$ turns the vacuum into
 $\cos\vartheta\,|0\rangle+\sin\vartheta\,|\text{pair}\rangle$ after normalisation, with $\tan\vartheta=\tanh\tfrac\zeta2$ for $T_2$ and $\tan\vartheta=\tanh\zeta$ for
 $K_1$. The normalised persistence $\cos^2\vartheta$ is $\cosh^2\tfrac\zeta2/\cosh\zeta$ and $\cosh^2\zeta/\cosh2\zeta$, and it decreases to $\half$ as
 $\zeta\to\infty$. So for these boosts the normalised pair probability $\tanh^2/(1+\tanh^2)$ stays below $\half$, which is its large-rapidity
 limit, where $\cosh$ and $\sinh$ become equal. This is not a Pauli bound: under the unitary rotation $e^{\pi S_1}$ of (iii) the pair probability
-is $1$, and Pauli exclusion bounds the occupation of each mode pair by one (y2-17). The normalisation is needed because a boost does not preserve the Euclidean inner
+is $1$, and Pauli exclusion bounds the occupation of each mode pair by one. The normalisation is needed because a boost does not preserve the Euclidean inner
 product of the realisation, which is the Fock inner product ($a^-_i=(a^+_i)^{\!\top}$): in the split realisation boosts are symmetric and rotations
 antisymmetric, and the Lorentz group, being non-compact, has no finite-dimensional unitary representation other than the trivial one
 \cite{WeinbergQFT} (inherited). In ordinary field theory the free-particle number is Poincar\'e invariant, and a vacuum turns into
@@ -1777,9 +1750,10 @@ $(1,i)$ and $(2,i)$ because $\varepsilon\otimes G$ maps the plane $(e^{(1)}_i,e^
 computed exactly, with $\sigma(\varepsilon\otimes G)$ symmetric. The three terms commute. On the two-dimensional span of $|0\rangle$ and
 $a^+_{1,i}a^+_{2,i}|0\rangle$ the $i$-th term acts as $-\sigma_x$ and it annihilates the states with one quantum in the pair $(1,i),(2,i)$. (ii)
 and (iii) follow by expanding the product.
+\checks{e2-17}
 \end{proof}
 
-Fixed (e2-17, exact for (i), and for (ii), (iii) at $\zeta=0.3,1,2$ to relative $10^{-9}$); the lift of the copy boost is checked against
+Fixed (exact for (i), and for (ii), (iii) at $\zeta=0.3,1,2$ to relative $10^{-9}$); the lift of the copy boost is checked against
 $\varepsilon\otimes G$ on all twelve generators. This is pair emergence across the constituents. The copy boost is a metric connection
 between two binding frames but not a gauge field (\cref{d7:prop:boost}; \cref{cor:noboost}). Each emerging pair has
 one quantum in each constituent, with normalised persistence $\cosh^6\zeta/\cosh^32\zeta=(1+\tanh^2\zeta)^{-3}$.
@@ -1806,9 +1780,10 @@ index with each of the pole operators of the modes $(1,2)$, $(1,3)$, $(2,1)$, $(
 those four and is a signed permutation of the Fock basis that flips exactly those four occupation numbers. Hence $H|0\rangle$ has $N=4$, so
 $H$ and $\Pi_0$ do not commute with $N$, and $H$ has zero diagonal, so the compression of $\Pi_0$ to every sector has trace half its
 dimension.
+\checks{e2-18}
 \end{proof}
 
-Fixed (e2-18). At one constituent the number of quanta is not Lorentz invariant (\cref{e1:prop:Nlorentz}), while its parity is: the
+Fixed. At one constituent the number of quanta is not Lorentz invariant (\cref{e1:prop:Nlorentz}), while its parity is: the
 Lorentz-invariant projectors of \cref{prop:rigid} are the parity projectors, and the paired-mode projector, a function of $N$
 that is not a function of the parity, is not Lorentz invariant. The Fock vacuum is not Lorentz invariant at either rung. At the second rung the Lorentz scalars of the diagonal action are spread
 over all numbers from $1$ to $5$; the two scalars of definite number carry one quantum in each mode pair $i$, shared between the
@@ -1850,13 +1825,14 @@ as $(A+iB)\otimes\id_3$ (\cref{d7:prop:exist}(i), and \cref{d5:prop:so6C}(iii) a
 matrix of odd size has $\det(A+iB)=\det(A+iB)^{\!\top}=-\det(A+iB)=0$. For even $n$, $A+iB=i\varepsilon\oplus\cdots\oplus i\varepsilon$ squares to $\id$. At
 $n=2$ the solutions of $(a\,\varepsilon\otimes\id_6+b\,\varepsilon\otimes G)^2=\id$ are $a=0$, $b=\pm1$. (iii) and (iv) are computed. For the limit, $|0_K\rangle$ is the
 eigenvector of $\sigma(\varepsilon\otimes G)$ for its lowest eigenvalue $-3$, and $\langle0|0_K\rangle\neq0$. On $V_\pm$, $|X^{(2)}|=|GX^{(1)}|=|X^{(1)}|$.
+\checks{e2-19, e2-22, e2-21, e2-20}
 \end{proof}
 
 Part (i) is inherited, the correspondence between polarisations and Fock structures \cite{Chevalley54,Berezin66}; the spectrum and the
-commutation are fixed in the realisation at $n=2$ (e2-19) and on $S_4$, of dimension $4096$, where $\sigma((\varepsilon\oplus\varepsilon)\otimes G)$ was
-checked to lift its vector and to commute with the six lifted diagonal $\lG$ generators in sparse integer arithmetic (e2-22). Part (ii) is
-fixed; the parity argument is general, and the exact checks cover $n=2,3,4$ (e2-19, e2-21). Part (iii) is fixed and re-verifies the
-dimensions of \cref{thm:algebra} (e2-21). Part (iv) is fixed (e2-20; the limit to $10^{-9}$ at $\zeta=-12$).
+commutation are fixed in the realisation at $n=2$ and on $S_4$, of dimension $4096$, where $\sigma((\varepsilon\oplus\varepsilon)\otimes G)$ was
+checked to lift its vector and to commute with the six lifted diagonal $\lG$ generators in sparse integer arithmetic. Part (ii) is
+fixed; the parity argument is general, and the exact checks cover $n=2,3,4$ (Appendix~D). Part (iii) is fixed and re-verifies the
+dimensions of \cref{thm:algebra} (Appendix~D). Part (iv) is fixed (the limit to $10^{-9}$ at $\zeta=-12$).
 
 So a Lorentz-invariant number of quanta exists, under the common binding action, exactly at even rungs. At the second rung it is unique up
 to $N_K\mapsto6-N_K$. Its quanta are not quanta of one constituent: $V_\pm$ is the graph of $\pm G$ from constituent~$1$ to constituent~$2$, and
@@ -1892,34 +1868,6 @@ dynamical pair-creating agent & --- & --- & open\\
 \label{e2:tab:processes}
 \end{table}
 
-\begin{table}[!htbp]
-\centering
-\footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{8.3cm}>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}p{2.2cm}@{}}
-\toprule
-statement & class & checks\\
-\midrule
-conventions: tower, ungraded copy, common bivectors, CAR, Fock vacuum & restated (\cref{d5:prop:graded}, \cref{d5:prop:fock}) & e2-1\\
-\cref{e2:prop:vertex}(i): no vertex $S\leftrightarrow S_2$; $(-1)^n$; $160$ at $n=3$ & inherited; fixed in realisation & e2-2, e2-6\\
-\cref{e2:prop:vertex}(ii), (iii): counts $8,8,24,8,32$; Clifford multiplication & inherited counts; fixed & e2-3, e2-4\\
-\cref{e2:prop:vertex}(iv): spectator $64$; mixed $16$ and $8$; $\lG$ Casimir $3$ & fixed; mixed action constructed & e2-5\\
-\cref{e2:prop:threshold}(i): free-pair threshold & inherited & e2-7\\
-\cref{e2:prop:threshold}(ii), (iii): $(H_g^2-a)^2=4b$; $E_+<E_1+E_2$ iff $m_1m_2\neq0$; crossover $|\bp|=m/2$ & fixed; binding not supported & e2-8, y2-8, z1-2a\\
-\cref{e2:cor:field}: one null field, two null fields, closure & restated (\cref{d6:prop:covariant}, \cref{d6:thm:pair}, \cref{d6:cor:nopair}) & e2-9\\
-\cref{e2:lem:N}(i), (ii): $N=\tfrac{3n}2+\sigma(K_n)$; $\Cent(K_n)\oplus\mathrm{Anti}(K_n)$ & restated (\cref{e1:prop:Nbiv}); inherited & e2-10, e2-11\\
-\cref{e2:lem:N}(iii), (iv): compact and number-conserving $=$ paired rotations; outside $\Cent(K_n)$ the vacuum acquires a pair & fixed & e2-12, e2-13, e2-26\\
-\cref{e2:prop:bogo}: Bogoliubov amplitudes; pairs from $S_1$ and $J$ & fixed; form inherited; Unruh analogy interpretive & e2-14 to e2-16\\
-\cref{e2:prop:copyboost}: copy boost, pairs across constituents & fixed & e2-17\\
-\cref{e2:prop:invstates}: invariant states at $n=1,2$; \cref{prop:rigid}, \cref{thm:towervac} & fixed (compared with these) & e2-18\\
-\cref{e2:thm:invnumber}: invariant number iff $n$ even; $N_K$ at $n=2$ & fixed; (i) inherited; reading interpretive & e2-19 to e2-22\\
-\cref{e2:prop:hop}: hopping, ladder, Rabi transfer & fixed; Rabi inherited; external $i$ constructed & e2-23 to e2-25\\
-\cref{e2:sec:answer}: dynamical agent of pair creation & open & ---\\
-\bottomrule
-\end{tabular}
-\caption{Claims of \cref{e2:sec:main}, their classes and the checks printed by \texttt{e2\_processes.py}.}
-\label{e2:tab:claims}
-\end{table}
-
 % --- source: emergence/e2_processes#7 (The copy rotation moves one quantum)
 \subsection{The copy rotation moves one quantum}
 \label{e2:sec:hop}
@@ -1946,16 +1894,17 @@ lift lies in $L_+\otimes L_-$ and is a hopping term; the coefficients are comput
 $[\hat C,a^\pm_{2,i}]=-a^\pm_{1,i}$, and from $\hat C$ being a sum of six commuting terms of square $-\tfrac14$ (\cref{d5:prop:cmrel}(ii)). (ii)
 $GK=-KG$. (iii) $\hat C$ is real antisymmetric, so $i\beta\hat C$ is Hermitian. On the sector $N=1$, $\hat C$ acts as $\varepsilon\otimes\id_3$, and the
 two-level formula follows.
+\checks{e2-23 to e2-25, e2-24}
 \end{proof}
 
-Fixed (e2-23 to e2-25; the transfer probability at $(\kappa_1,\kappa_2,\beta)=(1,3,0.4)$ to $2\times10^{-16}$, with weight below $10^{-24}$
+Fixed (the transfer probability at $(\kappa_1,\kappa_2,\beta)=(1,3,0.4)$ to $2\times10^{-16}$, with weight below $10^{-24}$
 outside $N=1$, and complete transfer at equal rates at $t=\pi/(2\beta)$). The two-level formula is inherited \cite{Rabi37}. The external $i$ is
 constructed, as in \cref{d6:prop:dirac}(i); on fields the same matrix acts with $G_2$ as the imaginary unit and gives the per-copy
 rest energies of \cref{d6:sec:gauge}. Read as one and two: one quantum can be shared between constituents, in any proportion at equal
 rates and up to the fraction $s$ at unequal rates, but it is never doubled, because $\hat C$ commutes with $N$. At equal rates the
 coupling is removable (\cref{d5:thm:bfield2}(iii)), so which constituent carries the quantum is gauge dependent if the copy rotation is
 gauged, as the per-copy rest energy is (\cref{d6:prop:gauge}). At unequal rates the partial transfer cannot be removed while the rates are kept fixed. Up the ladder the
-copy rotations $\so n$ hop quanta among $n$ constituents and the copy boosts create pairs across them (e2-24).
+copy rotations $\so n$ hop quanta among $n$ constituents and the copy boosts create pairs across them.
 
 % --- source: emergence/e2_processes#8 (Answer: which processes take one to two)
 \subsection{Answer: which processes take one to two}
@@ -2028,7 +1977,7 @@ $c_k:=\nu_k/m_k\in\C$ and $R_{\rm eff}e^{i\varphi_{\rm eff}}:=\sum_kc_kw_k(0)$ (
 per-copy algebras $\lG^{(1)}\oplus\lG^{(2)}$, and the diagonal $\mathfrak l_{G,\Delta}$ ($k_B=2$ in \cref{thm:algebra}). Each $E_0^{(k)}$ is invariant under both; $M_{\rm pair}$, defined with one observer for both copies, is invariant under the diagonal action but not under the per-copy one, since a boost of one copy alone changes it. A constituent is called \emph{massive} when its momentum field is not null, $E_0(\pi^{(k)})\neq0$:
 massive in the sense of the dictionary of \cref{s0:sec:question}, an interpretive reading that does not involve $mc^2=\hbar\kappa$. Rates are rates:
 $mc^2=\hbar\kappa$ is an added identification (\cref{sec:restclosure}). Identifiers d6-$n$ refer to \texttt{d6\_pair\_balance.py}
-(integrations DOP853, relative tolerance $10^{-12}$; d6-0 checks the conventions).
+(integrations DOP853, relative tolerance $10^{-12}$; a check (Appendix~D) verifies the conventions).
 
 % --- source: rest_energy/d6_pair#2 (Mass with a constant rate needs a second constituent)
 \subsection{Mass with a constant rate needs a second constituent}
@@ -2058,11 +2007,12 @@ $\dot x_k=e^{\theta G}N_ke^{-\theta G}p^{(k)}(0)=e^{2\theta G}N_kp^{(k)}(0)$ (\c
 $p\neq0$ some $z(\pi^{(k)})\neq0$, and $u\mapsto2c_kz(\pi^{(k)})\cdot u$ maps $\C^3$ onto $\C$, so $0$ is a regular value of $F$ on
 $\R^{6n}\setminus0$. The null set $\{w=0\}\subset\R^6$ is the cone $|\bB|=|\bE|$, $\bB\cdot\bE=0$, of dimension four, and the all-null part of
 $\mathcal B$ is its $n$-fold product. Points with $w(p^{(1)})=1$, $w(p^{(2)})=-c_1/c_2$ show that the massive part is not empty.
+\checks{d6-1a,b, d6-2a--d}
 \end{proof}
 
 Items (i) and (ii) restate \cref{prop:several} and \cref{cor:constrate} (fixed there); (iii) is fixed, the dimension count being added.
-Checks: $\half p^{\!\top}Np=\Re(\nu w(p))/(2m)$ exactly, and the rank of $dF$ at random balanced points for $n=1,2,3$ (d6-1a,b); integrations of
-the full two-constituent closure, rotor, momenta and frames (d6-2a--d; $I_0=1$, momenta drawn at random from the script's seeded generator, so
+Checks: $\half p^{\!\top}Np=\Re(\nu w(p))/(2m)$ exactly, and the rank of $dF$ at random balanced points for $n=1,2,3$; integrations of
+the full two-constituent closure, rotor, momenta and frames ($I_0=1$, momenta drawn at random from the script's seeded generator, so
 the values quoted are those of that sample). With equal inertias and $p^{(2)}=-Gp^{(1)}$ ($E_0(\pi^{(k)})=4.95$) the
 rate stays constant to $1.6\times10^{-14}$ over $\tau\in[0,60]$ and the frames lie on the circles of (i) to $4\times10^{-12}$; a generic balanced
 pair, and unequal inertias ($m=1,2.5$; $\nu=1+0.3i,\,0.4-0.7i$), give the same to $10^{-13}$. Off the surface (the unequal-inertia pair with $p^{(2)}$ perturbed at random, $R_{\rm eff}=0.0752$, rotating) the
@@ -2072,7 +2022,7 @@ additively (\cref{thm:freedrift} for several constituents).
 \begin{remark}[The Lorentz requirement is what empties (ii)]
 \label{d6:rem:lorentzreq}
 $N=\operatorname{diag}(1,-1,0,-1,1,0)/m$ anticommutes with $G$ but is not $\lG$-invariant. For $p_0=e^1+e^2$, $z(\pi_0)=(1,1,0)$ and
-$E_0(\pi_0)=1$, while $U(\theta)=\half p_0^{\!\top}e^{2\theta G}Np_0\equiv0$: the rate is exactly constant and the frame moves on a circle (d6-1c). One
+$E_0(\pi_0)=1$, while $U(\theta)=\half p_0^{\!\top}e^{2\theta G}Np_0\equiv0$: the rate is exactly constant and the frame moves on a circle. One
 constituent can thus combine a constant rate, a massive momentum field and a bounded, moving frame only through a cancellation between directions
 that breaks Lorentz invariance: a bounded clamped frame needs $N_cp_0=0$, and a nonzero Lorentz-class $N_a$ then keeps $U$ constant only on null
 data. The balance surface is the Lorentz-invariant form of the same cancellation, between constituents. Without the bounded frame no cancellation
@@ -2080,6 +2030,7 @@ is needed: a duality-class inertia, $[N,G]=0$, gives a constant rate for every d
 and the frame drifts at the velocity $Np_0$ (\cref{cl:flat}(iii) and \cref{thm:drift}; restated). Fixed, as a counterexample to
 (ii) without the hypothesis.
 \end{remark}
+\checks{d6-1c}
 
 \begin{corollary}[The closure creates no pair]
 \label{d6:cor:nopair}
@@ -2092,11 +2043,12 @@ one, fills an empty copy, or moves rest energy between constituents.
 \begin{proof}
 The Lie--Poisson equations of $\mathfrak s_n$ are \eqref{eq:restLPgen} with $G_n=\bigoplus_kG$; the first integrates to $p=e^{-\theta G_n}p_0$,
 $\dot\theta=H_h$.
+\checks{d6-3}
 \end{proof}
 
 Obstructed, for the momentum field and every $H$; it extends \cref{cl:frozen} to $n$ constituents. With a random Hamiltonian that couples
 the two copies (quartic in $h$, trigonometric in $p$) these quantities stay constant to $2\times10^{-13}$ and $Q$ follows $e^{2i\theta}Q$ to the
-same accuracy (d6-3). Inside the closure a pair is therefore a label of the initial data, carried and not generated, and the balance surface is
+same accuracy. Inside the closure a pair is therefore a label of the initial data, carried and not generated, and the balance surface is
 where such labels are compatible with a constant rate.
 
 % --- source: rest_energy/d6_pair#3 (The balanced pairs)
@@ -2129,18 +2081,19 @@ $E(X^{(1)},X^{(2)})=(-GX^{(1)},X^{(1)})=-G_2(X^{(1)},X^{(2)})$. Finally $\eta^{-
 $z_2=iz_1$ iff $b=0$. (iii) $T$ is duality invariant (\cref{en:rainich}), and \cref{en:rainich} gives $|2T(z_1)t|=2E_0^{(1)}$ for
 every $t$. (iv) $c_1q_1+c_2\rho^2q(\Lambda z_1)=c_1(q_1-q_1)=0$; conversely $q(z_2/\rho)=q_1\neq0$, and $SO(3,\C)$ is transitive on each complex
 sphere $\{q=q_1\}$ (\cref{en:orbits}).
+\checks{d6-4a--c, d6-4d, d6-4e}
 \end{proof}
 
 The first sentence of (iii) restates the last sentence of \cref{prop:several} (fixed there); (i), (ii) and (iv) are fixed (that
 $V_\pm$ are null, and are exactly where the copy rotation is a duality rotation, could have failed); ``magnetic and electric pair'' and
-``duality-balanced'' are readings. Checked exactly (d6-4a--c) and numerically (d6-4d). So the balanced pair of \cref{prop:several} is
+``duality-balanced'' are readings. Checked exactly and numerically (Appendix~D). So the balanced pair of \cref{prop:several} is
 a magnetic and an electric constituent a quarter duality turn apart, with equal rest energies, whose duality phases the rotor turns together.
 Its total $q$ vanishes, but $q_{\rm tot}$ is not the rest energy of the pair: its summed density has rest energy $2E_0^{(1)}$ for every
 observer. Thus $\half|q_{\rm tot}|$ is what the rotor sees ($R_{\rm eff}=|\nu|\,|q_{\rm tot}|/m$ for equal inertias) and $M_{\rm pair}\ge\half|q_{\rm tot}|$ is
 what an observer of the two copies sees (\cref{d6:thm:pair}). The block-diagonal inertia is the per-copy Lorentz requirement: the invariant
 symmetric forms on $V_2^*$ number four under $\lG^{(1)}\oplus\lG^{(2)}$, six under $\mathfrak l_{G,\Delta}$ alone (cross terms,
 $U=\half\Re\tr(CQ(\pi))$, $C$ complex symmetric, balance $\tr(CQ(\pi))=0$, again of codimension two) and two under $\Cent(G_2)\cap\so{6,6}$, all of
-Lorentz class (d6-4e; the $n=2$ analogue of \cref{thm:inertia3}).
+Lorentz class (the $n=2$ analogue of \cref{thm:inertia3}).
 
 % --- source: rest_energy/d6_pair#4 (What a copy rotation can and cannot duplicate)
 \subsection{What a copy rotation can and cannot duplicate}
@@ -2168,10 +2121,11 @@ is \cref{prop:commutantsn} (row ``diagonal $\lG$'', dimension $2$). (ii) $Q=Z^{\
 $H$ (\cref{en:split}). (iii) For $\Lambda\in SO(3,\C)$ fixing $z$, $F(z,0)=F(\Lambda z,0)=\Lambda F(z,0)$. In the action $u\mapsto w\times u$
 of $\so{3,\C}$ (\eqref{bf:eq:w}) the stabiliser algebra of a null $z$ is $\{w:w\times z=0\}=\C z$, whose common fixed vectors satisfy
 $z\times v=0$, i.e.\ $v\in\C z$.
+\checks{d6-5a--c}
 \end{proof}
 
 Item (i) restates \cref{prop:commutantsn} and \cref{thm:algebra} (fixed there), (ii) is inherited linear algebra and restates the remark
-on $U(n)$ at the end of \cref{sec:spintower}, and (iii) is an obstruction; all checked exactly (d6-5a--c). This settles in the negative the reading of the copy rotation
+on $U(n)$ at the end of \cref{sec:spintower}, and (iii) is an obstruction; all checked exactly (Appendix~D). This settles in the negative the reading of the copy rotation
 as a pair-creating operation. The copy rotation acting identically in all six directions is the admissible $b$-field between the two manifolds,
 and it duplicates a field literally: the undivided energy and the rest energy of $(z,0)$ are shared in the same ratio
 $\cos^2\varphi:\sin^2\varphi$, a null field becomes two null fields and a massive one two massive replicas. It cannot produce a balanced massive
@@ -2193,7 +2147,7 @@ their Poynting vectors; for $(z,0)$ with $z$ null, $M_{\rm pair}=0$.
 \end{theorem}
 
 \begin{proof}
-(i) Polynomial identities, verified symbolically in twelve real variables (d6-6a); in spinor form \cite{PenroseRindler84}, $T=\sum_k\phi_k\bar\phi_k$ and
+(i) Polynomial identities, verified symbolically in twelve real variables (Appendix~D); in spinor form \cite{PenroseRindler84}, $T=\sum_k\phi_k\bar\phi_k$ and
 $\phi^k_{AB}\phi^{l\,B}{}_C=\half(\phi^k\cdot\phi^l)\epsilon_{AC}+\chi^{kl}_{AC}$ with $\chi^{kl}$ antisymmetric in $(k,l)$, so the cross terms of $T^2$
 pair the symmetric $Q$ with the antisymmetric $\chi$ and drop out. The last identity is the complex Lagrange identity. (ii) $T$ is
 $g$-self-adjoint, so $|P(t)|^2=t\cdot T^2t$; insert (i). By \cref{en:min}, $u_t(w)\ge E_0(w)=\half|\det Q|$, with equality iff $t$ is a
@@ -2205,12 +2159,13 @@ $(|q_1|+|q_2|)^2=2|t|^2+2|d|^2+2|t^2-d^2|\le2|t|^2+2|d|^2+2|r|^2+2|\det Q|=(\sig
 Equality holds exactly when $\overline{\det Q}\,r(\varphi)^2\ge0$, hence for every $\varphi$ when $\det Q=0$; as $\varphi$ varies, $r(\varphi)$ runs over an ellipse centred at $0$ or a
 segment through $0$, so such $\varphi$ exists. (v) $Q=\bigl(\begin{smallmatrix}0&r\\r&0\end{smallmatrix}\bigr)$, $r=z_1\cdot z_2$; and
 $T(z_k)=k_k\otimes k_k$ with $k_k$ future null, $k_k^0=(E_6^{(k)})^{1/2}$, so $|r|=k_1\cdot k_2$ by (i), and $|\mathbf S^{(k)}|=E_6^{(k)}$.
+\checks{d6-6a, d6-6a--d}
 \end{proof}
 
 Items (i), (iii) and (v) are inherited: ordinary electrodynamics of two field strengths, with the reverse triangle inequality for future
 causal momentum densities. The closed form of $M_{\rm pair}$ in (ii) and its saturation by the copy rotation in (iv) are fixed; their priority is
-not established (compare Kaiser's local invariants \cite{Kaiser11} and Thompson's results on complex symmetric matrices \cite{Thompson79}). Checked symbolically (i), at the rest frames of $z_1\times z_2$ to $10^{-10}$ against $300$ random
-observers (ii), by maximising over $\varphi$ (relative deviation $5\times10^{-16}$) (iv), and on random and null pairs (iii), (v) (d6-6a--d).
+not established (compare Kaiser's incoherence function $F(x)\cdot F(y)$ \cite[Def.~1]{Kaiser11} and Thompson's results on complex symmetric matrices \cite{Thompson79}). Checked symbolically (i), at the rest frames of $z_1\times z_2$ to $10^{-10}$ against $300$ random
+observers (ii), by maximising over $\varphi$ (relative deviation $5\times10^{-16}$) (iv), and on random and null pairs (iii), (v).
 Since $T(z_1\times z_2)$ is traceless, the trace of (i) gives the pair invariant of \cref{d5:rem:twoE0},
 $E_{\rm pair}=(\tfrac14\tr T_{\rm tot}^2)^{1/2}=\half\|Q\|_F$, and (ii) gives $M_{\rm pair}^2=E_{\rm pair}^2+\half|\det Q|$. The two agree exactly when
 $\det Q=0$, which holds on every duplicate $(\alpha z,\beta z)$ of a single field (\cref{d5:thm:dup}); for the counter-propagating null pair of
@@ -2225,13 +2180,14 @@ $z_1=(1,i,0)$ and $z_2=(1,-i,0)$ are null with $\mathbf S^{(1)}=-e_3=-\mathbf S^
 $Q=\bigl(\begin{smallmatrix}0&2\\2&0\end{smallmatrix}\bigr)$ and $M_{\rm pair}=2$. The rotation $R_{\pi/4}$ gives $z_1'=(0,\sqrt2\,i,0)$ and
 $z_2'=(\sqrt2,0,0)$: a pure electric and a pure magnetic field, both at rest, with $q=-2,+2$ and $E_0=1$ each. In this frame, the centre-of-momentum frame, the chain of
 \cref{d6:thm:pair}(iii) holds with equality for the rotated pair, $E_0^{(1)}+E_0^{(2)}=M_{\rm pair}=|P_{\rm sum}|=E_6^{\rm tot}=2$, while
-$M_{\rm pair}=2>\half|q_{\rm tot}|=0$: the rotated pair is at rest in the centre-of-momentum frame and takes the whole of $M_{\rm pair}$ (d6-7).
+$M_{\rm pair}=2>\half|q_{\rm tot}|=0$: the rotated pair is at rest in the centre-of-momentum frame and takes the whole of $M_{\rm pair}$.
 The kinematics of $\gamma\gamma\to e^+e^-$ \cite{BreitWheeler34} is an analogy, not a production process. \Cref{d6:thm:pair} adds the two stress
 tensors, $T(z_1)+T(z_2)$, which differs in general from the tensor $T(z_1+z_2)$ of the coherent superposition (here $\operatorname{diag}(2,0,0,2)$ against
 $\operatorname{diag}(2,-2,2,2)$); the coherent superposition is, by analogy, the standing
 wave of
 \cref{en:whole}(3).
 \end{example}
+\checks{d6-7}
 
 \begin{example}[The rotation of one direction]
 \label{d6:ex:R1}
@@ -2242,13 +2198,14 @@ are conserved, $\mathbf S_{\rm sum}$ goes from $-e_3$ to $-\cos\varphi\,e_3$ and
 $E_6^{\rm tot}=1\ge M_{\rm pair}=|\sin\varphi|\ge\sum_kE_0^{(k)}=\sin^2\varphi$, with equality throughout at $\varphi=\pi/2$ (a magnetic field along $e_1$ and
 an electric one along $e_2$, at rest). $R^{(1)}$ does not commute with $\mathfrak l_{G,\Delta}$, and lies neither in $\mathfrak g(0,2,0)$ nor in
 $\mathfrak g(0,1,1)=\so{3,3}$ (Lorentz algebra on copy~1, copy~2 a spectator): it is a candidate gauge transformation under no Lorentz action of
-\cref{thm:algebra} with $k_I=0$ (d6-8), and under none with $k_I>0$ either: it lies outside $\mathfrak g(2,0,0)$ and
-$\mathfrak g(1,0,1)=\so{5,3}$ (x6-8a), and it has components from the interior four-plane of one copy into the binding frame of the other,
+\cref{thm:algebra} with $k_I=0$, and under none with $k_I>0$ either: it lies outside $\mathfrak g(2,0,0)$ and
+$\mathfrak g(1,0,1)=\so{5,3}$, and it has components from the interior four-plane of one copy into the binding frame of the other,
 which the proof of \cref{thm:algebra} excludes from $\mathfrak g(1,1,0)$. It is therefore non-covariant under all five Lorentz actions at $n=2$. Read kinematically it is an infinitely heavy third body, absorbing momentum and no energy, and
 $E_6\ge E_0^{(1)}+E_0^{(2)}$ is the field-point form of the threshold $E_\gamma\ge2mc^2$ for pair production in the field of a nucleus
-\cite{BetheHeitler34}. The numbers and the non-covariance are fixed (d6-8; x6-8a,b), the third-body reading is interpretive, the threshold
+\cite{BetheHeitler34}. The numbers and the non-covariance are fixed, the third-body reading is interpretive, the threshold
 kinematics is inherited, and the agent is constructed: it exists, and nothing in the arena supplies it.
 \end{example}
+\checks{d6-8, x6-8a, x6-8a,b}
 
 A tempting reading of pair creation applies to $((1,i,0),0)$ a rotation said to mix the copies ``identically in all six directions''. The rotation
 that produces the balanced pair above is $R^{(1)}_\varphi$, which rotates two directions only, not the copy rotation $R_\varphi$. For $R^{(1)}_\varphi$ the
@@ -2283,10 +2240,11 @@ preserves the Lie--Poisson structure, and for $\Lambda\in O(\eta_2)$, $\Lambda\e
 $\Lambda G_2\eta_2^{-1}\Lambda^{\!\top}=G_2\eta_2^{-1}$, so the equal Lorentz-class inertia is invariant. A nonzero $Z$ with $q_{\rm tot}(Z)=0$ is $u+iv$
 with $u,v\in\R^6$, $|u|=|v|$, $u\perp v$, and $SO(6)$ is transitive on such pairs. (iv) $sE+tEG_2$ acts on the copy index as $(s+it)\epsilon$, and
 $\epsilon^{\!\top}\operatorname{diag}(c_1,c_2)+\operatorname{diag}(c_1,c_2)\,\epsilon=(c_2-c_1)\bigl(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\bigr)$, which must vanish for the form $\sum_kc_k\,z_k\cdot z_k$ to be invariant.
+\checks{d6-9a, d6-9b, d6-9c, d6-10, d6-11}
 \end{proof}
 
 Item (i) restates \cref{thm:algebra} and \cref{prop:orthospin} (fixed there), with the lift computed; (ii)--(iv) are fixed; checked in integer
-arithmetic (d6-9a, d6-9b, d6-9c, d6-10). This decides whether ``mass creation in pairs'' is physical. \emph{If the copy rotation is gauged}, the rest energy of
+arithmetic (Appendix~D). This decides whether ``mass creation in pairs'' is physical. \emph{If the copy rotation is gauged}, the rest energy of
 each copy is not an observable: \cref{d6:ex:bw} is a change of gauge, not a process, and two counter-propagating null fields and an
 electric--magnetic pair at rest are one physical state, whose gauge-invariant content $M_{\rm pair}=2$ was there before. \emph{In the
 equal-inertia closure alone}, its own compact symmetry maps every balanced pair to one null constituent, changing $M_{\rm pair}$ as it does so (by (iii)), and the rotor sees only
@@ -2300,7 +2258,7 @@ copy index. For $\kappa_1=\kappa_2$ this is $e^{i\kappa\tau}R_{-\beta\tau}$, and
 (Larmor \cite{Larmor1897}; \cref{sec:bfield}). For $\kappa_1\neq\kappa_2$ they change physically: for the pair of \cref{d6:ex:bw},
 $E_0(\pi^{(1)})(\tau)=|z_1\cdot z_2|\,|U_{11}U_{12}|$, $U=e^{ih\tau}$, which for $\kappa=(1,3)$, $\beta=0.4$ peaks at $0.6897$, the Rabi value
 $2\sqrt{s(1-s)}$ with $s=4\beta^2/((\kappa_2-\kappa_1)^2+4\beta^2)$, at fixed $E_6^{\rm tot}$; from $(z,0)$ with $z$ null both copies stay null for all
-$\tau$ (d6-11). This is two-level mixing \cite{Rabi37}, inherited. It changes the per-copy rest energies but not $M_{\rm pair}$, so their sum stays at most
+$\tau$. This is two-level mixing \cite{Rabi37}, inherited. It changes the per-copy rest energies but not $M_{\rm pair}$, so their sum stays at most
 $M_{\rm pair}$ (\cref{d6:thm:pair}(iii)) without being conserved in general: for the pair of \cref{d6:ex:bw} both copies gain the same rest
 energy, so none passes from one copy to the other, and from two null fields rest energy appears only where the second is non-collinear and
 supplies a nonzero $M_{\rm pair}$.
@@ -2312,11 +2270,12 @@ $\lG^{(1)}\oplus\lG^{(2)}$ but not for $\mathfrak l_{G,\Delta}$: $E$ is $\mathfr
 second rotor $\hat c$ with $[\hat c,X]=EX$, $[\hat c,\hat g]=0$ gives an equivariant closure $\R^2\ltimes V_2$, with Lie--Poisson equations
 $\dot p=(H_hG_2^{\!\top}+H_{h_c}E^{\!\top})p$, $\dot h=-p^{\!\top}G_2\nabla H$, $\dot h_c=-p^{\!\top}E\nabla H$. With equal Lorentz-class inertias
 $\dot h_c=0$, the copy angle turns uniformly, and the per-copy $E_0(\pi^{(k)})$ oscillate while the summed momentum tensor, $M_{\rm pair}(\pi)$ and
-$|q_{\rm tot}(\pi)|$ stay constant; $((1,i,0),0)$ stays null--null (d6-12). The inter-manifold $b$-field made dynamical changes
+$|q_{\rm tot}(\pi)|$ stay constant; $((1,i,0),0)$ stays null--null. The inter-manifold $b$-field made dynamical changes
 the rest energies of the two manifolds at fixed pair invariants. Their sum is not conserved in general (for the data of \cref{d6:ex:bw} the copy
 rotation takes it from $0$ to $2$) and never exceeds $M_{\rm pair}$ (\cref{d6:thm:pair}(iii)), so the rotor creates per-copy rest energy but no
 pair invariant. Constructed.
 \end{remark}
+\checks{d6-12}
 
 % --- source: rest_energy/d6_pair#6 (The Dirac side)
 \subsection{The Dirac side}
@@ -2347,11 +2306,12 @@ $(J^{(1)}+J^{(2)})^2=-2(\id-J^{(1)}J^{(2)})$, where $\half(\id-J^{(1)}J^{(2)})$ 
 $J$ commutes with $H(0)$. (iii) Generators of distinct constituents anticommute and $e_2^2=\id$; $\id\otimes e_2=\omega^{(1)}e^{(2)}_2$. (iv) The
 same anticommutation; $e_1\otimes\id$ and $\id\otimes e_1$ are commuting traceless involutions with traceless product. (v) Each copy's rotation
 through $2\pi$ is $-\id$, and the two commute.
+\checks{d6-13a--e}
 \end{proof}
 
 Inherited: Klein--Jordan--Wigner signs \cite{JordanWigner28}, the charge-conjugation parity of a particle--antiparticle pair
 \cite{WeinbergQFT}, and integer spin for two spin-$\half$ constituents, which is \cref{prop:orthospin} at $k_I=2$ (restated, fixed
-there); checked exactly (d6-13a--e). Two points are specific to the tower. The total charge is invariant under the copy rotation while
+there); checked exactly (Appendix~D). Two points are specific to the tower. The total charge is invariant under the copy rotation while
 $U_{\pi/2}$ exchanges $J^{(1)}$ and $J^{(2)}$ (\cref{d6:prop:gauge}(i)), so which copy carries the particle is not invariant under the copy rotation, hence gauge dependent if that rotation is gauged, exactly as the
 per-copy rest energy is. And by (iv) the graded duplication $\Cl(3,3)\hat\otimes\Cl(3,3)=\Cl(6,6)$ adds Dirac masses in quadrature, like two
 anticommuting Clifford directions --- one particle of mass $\sqrt2\,m$ --- while the pair threshold $2m$ appears only for Klein-corrected,
@@ -2386,6 +2346,7 @@ $\bE=-i\bB$); \cref{bf:criterion}(ii) then gives boundedness except possibly at 
 $\beta^2=\kappa_1\kappa_2$ the kernel of $S^\dagger$ consists of the $(v_1c,v_2c)$, $c\in\C^3$, with $(v_1,v_2)$ a nonzero multiple of $(i\kappa_2,\beta)$ if $\kappa_2>0$ and of $(0,1)$ if $\kappa_2=0$ (then $\beta=0$ and copy~$2$ is free), on which
 $\eta_2=\Re\bigl((v_1^2+v_2^2)\,c\cdot c\bigr)$ and $v_1^2+v_2^2$ is a nonzero multiple of $\kappa_2(\kappa_1-\kappa_2)$, respectively of $1$, hence $\neq0$; so the kernel is not $\eta_2$-null and
 \cref{bf:criterion}(i) fails.
+\checks{d6-14a,b, d6-14c}
 \end{proof}
 
 Item (i) restates \cref{thm:subfs} (fixed there) for each copy: duplication preserves the neutral signature, and the cancellation
@@ -2393,8 +2354,8 @@ survives unequal rates and masses. Since $E=C_v$, (ii) and (iii) specialise \cre
 \cref{d5:thm:bfield2}(ii); the boundedness criterion restates \cref{d5:thm:bfield2}(v); the seesaw value $0.0495097568$ at
 $(\kappa_1,\kappa_2,\beta)=(0,5,\half)$ against $\beta^2/\kappa_2=0.05$ restates \cref{d5:thm:bfield2}(vi). What is new here is the Krein signature
 $(3,3)$ of each line and the vanishing zero-point energy at $n=2$, fixed by \cref{bf:krein}. (iii) restates the Jordan block in the proof
-of \cref{d5:thm:bfield2}(v) (fixed there); it is the inter-manifold analogue of the exceptional ratio of \cref{bf:screen}. Checked numerically for the signatures (d6-14a,b) and with rational
-data for semisimplicity: not semisimple at $(1,4,2)$, semisimple at $(1,4,1)$, $(2,2,2)$ and $(1,3,\tfrac25)$ (d6-14c). Read with the added
+of \cref{d5:thm:bfield2}(v) (fixed there); it is the inter-manifold analogue of the exceptional ratio of \cref{bf:screen}. Checked numerically for the signatures (Appendix~D) and with rational
+data for semisimplicity: not semisimple at $(1,4,2)$, semisimple at $(1,4,1)$, $(2,2,2)$ and $(1,3,\tfrac25)$. Read with the added
 identification $mc^2=\hbar\kappa$ applied to the lines: an inter-manifold $b$ can give an unbound manifold the line $\beta^2/\kappa_2$ borrowed from the
 binding of the other, or bring a line to zero, at unequal rates exactly at the price of unbounded motion; it never changes a rate, the spectrum of the
 self-adjoint part of the shift (\cref{d7:thm:schr}(iii)), and never produces a line without an existing binding, since at
@@ -2403,36 +2364,6 @@ $\kappa_1=\kappa_2=0$ the lines $\pm\beta$ are removed by $X\mapsto e^{-\beta E\
 % --- source: rest_energy/d6_pair#8 (Assessment)
 \subsection{Assessment}
 \label{d6:sec:assess}
-
-\begin{table}[t]
-\centering
-\small
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{7.2cm}>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{1.4cm}@{}}
-\toprule
-claim & statement & class & check\\
-\midrule
-Thm.~\ref{d6:thm:balance}(i) & rate constant and nonzero iff $R_{\rm eff}=0$ and $h(0)\neq0$; frames then on circles & fixed (restated, \cref{prop:several}) & d6-2a--d\\
-Thm.~\ref{d6:thm:balance}(ii) & $n=1$: a constant nonzero rate with nonzero Lorentz-class inertia requires $E_0(\pi)=0$ & fixed (restated, \cref{cor:constrate}) & d6-1a\\
-Thm.~\ref{d6:thm:balance}(iii) & $n\ge2$: codimension-two balance set, massive data dense & fixed & d6-1b\\
-Rem.~\ref{d6:rem:lorentzreq} & without the Lorentz requirement $n=1$ suffices & fixed (counterexample) & d6-1c\\
-Cor.~\ref{d6:cor:nopair} & no closure Hamiltonian creates or moves a pair & obstructed & d6-3\\
-Prop.~\ref{d6:prop:pairs} & $a\cdot b=0$; $V_\pm$ null, $E=\mp G_2$; magnetic--electric pair, $M_{\rm pair}=2E_0$, $q_{\rm tot}=0$ & fixed (part restated); readings interpretive & d6-4a--e\\
-Prop.~\ref{d6:prop:covariant}(i,ii) & commutant $M_2(\C)$, $\mathfrak g(0,2,0)$, invariants of $R_\varphi$ and $U(2)$ & restated / inherited & d6-5a,b\\
-Prop.~\ref{d6:prop:covariant}(iii) & no covariant map makes a pair from one null field & obstructed & d6-5c\\
-Thm.~\ref{d6:thm:pair} & $M_{\rm pair}=\half(\sigma_1+\sigma_2)$, the chain, $\max_\varphi$ & (i), (iii), (v) inherited; (ii), (iv) derived here, priority unestablished & d6-6a--d\\
-Ex.~\ref{d6:ex:bw} & two null fields $\to$ electric and magnetic at rest & inherited & d6-7\\
-Ex.~\ref{d6:ex:R1} & rotation of one direction: balanced pair from a null field, covariant under none of the five Lorentz actions at $n=2$; third body & fixed (numbers, non-covariance); agent constructed; reading interpretive & d6-8; x6-8a,b\\
-Prop.~\ref{d6:prop:gauge} & $R_\varphi$ admissible; per-copy $E_0$ not invariant; $O(6,\C)$ maps pairs to null fields & fixed (part restated) & d6-9a--c, 10\\
-interior & distinguished copies: per-copy rest energy changed by two-level mixing, sum $\le M_{\rm pair}$ & inherited & d6-11\\
-Rem.~\ref{d6:rem:copyrotor} & a dynamical copy rotor changes $E_0^{(k)}$ and their sum at fixed pair invariants & constructed & d6-12\\
-Prop.~\ref{d6:prop:dirac} & Klein signs, $C$-parity, masses in quadrature & inherited & d6-13a--e\\
-Prop.~\ref{d6:prop:zpe} & formal cancellation of the zero-point energy of the nonzero lines of the indefinite Hamiltonian; exceptional ratio $\beta^2=\kappa_1\kappa_2$ & fixed ((i) restated; lines, boundedness and (iii) restate \cref{d5:thm:bfield2}) & d6-14a--c\\
-answers & duplication as copy rotation, pair creation and balance & interpretive & ---\\
-\bottomrule
-\end{tabular}
-\caption{The claims of \cref{d6:sec:main}, their classes and the checks of \texttt{d6\_pair\_balance.py} (d6-0 verifies the conventions; x6-8a,b are printed by \texttt{x6\_pair\_balance\_referee.py}).}
-\label{d6:tab:claims}
-\end{table}
 
 \emph{On the $b$-particle with two manifolds.} The remark is partly borne out. With two manifolds there is an admissible $b$-field between
 them, the copy rotation, the compact part of $\mathfrak g(0,2,0)$; it commutes with the binding root $G_2$, and with the binding $K\otimes G$ only at equal rates (\cref{d5:thm:bfield2}(iii)), keeps every orbit bounded except when
@@ -2455,7 +2386,7 @@ symmetric closure and the gauged copy rotation provide none. Whether such a stru
 
 % --- source: emergence/e3_ladder#0 ((head))
 % Track e3 -- Up the ladder: the rung Cl(3n,3n).
-% New references: sections/bib_e3.tex (Howe89). Also cited: Chevalley54, LawsonMichelsohn89, Pauli40, WeinbergQFT (bib_e1.tex),
+% New references: sections/bib_e3.tex (Howe89). Also cited: Chevalley54, LawsonMichelsohn, Pauli40, WeinbergQFT (bib_e1.tex),
 % EhrenfestOppenheimer31 (bib_e2.tex).
 
 % --- source: emergence/e3_ladder#1 (Up the ladder)
@@ -2482,7 +2413,7 @@ the exterior powers inherited; \cref{e3:sec:sym}). (6) The algebra singles out n
 singled out by the interior Lorentz action, even rungs by the binding action, and $n=3$ by the projector $P_*$ (restated and fixed; \cref{e3:sec:table}). (7) Going up the ladder
 enlarges one particle; it becomes the addition of a particle only through the constructed structures of \cref{e1:sec:main}, now needed at every
 rung (interpretive, drawn from the fixed statements; \cref{e3:sec:answer}). Identifiers e3-$n$ refer to the \texttt{PASS} lines of
-\texttt{e3\_ladder.py} (\cref{e3:tab:claims}).
+\texttt{e3\_ladder.py}.
 
 \paragraph{Notation.} As in \cref{e1:sec:main}: $S=\R^8$, $S_n=S^{\otimes n}$, $E_{(k,a)}=\omega^{\otimes(k-1)}\otimes e_a\otimes\id^{\otimes(n-k)}$, and
 $V_n=\R^n\otimes V=\R^{3n,3n}$ with $\eta_n=\id_n\otimes\eta$ and $G_n=\id_n\otimes G$. $\Gamma^{(k)}=E_{(k,1)}\cdots E_{(k,6)}=\id\otimes\cdots\otimes\omega\otimes\cdots\otimes\id$ is the
@@ -2526,12 +2457,13 @@ constituent $(-1)^N=-\omega$ (\cref{d5:prop:fock}), and $N=\sum_kN^{(k)}$. (ii) 
 and $n+1$. The commutant of $M_{8^n}(\R)\otimes\id$ in $M_{8^{n+1}}(\R)$ is $\id\otimes M_8(\R)$, and $\Gamma_n^2=\id$. (iii) $N=\sum_{k,i}\half(\id-E_{(k,i)}E_{(k,i+3)})$,
 the terms are commuting diagonal involutions with traceless products, and the commutators are those of \cref{d5:prop:fock}. (iv)
 $E_{(n+1,a)}E_{(n+1,b)}=\Gamma_n^2\otimes e_ae_b=\id\otimes e_ae_b$.
+\checks{e3-1a, e3-1b, e3-1c, e3-6c}
 \end{proof}
 
-Part (i) is fixed in the realisation (e3-1a, exhaustive over all $64^n$ blades at $n\le4$). That $\Cl(p,q)\cong M_{2^{(p+q)/2}}(\R)$ for $p-q\equiv0\pmod8$
-is inherited \cite{LawsonMichelsohn89}: the real structure of the algebra is the same at every rung, so it singles out none. Parts (ii) and
-(iii) restate \cref{d5:prop:graded} and~\cref{d5:prop:fock} and \cref{e1:prop:copies}(ii),(v) at the last factor (e3-1b, with the commutant
-exhaustive over blades at $n=1,2$; e3-1c, spectrum also at $n=5$). Part (iv) is fixed (e3-6c, $n\le3$). Under (iv) every statement about the
+Part (i) is fixed in the realisation (exhaustive over all $64^n$ blades at $n\le4$). That $\Cl(p,q)\cong M_{2^{(p+q)/2}}(\R)$ for $p-q\equiv0\pmod8$
+is inherited \cite{LawsonMichelsohn}: the real structure of the algebra is the same at every rung, so it singles out none. Parts (ii) and
+(iii) restate \cref{d5:prop:graded} and~\cref{d5:prop:fock} and \cref{e1:prop:copies}(ii),(v) at the last factor (with the commutant
+exhaustive over blades at $n=1,2$; spectrum also at $n=5$). Part (iv) is fixed ($n\le3$). Under (iv) every statement about the
 diagonal action is a statement about tensor powers of the one-constituent module, and the step is tensoring with $S$.
 
 % --- source: emergence/e3_ladder#3 (Mass up the ladder: one clock or nn clocks)
@@ -2560,10 +2492,11 @@ index with any $E_{(l,1)}$, so it commutes with each (equation~\cref{eq:bladecom
 product is $\id^{\otimes(k-1)}\otimes e_a\otimes\id$. Products of the $u_{(k,1)}$ are tensor products of factors $e_1$ and $\id$, traceless unless all
 factors are $\id$. Commuting involutions whose nonempty products are traceless have all $2^n$ joint signs with equal multiplicity $8^n/2^n=4^n$, and $j$ minus signs give
 $m(n-2j)$. (iii) $J\,e_1=e_2e_3e_1=T$ on the $k$th factor. (iv) \Cref{e3:prop:rung}(ii); $\Gamma_n$ anticommutes with every generator of $\Cl(3n,3n)$.
+\checks{e3-2a, e3-2b, e3-6c}
 \end{proof}
 
 At general masses (i) and (ii) are \cref{e1:prop:rest}(vi), restated; the multiplicities, the clocks (iii) and the step (iv) are fixed
-(e3-2a and e3-2b, exact over signed permutations at $n\le5$, eigenvalue counts in floating point at $n\le3$; e3-6c). At $n=2$, (i) is the
+(exact over signed permutations at $n\le5$, eigenvalue counts in floating point at $n\le3$). At $n=2$, (i) is the
 Dirac duplication of \cref{d6:prop:dirac}(iv). So rung $n$ read through its vectors carries one Dirac mass, $\sqrt n\,m$, along the unit
 vector $n^{-1/2}\sum_kE_{(k,1)}$ of $\R^{3n,3n}$, with one clock; read through its commuting copies it carries $n$ masses $m$ with $n$ clocks and
 threshold $nm$. The quadrature is the statement that the copies of the graded tower are directions of one momentum space (\cref{e1:sec:rest}).
@@ -2611,11 +2544,11 @@ since $S\otimes\C=2(\half,\half)$ (\cref{prop:halfspinors}); the Clebsch--Gordan
 $\mathrm{Spin}(3,3)$ acts on $S^{\otimes n}$ by $g\mapsto g^{\otimes n}$ (\cref{e3:prop:rung}(iv)). $e^{2\pi\cdot\frac12e_4e_5}$ is $-\id$, while the double
 rotation $e^{2\pi\cdot\frac12(e_1e_2-e_4e_5)}=e^{\pi e_1e_2}e^{-\pi e_4e_5}$ is $+\id$. (iv) Products of the factors of (i) and (ii) over the respective
 constituents.
+\checks{e3-3a, e3-3c, e3-3b}
 \end{proof}
 
-Part (i) restates \cref{prop:orthospin} and \cref{prop:diagtower}(i) (fixed there), with the element and the spectra re-verified (e3-3a,
-exact at $n\le5$; e3-3c, floating-point spectra at $n\le4$). Part (ii) extends \cref{prop:halfspinors} from $n=1$ to every rung and is
-fixed (e3-3b, e3-3c). Part (iii) is fixed (e3-3b), and (iv) restates \cref{prop:orthospin}. The parity of (i) is the
+Part (i) restates \cref{prop:orthospin} and \cref{prop:diagtower}(i) (fixed there), with the element and the spectra re-verified (exact at $n\le5$; floating-point spectra at $n\le4$). Part (ii) extends \cref{prop:halfspinors} from $n=1$ to every rung and is
+fixed. Part (iii) is fixed, and (iv) restates \cref{prop:orthospin}. The parity of (i) is the
 Ehrenfest--Oppenheimer rule, a composite of $n$ spin-$\half$ particles is a fermion iff $n$ is odd (inherited \cite{EhrenfestOppenheimer31}).
 The rule holds equally for one particle whose internal space is the $n$-fold tensor product of spinors. So the spin parity does not decide
 between one particle and $n$. Under the field-strength reading it does not arise: every rung carries integer spin, $\mathrm{Spin}(3,3)\cong SL(4,\R)$
@@ -2627,12 +2560,13 @@ restricted to $\lG$ integrates to $SO^+(1,3)$ on every $S_n$, and the diagonal $
 statement concerns the algebra and (i) concerns the module, and they are logically independent. Both are products over the $n$ constituents:
 in (i) each constituent contributes a factor $-1$ to the $2\pi$ rotation, and in the theorem the copy invariant of odd grade needs the
 Levi-Civita symbol of $SO(n)$ with its $n$ indices. They meet on the Dirac block. At odd $n$ the module contains spin $\half$, and at $n=3$ the
-copy-singlet four-vector $Q_\mu$ of grade three builds a gauge-invariant $\Cl(1,3)$ on that block (\cref{thm:blockgamma}). The check e3-6b
+copy-singlet four-vector $Q_\mu$ of grade three builds a gauge-invariant $\Cl(1,3)$ on that block (\cref{thm:blockgamma}). The check (Appendix~D)
 re-verifies that $Q_\mu$ commutes with the interior copy rotations $M_{kl}$ and satisfies $[\Delta_{ab},Q_c]=\eta_{bc}Q_a-\eta_{ac}Q_b$, and that the $n=2$
 analogue $\sum_\nu\eta_{\nu\nu}(\gamma^{(1)}_\mu\gamma^{(2)}_\nu+\gamma^{(1)}_\nu\gamma^{(2)}_\mu)$ commutes with $M_{12}$ but is not a vector. At even $n$ there is
 neither a fermion to carry gamma matrices nor a copy-invariant four-vector to build them. Under the diagonal $\lG$ neither statement has
 an analogue: the spin is integral at every rung, and grade one is $n[(1,0)\oplus(0,1)]$, $n$ field strengths and no four-vector (\cref{sec:spintower}). The juxtaposition is interpretive; the facts are restated and fixed.
 \end{remark}
+\checks{e3-6b}
 
 % --- source: emergence/e3_ladder#5 (A dual pair up the ladder)
 \subsection{A dual pair up the ladder}
@@ -2676,15 +2610,16 @@ $k\ne l$ by the CAR of \cref{d5:prop:fock}. (iii) The proof of \cref{thm:casid} 
 interior: with $B^{kl}_{ab}=E_{(k,a)}E_{(k,b)}E_{(l,a)}E_{(l,b)}$ it gives $C_{\rm diag}=\tfrac{nd(d-1)}8-\half\mathsf S$ and $C_{\rm cop}=\binom n2\tfrac d4+\half\mathsf S$
 with the same cross term $\mathsf S=\sum_{k<l}\sum_{a<b}\eta^{aa}\eta^{bb}B^{kl}_{ab}$. At $d=6$ the constant is $\tfrac{15n}4+\tfrac{3n(n-1)}2=\tfrac34n(n+4)$.
 (iv) Computed: the nullity of $\sum_X\ad_X^{\!\top}\ad_X$ over the fifteen generators, and the rank of the words.
+\checks{e3-4a, e3-4b, e3-4f, e3-4c, e3-4e, e3-4d}
 \end{proof}
 
-Part (i) is fixed (e3-4a, exact over $\Q$ at $n\le5$); at $n=3$ its interior analogue is \cref{thm:diagcent}. Part (ii) restates
-\cref{d5:prop:cmrel}(ii) at $n=2$ and \cref{d7:prop:isospin}(i), and is fixed at $n\le4$ (e3-4b, e3-4f); the Fock form at $n=2$ is
+Part (i) is fixed (exact over $\Q$ at $n\le5$); at $n=3$ its interior analogue is \cref{thm:diagcent}. Part (ii) restates
+\cref{d5:prop:cmrel}(ii) at $n=2$ and \cref{d7:prop:isospin}(i), and is fixed at $n\le4$; the Fock form at $n=2$ is
 \cref{e2:prop:hop}(i) with the opposite orientation. Part (iii) is inherited: the constant $\tfrac34n(n+4)$ is the case $d_{\rm N}=n$, $k_{\rm N}=3$ of Neerg{\aa}rd's
 relation $C_{\mathfrak o(d_{\rm N})}+C_{\mathfrak o(2k_{\rm N})}=\tfrac14k_{\rm N}d_{\rm N}(d_{\rm N}+2k_{\rm N}-2)$ \cite[eq.~(73)]{Neergard19}, and the Clifford-algebra proof is an independent
 derivation in the real realisation. The identity was checked exactly
 as matrices on $S_n$ at $n\le4$ and blade by blade in the abstract Clifford algebra at $n\le6$; the interior identity is restated and checked in
-the same two ways (e3-4c). Part (iv) is fixed (e3-4e; nullity in floating point with gap $>1$, rank exact). The $\eta$-weighting is where the
+the same two ways (Appendix~D). Part (iv) is fixed (nullity in floating point with gap $>1$, rank exact). The $\eta$-weighting is where the
 signature enters: a copy rotation pairs two generators of the same square, so it is compact (\cref{thm:diagcent}), and $C_{\rm cop}\ge0$.
 
 \paragraph{Howe's skew duality.} By \cref{d5:prop:fock}, $S_n\otimes\C$ is the exterior algebra on the $3n$ creation operators
@@ -2694,7 +2629,7 @@ of $\id$ and by the substitution used in (ii),
 $\Lambda^2\C^3\oplus\mathfrak{gl}(3)\oplus\Lambda^2\C^3\cong\so{6,\C}$. By (ii) the copy rotations are the $\so n\subset\mathfrak{gl}(n)$ acting on the copy index.
 This is the setting of Howe's skew $(O(n),\so{2m})$ duality on $\Lambda(\C^n\otimes\C^m)$, here with $m=3$ \cite{Howe89}: the two actions generate mutual
 commutants, and the module decomposes without multiplicity as $\bigoplus_\lambda\rho_\lambda\otimes\pi_{\lambda'}$, with $\rho_\lambda$ an irreducible
-representation of $O(n)$ and $\pi_{\lambda'}$ one of $\so6$ determined by it. The theorem, and the linear relation between the two Casimirs, are
+representation of $O(n)$ and $\pi_{\lambda'}$ one of $\so6$ determined by it \cite{Howe95}. The theorem, and the linear relation between the two Casimirs, are
 inherited; (iii) is its constant and (iv) its commutant at $n=2$ in the tower. The $O(n)$ contains more than $SO(n)$: at $n=2$ the reflection is
 $\tau_K$, and \cref{e3:sec:sym} shows that the Koszul swaps realise the permutation matrices at every rung.
 
@@ -2718,7 +2653,7 @@ $3$ & $j=0$ & $0$ & $\tfrac{63}4$ & $(\tfrac32,\tfrac32,\pm\tfrac32)$ & $20+20$ 
 \end{tabular}
 \caption{Joint decomposition of $S_n$ under the copy algebra and the diagonal $\so{3,3}$ (\cref{e3:thm:dual}). At $n=2$, $j$ is the
 $\so2$ weight; at $n=3$, $j$ is the copy isospin. $C_{\rm diag}=\langle\lambda,\lambda+2\rho\rangle$ with $\rho=(2,1,0)$, so that the spinor has
-$\tfrac{15}4$ and the vector $5$. Ranks are real dimensions of $S_n$, equal to complex dimensions of $S_n\otimes\C$. Check e3-4d.}
+$\tfrac{15}4$ and the vector $5$. Ranks are real dimensions of $S_n$, equal to complex dimensions of $S_n\otimes\C$. Check: Appendix~D.}
 \label{e3:tab:joint}
 \end{table}
 
@@ -2736,9 +2671,10 @@ dimensions reproduce the ranks.
 At $n=2,3$ the minimal polynomial of $C_{\rm cop}$ is checked exactly and the ranks are traces of its Lagrange projectors, in integer
 arithmetic. The $\so6$ dimensions are the Weyl dimension formula of $D_3$. At $n=4$, $C_{\rm cop}$ commutes with $N$ (by (ii)) and is
 diagonalised on each of the thirteen number sectors.
+\checks{e3-4d}
 \end{proof}
 
-This is fixed (e3-4d), and the $n=3$ copy spectrum restates \cref{d7:prop:isospin}(ii). The joint spectra lie on the line of
+This is fixed, and the $n=3$ copy spectrum restates \cref{d7:prop:isospin}(ii). The joint spectra lie on the line of
 \cref{e3:thm:dual}(iii). Copy type and $\so{3,3}$ type determine each other, as $j_{\rm cop}$ and Lorentz type do in \cref{cor:howe}. Two features recur up the ladder. The sector of largest copy Casimir carries the smallest $\so{3,3}$ module: the trivial module at
 $n=2,4$ and the half-spinors $\mathbf4,\bar{\mathbf4}$ of one constituent at $n=3$. And the copy isospin is integral at $n=2,3$, while at $n=4$ the
 modules of $\so4=\su2\oplus\su2$ include doublets of each factor, always with $j_++j_-$ integral, as single-valuedness requires (\cref{e3:thm:dual}(ii)).
@@ -2795,10 +2731,11 @@ permutes the basis tensors of $S^{\otimes n}$ with the Koszul sign of $\omega$-p
 the symmetriser is spanned by orbit sums, and an orbit contributes iff no odd basis vector repeats, so its dimension is the number of
 monomials of degree $n$ in four even and four odd variables, $\sum_k\binom{n-k+3}3\binom4k$; for the antisymmetriser exchange the roles of even
 and odd, which gives the same number.
+\checks{e3-5a, e3-5e, e3-5b, e3-5c}
 \end{proof}
 
-Part (i) restates \cref{d5:prop:cmrel}(iii) at $n=2$ and is fixed at every rung (e3-5a at $n=3,4$; e3-5e, relations and vacuum at
-$n\le5$). Parts (ii)--(iv) are fixed (e3-5b; e3-5c, exact at $n\le4$, the $C_3$ eigenvalues in floating point to $10^{-6}$; e3-5e). Since $\tau_k$
+Part (i) restates \cref{d5:prop:cmrel}(iii) at $n=2$ and is fixed at every rung (at $n=3,4$; relations and vacuum at
+$n\le5$). Parts (ii)--(iv) are fixed (exact at $n\le4$, the $C_3$ eigenvalues in floating point to $10^{-6}$). Since $\tau_k$
 and the natural action $\Lambda(s_k)$ of the transposition on $\Lambda(\C^n\otimes\C^3)$ implement the same automorphism of $\Cl(3n,3n)$, they differ by
 a scalar, and the vacuum fixes it: $\tau_\sigma=\operatorname{sgn}(\sigma)\Lambda(\sigma)$. The Koszul swaps are therefore the permutation matrices of
 Howe's $O(n)$, twisted by the sign character. Part (iii) generalises the mirror statement of \cref{e1:prop:stat}(ii) to every rung: the
@@ -2823,9 +2760,10 @@ $C_\Delta=\tfrac32$ on all $8$, a Dirac spinor; and $\Lambda^4_\C\C^4$ has $C_\D
 $2^{1-n}\prod_k(\id-J^{(k)}J^{(k+1)})$ onto $W_n$, as signed permutations. (iii) The projector onto the antisymmetric part, as an exact integer matrix,
 satisfies the stated polynomial identities with $C_\Delta$. Since $\C^4=(\half,0)\oplus(0,\half)$,
 $\Lambda^2=\Lambda^2(\half,0)\oplus(\half,0)\otimes(0,\half)\oplus\Lambda^2(0,\half)$, $\Lambda^3\C^4\cong(\C^4)^*\otimes\Lambda^4\C^4$ and $\Lambda^4\C^4=\det$.
+\checks{e3-5d}
 \end{proof}
 
-The representation theory is inherited \cite{WeinbergQFT}; its realisation on $W_n$ is fixed (e3-5d). With the plain exchange and
+The representation theory is inherited \cite{WeinbergQFT}; its realisation on $W_n$ is fixed. With the plain exchange and
 antisymmetry imposed, rung $n$ on $W_n$ has the content of $n$ identical Dirac fermions at one momentum label, and exclusion holds: at most
 four, since a Dirac spinor has four states, so there is no antisymmetric state at $n\ge5$ (exclusion inherited \cite{Pauli40}). The scope is
 narrow. The vanishing of $\Lambda^n_\C\C^4$ is a statement about one mode of a finite construction; it is not a limit on the number of fermions in
@@ -2848,7 +2786,7 @@ $(O(n+1),\so{3,3})$.
 \paragraph{What the step adds.} Three Fock modes, $N_{n+1}=N_n\otimes\id+\id\otimes N_1$ (\cref{e3:prop:rung}(iii)). One frame: $V_{n+1}=V_n\oplus V$, which
 under the diagonal $\lG$ is one more field strength $(1,0)\oplus(0,1)$ and under the diagonal $\lint$ one more potential $(\half,\half)$ with two
 scalars (\cref{sec:spintower}). One copy direction: the copy space $\R^n$ becomes $\R^{n+1}$, the copy algebra gains the $n$ rotations
-$C^{k,n+1}$, and the Casimir constant grows by $\tfrac34(2n+5)$ (\cref{e3:thm:dual}(iii); e3-6c). The new constituent has its own commuting
+$C^{k,n+1}$, and the Casimir constant grows by $\tfrac34(2n+5)$ (\cref{e3:thm:dual}(iii)). The new constituent has its own commuting
 copy, $(\Gamma_n\otimes\id)E_{(n+1,a)}$.
 
 \paragraph{What the step changes.} The graded mass grows in quadrature and the ungraded energies add (\cref{e3:prop:mass}(iv)). The spin parity
@@ -2879,40 +2817,6 @@ two sectors are mirror images and never empty (fixed; \cref{e3:prop:koszul}).
 rung $n$, and the embedding $\Cl(3n,3n)\otimes\id$ makes rung $n$ the part of rung $n+1$ that does not see the last constituent. In the
 two-particle reading the step is the tensor embedding $\psi\mapsto\psi\otimes\phi_0$, which needs a state $\phi_0$ that nothing selects
 (constructed, as at $n=2$). Whether a dynamical mechanism selects $W_n$, the additive Hamiltonian and a rung is open.
-
-\begin{table}[!htbp]
-\centering
-\footnotesize
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{8.2cm}>{\raggedright\arraybackslash}p{4.5cm}>{\raggedright\arraybackslash}p{2.2cm}@{}}
-\toprule
-statement & class & checks\\
-\midrule
-\cref{e3:prop:rung}(i): $\Cl(3n,3n)=M_{8^n}(\R)$, volume $\omega^{\otimes n}$, $(-1)^N=(-1)^n\Gamma_n$ & fixed in the realisation; classification inherited & e3-1a\\
-\cref{e3:prop:rung}(ii), (iii): step formulas, eight copies, commutant $\id\otimes M_8(\R)$; Fock modes & restated (\cref{d5:prop:graded}, \cref{d5:prop:fock}; \cref{e1:prop:copies}) & e3-1b, e3-1c\\
-\cref{e3:prop:rung}(iv): diagonal bivectors additive, $S_{n+1}=S_n\otimes S$ & fixed & e3-6c\\
-\cref{e3:prop:mass}(i), (ii): $\pm\sqrt n\,m$; $m(n-2j)$ with $\binom nj4^n$; exact dressing & restated (\cref{e1:prop:rest}(vi), \cref{d6:prop:dirac}(iv)); multiplicities fixed & e3-2a, e3-2b\\
-\cref{e3:prop:mass}(iii), (iv): one clock against $n$ clocks; the step & fixed & e3-2a, e3-2b, e3-6c\\
-\cref{e3:prop:spin}(i), (iv): $e^{2\pi R_n}=(-1)^n$; $(-1)^{k_I}$; $C_\Delta$ spectra & restated (\cref{prop:orthospin}, \cref{prop:diagtower}(i)); spectra fixed & e3-3a, e3-3c\\
-\cref{e3:prop:spin}(ii), (iii): $e^{2\pi L_n}=+\id$; $(\half,\half)^{\otimes n}$; central element & fixed (extends \cref{prop:halfspinors}) & e3-3b, e3-3c\\
-\cref{e3:rem:copyparity}: spin parity against copy-invariant four-vectors & restated (\cref{thm:blockgamma}, \cref{thm:copyparity}); comparison interpretive & e3-6b\\
-\cref{e3:thm:dual}(i): mutual commutants on vectors; $\eta$-weighting forced & fixed & e3-4a\\
-\cref{e3:thm:dual}(ii): spin lifts, $\so n$, single-valued, Fock form & fixed; restated at $n=2,3$ (\cref{d5:prop:cmrel}, \cref{d7:prop:isospin}) & e3-4b, e3-4f\\
-\cref{e3:thm:dual}(iii): $C_{\rm cop}+C_{\rm diag}=\tfrac34n(n+4)$; interior identity & inherited (Neerg{\aa}rd, eq.~(73)); independent proof; interior restated (\cref{thm:casid}) & e3-4c, z1-3a\\
-\cref{e3:thm:dual}(iv): commutant at $n=2$ is the image of $\R[O(2)]$ & fixed & e3-4e\\
-Howe's skew duality $(O(n),\so6)$ on $\Lambda(\C^n\otimes\C^3)$ & inherited \cite{Howe89} & e3-4f\\
-\cref{e3:prop:joint}, \cref{e3:tab:joint}: joint decomposition at $n=2,3,4$ & fixed; $n=3$ copy spectrum restated (\cref{d7:prop:isospin}) & e3-4d\\
-\cref{e3:prop:koszul}(i): Koszul $\mathfrak S_n$, Pin lift, commutation, vacuum sign & fixed; restated at $n=2$ (\cref{d5:prop:cmrel}(iii)) & e3-5a, e3-5e\\
-\cref{e3:prop:koszul}(ii)--(iv): $\mathfrak S_3$ content; mirror $\Theta_s$; sector dimensions & fixed & e3-5b, e3-5c, e3-5e\\
-\cref{e3:prop:ungraded}: $W_n$, $\Lambda^n_\C\C^4$, $\mathrm{Sym}^n_\C\C^4$, Lorentz content & fixed in the realisation; inherited (exterior powers, exclusion); one momentum label; antisymmetry imposed & e3-5d, z1-3c\\
-\cref{e3:tab:ladder}: the ladder $n=1,\dots,5$ & fixed; restated (\cref{thm:centraliser}, \cref{thm:PS}, \cref{thm:algebra}, \cref{thm:copyparity}, \cref{prop:commutantsn}; \cref{d7:prop:isospin}) & e3-6a, e3-6b, as listed\\
-\cref{e3:sec:table}: no rung selected by the algebra; odd, even, third rung & interpretive (drawn from fixed statements); period four inherited & ---\\
-\cref{e3:sec:answer}: step; one particle or several; process & fixed parts as cited; reading interpretive; tensor embedding constructed; mechanism open & e3-1b, e3-1c, e3-6c\\
-\bottomrule
-\end{tabular}
-\caption{Claims of \cref{e3:sec:main}, their classes and their checks, which are \texttt{PASS} lines of \texttt{e3\_ladder.py}.
-``Restated'': established in an earlier chapter or in \cref{e1:sec:main}, re-verified here.}
-\label{e3:tab:claims}
-\end{table}
 
 \section{Spin one up the tower}
 \label{sec:w:spinoneupthetower}
@@ -3091,7 +2995,7 @@ particle with a larger internal space. Particle multiplicity was tested in five 
 mass shells, a common complex structure for the copies, a counting operator, an exchange that sorts by statistics, and a process that takes
 one to two. This section states the outcome claim by claim, in four classes: \emph{proved algebra} (theorems, exact computations and
 restatements of fixed results), \emph{conditional or constructed structures}, \emph{obstructions within a stated class}, and
-\emph{missing dynamics}. \cref{e8:tab:claims} gives the evidence for each claim.
+\emph{missing dynamics}.
 
 % --- source: emergence/e8_synthesis#2 (The answer)
 \subsection{The answer}
@@ -3130,7 +3034,7 @@ readings of the same algebra, and the tower does not decide between them.
 
 Three readings that earlier drafts suggested are not supported. (a) The gap $m_1+m_2-(m_1^2+m_2^2)^{1/2}$ is not a binding energy. It compares two
 operators on one space at equal momentum labels, and at fixed total momentum the graded levels with large relative momentum lie above the
-free-pair threshold (\cref{e2:prop:threshold}; z1-2a). (b) Fock mixing by a boost, a non-unitary operator on a finite space at one momentum
+free-pair threshold (\cref{e2:prop:threshold}). (b) Fock mixing by a boost, a non-unitary operator on a finite space at one momentum
 label, is not observable pair production. (c) The time-odd triangle signs of the copy field are holonomies in copy space, not physical CP
 violation.
 

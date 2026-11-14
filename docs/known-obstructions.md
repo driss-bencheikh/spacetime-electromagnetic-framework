@@ -1,8 +1,7 @@
 # Known obstructions
 
 The manuscript proves a number of no-go results. They are part of its content, not defects to be repaired, and every one of them is kept
-in version 1.0.1, with the hypotheses stated where it is proved. Numbers refer to `release/manuscript-v1.0.1.pdf` (the numbering of
-version 1.0.0 is unchanged); labels in brackets are the LaTeX labels in `manuscript/`. Each statement is proved in the text or certified by a
+in version 1.0.2, with the hypotheses stated where it is proved. Numbers refer to `release/manuscript-v1.0.2.pdf`; labels in brackets are the LaTeX labels in `manuscript/`. Each statement is proved in the text or certified by a
 check listed in the theorem-to-code table `verification/THEOREM_CODE.tsv` (Appendix D).
 
 ## Arena, Lorentz structure and readings

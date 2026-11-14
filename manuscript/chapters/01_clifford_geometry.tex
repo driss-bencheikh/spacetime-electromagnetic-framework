@@ -7,7 +7,7 @@ with the real Clifford algebra $\Cl(3,3)\cong M_8(\R)$ of $\R^{3,3}$ in an expli
 which separates compact bivectors from boosts. The trace form on an orbit splits by the Cartan involution (\cref{thm:ghost}); for actions built
 on this trace metric, this decides the sign of the kinetic terms later on. The
 spinor module is then described as the forms on a null three-plane, with its octants and Fock grading, and the tower $\Cl(3n,3n)$ is
-defined. Every statement is algebra, proved in the text and checked exactly (\cref{app:manifest}). \Cref{ch:ch02_lorentz} introduces
+defined. Every statement is algebra, proved in the text and checked exactly (\cref{app:repro}). \Cref{ch:ch02_lorentz} introduces
 the Lorentz structures and the clock; \cref{ch:ch03_readings} the two readings of a vector of the arena.
 
 
@@ -207,8 +207,9 @@ $\so{3,3}$.
 The three characters are grading weights, not metric signatures: $e_1$ and $e_4$ carry the same weight and opposite squares,
 so nothing in the grading tells a temporal from a spatial direction. The decomposition in (iii) is the root decomposition of
 $\slr{4,\R}$ with respect to a split Cartan subalgebra, grouped by the coordinate parity of the roots, $Q(D_3)/2\Z^3$, a group of order four
-(not the root lattice modulo twice itself, $Q(D_3)/2Q(D_3)$, which has order eight); gradings of Clifford and
-classical Lie algebras by $\Z_2^n$ are well known \cite{MosnaMirallesVaz}, and we use this one because the pole operators will
+(not the root lattice modulo twice itself, $Q(D_3)/2Q(D_3)$, which has order eight). $\Z_2$-gradings of Clifford algebras are
+classified in \cite{MosnaMirallesVaz}, and the description of Clifford algebras as twisted group algebras of $\Z_2^n$, which carries the
+finer $\Z_2^n$-grading, is in \cite{AlbuquerqueMajid02}. We use this finer grading because the pole operators will
 reappear in the field-strength reading as the three paired planes $(e_i,e_{i+3})$, $i=1,2,3$, that carry one complex component each.
 
 \begin{example}[The paired-mode projector]
@@ -328,9 +329,10 @@ annihilates the octant $\sigma$; an annihilator is isotropic, since $2\eta(u,v)\
 $N_\sigma$. For $\sigma=(+,+,+)$ this is the statement $a^-_i|000\rangle=0$. The sign of $a^+_{i_1}\cdots a^+_{i_r}|\mathrm{vac}\rangle$ is a product of
 factors $(-1)^{b_1+\dots+b_{i-1}}$ taken while all bits before $i$ are still zero. (v) Reordering $e_1e_4e_2e_5e_3e_6$ into $e_1\cdots e_6$
 costs three transpositions (\cref{ex:pairedmode}).
+\checks{r3-1, r3-2, r3-3}
 \end{proof}
 
-All five items are restated from \cref{sec:arena} or fixed here (r3-1, r3-2, r3-3). Item (v) gives $\Gamma=-\omega_1\omega_2\omega_3$ with eigenvalue $(-1)^w$, where the temporal weight $w=3-N$ counts plus signs. The element $\omega=e_1\cdots e_6$ of \eqref{eq:tower}, the $\Gamma$ of (v) and of \cref{thm:i}, and the volume element used in \cref{ex:pairedmode} are one and the same.
+All five items are restated from \cref{sec:arena} or fixed here. Item (v) gives $\Gamma=-\omega_1\omega_2\omega_3$ with eigenvalue $(-1)^w$, where the temporal weight $w=3-N$ counts plus signs. The element $\omega=e_1\cdots e_6$ of \eqref{eq:tower}, the $\Gamma$ of (v) and of \cref{thm:i}, and the volume element used in \cref{ex:pairedmode} are one and the same.
 
 \begin{proposition}[The octant group]
 \label{r3:prop:octgroup}
@@ -349,7 +351,8 @@ $\Cl(3,3)\cong M_8(\R)$ is central simple, so every automorphism is inner and it
 otherwise. Hence $g_a\omega_ig_a^{-1}=R_a(e_i)R_a(e_{i+3})$. Further $g_i^2=-e_i^2\omega^2=-\id$, and $g_ig_j=-e_ie_j$ anticommutes with
 $g_jg_i=-e_je_i$. Moving $g_i$ past the other two lifts costs two signs, so $g_1g_2g_3=-e_1e_2e_3\,\omega=e_4e_5e_6$ commutes with every $g_i$; it is
 not $\pm\id$, and it reverses all three signs. The images of $|\mathrm{vac}\rangle$ under the eight sign classes are the eight octants
-(r3-4, r3-5).
+.
+\checks{r3-4, r3-5}
 \end{proof}
 
 Fixed. One may also define the octant group as the reflections of the temporal $\R^3$ acting on its eight \emph{sign sectors}
@@ -371,7 +374,8 @@ the octant group. The quotient has boundary stabilisers: if $k$ coordinates of $
 
 \begin{proof}
 $B_x$ is diagonal by \cref{r3:prop:octants}(i), and $\sum_i\sigma_ix_i<\sum_i|x_i|$ unless $\sigma=\operatorname{sign}(x)$. Equivariance follows
-from \cref{r3:prop:octgroup} (r3-6, with twenty random rational $x$).
+from \cref{r3:prop:octgroup} (with twenty random rational $x$).
+\checks{r3-6}
 \end{proof}
 
 The spectral statements are fixed. The identification of the clock octant with the vacuum pole is constructed: it uses the order in
@@ -402,7 +406,8 @@ $\eta(e_i\pm e_{i+3},e_j\pm e_{j+3})=\delta_{ij}-\delta_{ij}=0$, while $\eta(e_i
 map is well defined, and it is bijective by \cref{r3:prop:octants}(iii). Under it $a^+_i$ is $\ell_i\wedge$ with $\ell_i=e_i+e_{i+3}=2a^+_i$, and
 $\ell'_i=e_i-e_{i+3}=2a^-_i$ is the contraction with $\eta(\ell'_i,\cdot)$, since $\eta(\ell'_i,\ell_j)=2\delta_{ij}$. \Cref{r3:eq:Xfock} is
 $e_i=a^+_i+a^-_i$, $e_{i+3}=a^+_i-a^-_i$. Finally
-$e_j=a^+_j+a^-_j$ and $a^-_j$ annihilates $a^+_I|\mathrm{vac}\rangle$ for $j\notin I$, which gives $e_I|\mathrm{vac}\rangle=a^+_I|\mathrm{vac}\rangle$ by induction (r3-7).
+$e_j=a^+_j+a^-_j$ and $a^-_j$ annihilates $a^+_I|\mathrm{vac}\rangle$ for $j\notin I$, which gives $e_I|\mathrm{vac}\rangle=a^+_I|\mathrm{vac}\rangle$ by induction.
+\checks{r3-7}
 \end{proof}
 
 Inherited: this is Chevalley's realisation of the spinors of a space $L\oplus L'$ with $L'\cong L^*$ on $\Lambda^*(L)$
@@ -429,7 +434,8 @@ $\cK$ has the eigenspaces $L$ (eigenvalue $-1$) and $L'$ ($+1$), so an element c
 forces $A|_{L'}=-(A|_L)^*$ under $L'\cong L^*$, and every $A|_L\in\mathfrak{gl}(L)$ occurs: dimension nine. Since $\cK=\tfrac12\ad_{\varpi}$ and
 $\varpi=3\,\id-2N$, an element $\ad\beta$ commutes with $\cK$ iff $[N,\beta]=0$. A bivector is quadratic in the $a^\pm$; the number-conserving
 ones are the $a^+_ia^-_j$ up to scalars, and $E_{ij}$ removes the scalar part. By the CAR $[a^+_ia^-_j,a^+_k]=\delta_{jk}a^+_i$ and
-$[a^+_ia^-_j,a^-_k]=-\delta_{ik}a^-_j$, and $a^+_ia^-_j$ acts on $a^+_K|\mathrm{vac}\rangle$ as the derivation replacing $a^+_j$ by $a^+_i$ (r3-8).
+$[a^+_ia^-_j,a^-_k]=-\delta_{ik}a^-_j$, and $a^+_ia^-_j$ acts on $a^+_K|\mathrm{vac}\rangle$ as the derivation replacing $a^+_j$ by $a^+_i$.
+\checks{r3-8}
 \end{proof}
 
 The statement is standard (Example~2.12 of \cite{Gualtieri03} gives $\Lambda^*V^*\otimes(\det V)^{1/2}$ with $V^*$ in the role of $L$); it is fixed

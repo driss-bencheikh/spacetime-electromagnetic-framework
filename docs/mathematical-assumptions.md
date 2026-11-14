@@ -2,7 +2,7 @@
 
 Everything the manuscript derives is derived inside the real Clifford algebra of the split space R^{3,3}. Everything it does not derive is
 stated as an assumption, an adopted input, an inherited result or a hypothesis. This page lists them. Numbers refer to
-`release/manuscript-v1.0.1.pdf` (the numbering of version 1.0.0 is unchanged); labels in brackets are the LaTeX labels in `manuscript/`.
+`release/manuscript-v1.0.2.pdf`; labels in brackets are the LaTeX labels in `manuscript/`.
 
 ## The arena (definitions, not assumptions)
 
@@ -16,7 +16,7 @@ stated as an assumption, an adopted input, an inherited result or a hypothesis. 
 |---|---|---|
 | Clock reduction | Assumption 2.16 [assum:clockred] | the choice of one clock (a unit temporal direction) through which the surplus times are reduced |
 | A quantised leaf | Assumption 4.51 [cl:quant] | the quantisation used for the closure of Chapter 4 |
-| Newtonian benchmark | Assumption 4.55 [assum:newton] | the classical benchmark for the orbital extension of Chapter 4 |
+| Newtonian benchmark | Assumption 4.56 [assum:newton] | the classical benchmark for the orbital extension of Chapter 4 |
 | One field, one Yukawa coupling | Assumption 7.19 [ass:field] | a single scalar field on the kernel space with one Yukawa coupling and one kinetic normalisation, although symmetry allows one per irreducible component |
 
 ## Selections adopted rather than derived
