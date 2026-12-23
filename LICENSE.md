@@ -14,6 +14,6 @@ Notes.
 - No third-party code or text is bundled in this repository; the cited literature is referenced, not reproduced. The Python packages the
   scripts import (NumPy, SciPy, SymPy, mpmath) and the TeX Live packages used to build the PDF are installed separately under their own
   licences.
-- Attribution for CC BY 4.0: *Driss Bencheikh, “The Spacetime–Electromagnetic Framework: Mathematical Structures and Obstructions in
+- Attribution for CC BY 4.0: *Driss Bencheikh, “The Spacetime–Electromagnetic Framework I: Mathematical Structures and Obstructions in
   Split-Signature Clifford Geometry”, version 1.0.3 (preprint), 2026, doi:10.5281/zenodo.25557942*, with an indication of any
   changes.

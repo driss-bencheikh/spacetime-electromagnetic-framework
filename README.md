@@ -1,4 +1,4 @@
-# The Spacetime–Electromagnetic Framework
+# The Spacetime–Electromagnetic Framework I
 
 **Mathematical Structures and Obstructions in Split-Signature Clifford Geometry** — Driss Bencheikh, Independent Researcher.
 
@@ -69,7 +69,7 @@ the workflow, the author's role and the limits of AI review. All results are the
 
 ## How to cite
 
-Driss Bencheikh, *The Spacetime–Electromagnetic Framework: Mathematical Structures and Obstructions in Split-Signature Clifford
+Driss Bencheikh, *The Spacetime–Electromagnetic Framework I: Mathematical Structures and Obstructions in Split-Signature Clifford
 Geometry*, version 1.0.3, preprint, 2026, doi:10.5281/zenodo.25557942.
 Zenodo record of version 1.0.3: https://doi.org/10.5281/zenodo.25557942; of the earlier versions: 1.0.2, https://doi.org/10.5281/zenodo.24233257; 1.0.1, https://doi.org/10.5281/zenodo.24087606; 1.0.0, https://doi.org/10.5281/zenodo.23900465. Source repository: https://github.com/driss-bencheikh/spacetime-electromagnetic-framework.
 Machine-readable metadata: [`CITATION.cff`](CITATION.cff).

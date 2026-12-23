@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "The Spacetime–Electromagnetic Framework: Mathematical Structures and Obstructions in Split-Signature Clifford Geometry"
+title: "The Spacetime–Electromagnetic Framework I: Mathematical Structures and Obstructions in Split-Signature Clifford Geometry"
 type: software
 version: "1.0.3"
 date-released: "2026-12-23"
@@ -41,7 +41,7 @@ keywords:
   - computer-assisted algebra
 preferred-citation:
   type: report
-  title: "The Spacetime–Electromagnetic Framework: Mathematical Structures and Obstructions in Split-Signature Clifford Geometry"
+  title: "The Spacetime–Electromagnetic Framework I: Mathematical Structures and Obstructions in Split-Signature Clifford Geometry"
   authors:
     - family-names: Bencheikh
       given-names: Driss

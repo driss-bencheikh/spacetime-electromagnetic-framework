@@ -1,9 +1,9 @@
 # Version 1.0.3 — Preprint
 
-`manuscript-v1.0.3.pdf` — *The Spacetime–Electromagnetic Framework: Mathematical Structures and Obstructions in Split-Signature
+`manuscript-v1.0.3.pdf` — *The Spacetime–Electromagnetic Framework I: Mathematical Structures and Obstructions in Split-Signature
 Clifford Geometry*, Driss Bencheikh (Independent Researcher). 428 pages: title, abstract and keywords, contents, introduction with
 notation and dependency map, Chapters 1–16, Appendices A–D (Appendix D: verification and reproducibility), bibliography (336 entries).
-Prepared 22 December 2026. The earlier versions, `manuscript-v1.0.2.pdf`, `manuscript-v1.0.1.pdf` and `manuscript-v1.0.0.pdf`, are kept
+Prepared 22 December 2026. The title is that of the Zenodo record; the PDF prints it without the “I”. The earlier versions, `manuscript-v1.0.2.pdf`, `manuscript-v1.0.1.pdf` and `manuscript-v1.0.0.pdf`, are kept
 unchanged.
 
 - **Status:** preprint.
@@ -25,7 +25,7 @@ unchanged.
 - **Numbering:** as in version 1.0.2, for every statement, equation, table, figure and section, and for the bibliography. Page numbers
   differ by at most one page.
 - **DOI:** version 1.0.3: [10.5281/zenodo.25557942](https://doi.org/10.5281/zenodo.25557942); version 1.0.2: [10.5281/zenodo.24233257](https://doi.org/10.5281/zenodo.24233257); version 1.0.1: [10.5281/zenodo.24087606](https://doi.org/10.5281/zenodo.24087606); version 1.0.0: [10.5281/zenodo.23900465](https://doi.org/10.5281/zenodo.23900465) (Zenodo records).
-- **Cite as:** Driss Bencheikh, *The Spacetime–Electromagnetic Framework: Mathematical Structures and Obstructions in
+- **Cite as:** Driss Bencheikh, *The Spacetime–Electromagnetic Framework I: Mathematical Structures and Obstructions in
   Split-Signature Clifford Geometry*, version 1.0.3, preprint, 2026, doi:10.5281/zenodo.25557942.
 - **Source:** `manuscript/main.tex` in the same commit as this file. Build from `manuscript/` with
   `pdflatex main && bibtex main && pdflatex main && pdflatex main && pdflatex main` (TeX Live 2023/Debian, pdfTeX 1.40.25); the third
