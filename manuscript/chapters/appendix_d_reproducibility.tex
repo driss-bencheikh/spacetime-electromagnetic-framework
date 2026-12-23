@@ -2,7 +2,7 @@
 \label{app:repro}
 
 This appendix states what the executable checks of the manuscript compute, by which algorithms, under which conventions and with which
-limitations, and maps every labelled statement to the checks that test it. The mathematics of the manuscript does not depend on this
+limitations; the table that maps every labelled statement to the checks that test it is \path{verification/THEOREM_CODE.tsv} (\cref{app:repro:soft}). The mathematics of the manuscript does not depend on this
 appendix: every definition, theorem and proof is in the chapters or in \crefrange{app:A}{app:branching}, and a check is evidence for a
 coded assertion, not a proof of the statement it tests. The scripts are supplementary material in the project repository, under \path{verification/chNN_<topic>/} (one directory per chapter, shared code in \path{verification/common/}) of the repository \url{https://github.com/driss-bencheikh/spacetime-electromagnetic-framework}, at the commit of the released version recorded in \texttt{release/README.md}; this appendix gives what is needed to rerun and to judge them.
 
@@ -105,10 +105,10 @@ change the class of a statement; \path{verification/tools/coverage.py} maps stat
 \path{verification/CHECK_LOCATIONS.tsv}; \path{verification/tools/make_appendix_d.py} regenerates
 the theorem-to-code table \path{verification/THEOREM_CODE.tsv} and the list of scripts \path{verification/SCRIPTS.tsv}; and \path{verification/tools/make_reproducibility_index.py} writes \path{reproducibility/manifest.json} and
 the indexes of exact and numerical checks in \path{reproducibility/selected-results/};
-\item the manuscript is built from \path{manuscript/} with \texttt{pdflatex}, \texttt{bibtex} and two further passes of \texttt{pdflatex} on
+\item the manuscript is built from \path{manuscript/} with \texttt{pdflatex}, \texttt{bibtex} and three further passes of \texttt{pdflatex} on
 \path{main.tex}.
 \end{itemize}\par}
-The run records are in \path{reproducibility/selected-results/v1.0.2/}.
+The run records are in \path{reproducibility/selected-results/v1.0.3/}.
 
 The theorem-to-code table is kept in the repository, not printed: \path{verification/THEOREM_CODE.tsv} lists every labelled statement with
 its environment, the checks that test it (cited in its text, added by the audit, or related without citation) and its evidence, which is

@@ -13,7 +13,7 @@ for visual inspection of rendered pages.
 Build, from `manuscript/`:
 
 ```bash
-pdflatex main && bibtex main && pdflatex main && pdflatex main
+pdflatex main && bibtex main && pdflatex main && pdflatex main && pdflatex main
 ```
 
 The bibliography is `references.bib`, formatted by `esframework.bst` (in the same directory).

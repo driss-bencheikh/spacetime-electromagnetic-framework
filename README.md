@@ -2,20 +2,20 @@
 
 **Mathematical Structures and Obstructions in Split-Signature Clifford Geometry** — Driss Bencheikh, Independent Researcher.
 
-**Version 1.0.2 — Preprint** (14 November 2026).
+**Version 1.0.3 — Preprint** (22 December 2026).
 
-**DOI of version 1.0.2:** [10.5281/zenodo.24233257](https://doi.org/10.5281/zenodo.24233257) (Zenodo record); version 1.0.1: [10.5281/zenodo.24087606](https://doi.org/10.5281/zenodo.24087606); version 1.0.0: [10.5281/zenodo.23900465](https://doi.org/10.5281/zenodo.23900465).
+**DOI of version 1.0.3:** [10.5281/zenodo.25557942](https://doi.org/10.5281/zenodo.25557942) (Zenodo record). Earlier versions: 1.0.2: [10.5281/zenodo.24233257](https://doi.org/10.5281/zenodo.24233257); 1.0.1: [10.5281/zenodo.24087606](https://doi.org/10.5281/zenodo.24087606); 1.0.0: [10.5281/zenodo.23900465](https://doi.org/10.5281/zenodo.23900465).
 
 This repository contains one research manuscript, its LaTeX source, and the computational verification package that checks its
 statements.
 
-- **PDF:** [`release/manuscript-v1.0.2.pdf`](release/manuscript-v1.0.2.pdf) (earlier versions: [`release/manuscript-v1.0.1.pdf`](release/manuscript-v1.0.1.pdf), [`release/manuscript-v1.0.0.pdf`](release/manuscript-v1.0.0.pdf); changes in [`release/README.md`](release/README.md))
+- **PDF:** [`release/manuscript-v1.0.3.pdf`](release/manuscript-v1.0.3.pdf) (earlier versions: [`release/manuscript-v1.0.2.pdf`](release/manuscript-v1.0.2.pdf), [`release/manuscript-v1.0.1.pdf`](release/manuscript-v1.0.1.pdf), [`release/manuscript-v1.0.0.pdf`](release/manuscript-v1.0.0.pdf); changes in [`release/README.md`](release/README.md))
 - **Source:** [`manuscript/main.tex`](manuscript/main.tex) (16 chapters and Appendices A–D; bibliography `references.bib`)
 - **Verification:** [`verification/`](verification/) (74 scripts, 1473 checks, one directory per chapter)
 - **Results:** [`reproducibility/manifest.json`](reproducibility/manifest.json) and [`reproducibility/selected-results/`](reproducibility/selected-results/)
 - **Documentation:** [`docs/mathematical-assumptions.md`](docs/mathematical-assumptions.md),
   [`docs/known-obstructions.md`](docs/known-obstructions.md), [`docs/research-status.md`](docs/research-status.md)
-- **Errata:** [`docs/errata.md`](docs/errata.md) — the known issues of each version and their status; those of version 1.0.1 are corrected in version 1.0.2
+- **Errata:** [`docs/errata.md`](docs/errata.md) — the known issues of each version and their status; those of version 1.0.2 are corrected in version 1.0.3
 
 ## What the manuscript investigates
 
@@ -33,9 +33,9 @@ claimed. See [`docs/research-status.md`](docs/research-status.md).
 | path | content |
 |---|---|
 | `manuscript/` | `main.tex`, `preamble.tex`, `chapters/` (chapters and appendices), `figures/`, `references.bib`, `esframework.bst` |
-| `release/` | the PDF of version 1.0.2 and those of versions 1.0.0 and 1.0.1, the changes and the checksum |
+| `release/` | the PDF of version 1.0.3 and those of versions 1.0.0, 1.0.1 and 1.0.2, the changes and the checksum |
 | `verification/` | `run_all.py`, the scripts by chapter (`chNN_<topic>/`), shared code (`common/`), generators (`tools/`), `MANIFEST.tsv`, `THEOREM_CODE.tsv`, `COVERAGE.tsv`, `requirements.txt` |
-| `reproducibility/` | `manifest.json` (one record per check) and `selected-results/` (the run records of version 1.0.2 and of the earlier versions, and the indexes of exact and numerical checks) |
+| `reproducibility/` | `manifest.json` (one record per check) and `selected-results/` (the run records of version 1.0.3 and of the earlier versions, and the indexes of exact and numerical checks) |
 | `docs/` | assumptions, obstructions, research status, inherited results, errata |
 
 ## Build the PDF
@@ -43,7 +43,7 @@ claimed. See [`docs/research-status.md`](docs/research-status.md).
 TeX Live with the packages listed in [`reproducibility/selected-results/latex-environment.md`](reproducibility/selected-results/latex-environment.md):
 
 ```bash
-cd manuscript && pdflatex main && bibtex main && pdflatex main && pdflatex main
+cd manuscript && pdflatex main && bibtex main && pdflatex main && pdflatex main && pdflatex main
 ```
 
 ## Run the verification
@@ -70,8 +70,8 @@ the workflow, the author's role and the limits of AI review. All results are the
 ## How to cite
 
 Driss Bencheikh, *The Spacetime–Electromagnetic Framework: Mathematical Structures and Obstructions in Split-Signature Clifford
-Geometry*, version 1.0.2, preprint, 2026, doi:10.5281/zenodo.24233257.
-Zenodo record of version 1.0.2: https://doi.org/10.5281/zenodo.24233257; of the earlier versions: 1.0.1, https://doi.org/10.5281/zenodo.24087606; 1.0.0, https://doi.org/10.5281/zenodo.23900465. Source repository: https://github.com/driss-bencheikh/spacetime-electromagnetic-framework.
+Geometry*, version 1.0.3, preprint, 2026, doi:10.5281/zenodo.25557942.
+Zenodo record of version 1.0.3: https://doi.org/10.5281/zenodo.25557942; of the earlier versions: 1.0.2, https://doi.org/10.5281/zenodo.24233257; 1.0.1, https://doi.org/10.5281/zenodo.24087606; 1.0.0, https://doi.org/10.5281/zenodo.23900465. Source repository: https://github.com/driss-bencheikh/spacetime-electromagnetic-framework.
 Machine-readable metadata: [`CITATION.cff`](CITATION.cff).
 
 ## Licence

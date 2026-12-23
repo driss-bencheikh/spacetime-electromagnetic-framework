@@ -5,6 +5,129 @@ written), **Hypothesis** (a missing condition or domain restriction), **Wording*
 missing or incomplete reference, or a source cited for something it does not state) or **Evidence** (a proof or check weaker than the
 statement it supports). To report a new issue, see [`CONTRIBUTING.md`](../CONTRIBUTING.md).
 
+## Issues of version 1.0.2, corrected in version 1.0.3
+
+Found by an AI-assisted re-derivation of version 1.0.2 in December 2026: the statements, proofs and formulas were derived again, by hand or
+by a separate calculation, chapter by chapter; statements quoted from the literature were not examined again. Page numbers are the printed
+page numbers of version 1.0.2 (DOI [10.5281/zenodo.24233257](https://doi.org/10.5281/zenodo.24233257)). Statement, equation, table, figure
+and section numbers are the same in both versions.
+
+**Status (22 December 2026):** every item is corrected in version 1.0.3 (`release/manuscript-v1.0.3.pdf`,
+DOI [10.5281/zenodo.25557942](https://doi.org/10.5281/zenodo.25557942)).
+
+**None of these issues invalidates a theorem.** The errors are a sign convention (item 254), one number and one term of a proof in the same
+theorem (items 262, 263), the matter that cancels an anomaly (item 269), one sentence of a remark (item 275) and the signs in a table of an
+appendix (item 280). No other statement rests on them. Besides notation, the statements of Theorems 2.17, 5.68, 7.26, 7.45 and 12.22 change
+(items 254, 262, 266, 265 and 276).
+
+### Introduction, Chapters 1 and 2
+
+252. **Wording. Several places (pp. 12, 19, 27, 34, 43, 48, 52, 57, 61, 93, 104, 110 and later chapters).** The text called itself "this
+     paper", and a chapter "this part" or "the next part". It is "this manuscript" and "this chapter" throughout, since "Part" now names the
+     volumes of the framework.
+253. **Wording. Propositions 1.10, 2.11 and 2.12 (pp. 24, 32).** Leftovers of descriptions of the checks ("with twenty random rational x", a
+     list of clocks in parentheses) stood in the proofs and the text; they are removed.
+254. **Error. Theorem 2.17 (p. 34); mirrors on pp. 36, 40, 66, 79 and 204.** The sign of the chirality was printed as γ₅ = ∓Γ for i = ±𝓘.
+     With the usual γ₅ := iγ⁰γ¹γ²γ³ = iΩ it is γ₅ = ±Γ, which is the convention that Chapter 6 uses. Accordingly Ω is the real form of −iγ₅,
+     the weight parity of Proposition 3.45 is −γ₅, and the Dirac Hamiltonian of Chapter 7 has the mass term β(m_s − iγ₅m_p). No result
+     depends on the sign.
+255. **Wording. pp. 29, 31–33, 57–83.** The clock is written n̂ throughout; the hat was missing in many formulas. "The mean of the three
+     constituent times" (p. 29) is the mean of the three times tⁱ; "constituent" is kept for the tensor factors of the tower.
+
+### Chapter 3
+
+256. **Wording. Proposition 3.20, Theorem 3.21, Proposition 3.24, Table 3.1 (pp. 52–55).** The stress tensor is Θ, with Θ_M the tensor of
+     Proposition 3.20(iii), Θ₀ that of the rest-energy Lagrangian and Θ^(γ) that of the one-parameter family; undefined letters T stood at
+     some places. The conserved four-momentum of Proposition 3.24 is that of the coupled fields, ∫(Θ_M + Θ_D)^{0μ} d³x.
+257. **Wording. pp. 65–76.** The magnetic octant vectors are the sans-serif 𝗀_m of Lemma 3.43; they were also printed as italic g_m, which
+     is the octant lift g_a = e_aω of Chapter 1.
+258. **Hypothesis. Proposition 3.28 (p. 58).** The brackets {p_u, H} and {p_v, H} carry the lapse N of the displayed action: −NCp_v and
+     NCp_u. The printed form holds at N = 1. The conclusion is unchanged.
+259. **Wording. pp. 45, 48, 62, 70, 71, 73, 88, 91, 101.** Smaller corrections of notation and references: D_i = ωC_i (Proposition 3.7); the
+     reference to Proposition 3.100 is to its item (iii); the arguments Φ(cB; E) in the proof of Theorem 3.53; the octant lift g_i = e_iω
+     named in Remark 3.55; ι for the intertwiner of Theorem 3.84, since T is the mass form; the sans-serif energy vector in Section 3.10.
+     The Maxwell and Born–Infeld Lagrangians are two duality-invariant ones, not the only ones (p. 91).
+
+### Chapters 4 to 7
+
+260. **Wording. pp. 143, 151, 191, 192, 282, 378, 380.** Three passages answered "the author's remark" that the b-field is a "deal breaker",
+     or "earlier drafts", which the reader has not seen. The question of Section I.2 is stated instead: whether a b-field acting between two
+     manifolds or more can do what it cannot do on one.
+261. **Wording. Section 6.1 (p. 193).** The internal directions are written E^⊥; W is the weak group of four directions.
+262. **Error. Theorem 5.68(iii) (p. 184).** The last value of ¾n(n+4) for n = 1, …, 6 is 45, not 81/2. The formula and the increments were
+     right.
+263. **Error. Proof of Theorem 5.68(iii) (p. 184).** At d = 6 the constant is 15n/4 + 3n(n−1)/4, not 15n/4 + 3n(n−1)/2; the sum ¾n(n+4) was
+     right.
+264. **Hypothesis. After Theorem 7.44 (p. 231).** The potential has 31 + 31 quartic invariants of the stated charge among those of fermion
+     number zero; without that condition there are 57 + 57. The check a6-5 states the condition.
+265. **Evidence. Theorem 7.45 (p. 232).** Four of the eight sign patterns are missing, not two, and the reason given covered one of them.
+     The proof now covers all four: Ω is, up to a factor, the product of the three boosts and Γ = JΩ, so the sign of Γ is the product of the
+     signs of J and of the boosts.
+266. **Hypothesis. Theorem 7.26(c) (p. 221).** The list of necessary conditions omitted Δ₅ ≥ 0, which follows from the second variation as
+     the others do.
+267. **Wording. pp. 220, 231.** In the expansion of the holomorphic quartic, M is the sum of the two equal blocks u_Rd_R and d_Ru_R; the
+     bidoublet values after Theorem 7.44 are v_u and v_d, as in the theorem.
+
+### Chapter 8
+
+268. **Evidence. Proposition 8.25 (p. 250).** The closed forms of the alignment energy were announced but not printed: they are 128g_A²(c₁ +
+     c₂ − 2c₁c₂), 256(g_L² + g_R²)f and 256g₂²f + (768/5)g_Y²y, with f and y as defined in the proposition.
+269. **Error. Remark 8.34 (p. 253); mirrors in Remark 8.61 and Section 8.6 (pp. 267, 268), and in item 81 below.** On the whole spectator
+     Weyl block the mixed anomaly +4 of P_L is cancelled by the second family of the block, on which 𝒰 = −1 and Q̂_A = −½. It was attributed
+     to the two mirror families; these have opposite charges ±½ and cancel each other. So the cancellation needs the second family and no
+     mirror matter. The obstruction is unchanged: with P_* as the matter and su(2)_L gauged, u(1)_A cannot be gauged.
+270. **Evidence. Proposition 8.39(ii) (p. 257).** That Π_P commutes with P_* only if vol_P commutes with χ_W and with q_A needs an argument,
+     since P_* contains the factor 1 + 𝒵; it is now given.
+271. **Wording. pp. 240–268.** About twenty-five cross-references of Chapter 8 were printed without their parentheses; the S⁴ on p. 249 is
+     that of Theorem 8.58, and the algebra in the example after Proposition 8.25 is so⟨E₂,E₃,E₈⟩.
+
+### Chapters 9 to 13
+
+272. **Wording. Proposition 9.55 and Remark 9.63 (pp. 313, 319); p. 311.** The second vector of a compact connection is **d**, as in
+     equation (9.4); it was called **c** at five places. The boost carries H(0) to m n̂.
+273. **Wording. After Proposition 10.4 and after Proposition 10.5 (pp. 328, 329).** The fields of magnetars have the largest E₀ among the
+     astronomical fields of Table 10.1, not in nature; the ungraded operator agrees with the case ϑ = 0 in its two extreme eigenvalues ±(m₁
+     + m₂), not in the largest only.
+274. **Wording. Example 11.8, Example 11.11, Proposition 11.14(iv) and p. 346 (pp. 339, 341, 342, 346).** "Contains no such circle" (the
+     bound is for circles in an x–z plane); the example treats a maximally symmetric space of curvature k, with de Sitter space at k < 0 and
+     G_ab = Λg_ab, Λ = −3k, in the signature (+,−,−,−) of the section; the coframe equation of the Lagrangian written there is −sin 2θ
+     𝒢^{af} = 0, without the factor 2.
+275. **Error. Remark 11.18 (p. 347).** A definite normal plane in ℝ^{3,3} always leaves a Lorentzian four-plane. The signature (2,2) belongs
+     to a normal plane with one direction of each sign, not to "the normal plane of the sign of space". The conclusion of the remark is
+     unchanged.
+276. **Wording. After Theorem 12.4 (p. 352) and Theorem 12.22(iv) (p. 363).** C is antisymmetric on S for every plane inside V⁺ or V⁻, not
+     only for coordinate planes. Locking to T³_L = t^L₃ instead of t^L₁ replaces the kernel V₀ by its image under an isospin rotation, and
+     the statement −J T³_L = +½ is about that image.
+277. **Wording. pp. 371, 372, 375, 376.** The inertias of the closure form a space of dimension 21, and a generic one satisfies neither
+     requirement; E₆² = E₀² + |**S**|² is Proposition 3.93; the invariant energy is unique up to a factor; a sentence about a document that
+     the reader cannot see is removed.
+
+### Chapter 15, appendices, bibliography and checks
+
+278. **Wording. Chapter 15 (p. 395).** Two sentences written for version 1.0.1 said "this version"; the version is named. "The second part"
+     meant one group of scripts and could be read as Part II; it is reworded.
+279. **Wording. Appendix A (p. 403); Chapter 11 (p. 336).** The paired-mode projector is ½ − ¼(ϖ + ω); an undefined script letter stood for
+     ω. A note on notation in Appendix B no longer refers to "the source notes".
+280. **Error. Appendix C, Table C.2 (p. 406).** In the complex structure 𝒞̃(M) = JMΓ of the table the fermion number is −2 on the kernels of
+     the half Γ = −1, (10*,3,1) and one (6,1,1), and +2 on those of the half Γ = +1, (10,1,3) and the other (6,1,1); +2 was printed for all
+     four. Proposition 7.20, stated with J, is right, and nothing uses the signs of the table.
+281. **Evidence. Chapters 2 to 10, Appendices B and C (about 110 places).** The text referred to Appendix D for computations, examples,
+     lists of checks and solutions, but the tables of Appendix D are not printed since version 1.0.1; the map from statements to checks is
+     `verification/THEOREM_CODE.tsv`. The references are dropped where a line of checks follows, and the content is given where it was only
+     announced (Theorem 3.70: the solution spaces for one, two and three rational clocks have dimensions 4, 2 and 1; Proposition 8.25: item
+     268).
+282. **Attribution. Bibliography (pp. 420, 424).** Marotta and Szabo, Rev. Math. Phys. 33 (2021), is article 2150031; Silberstein's title of
+     1907 is "Elektromagnetische Grundgleichungen in bivectorieller Behandlung".
+283. **Evidence. Checks e3-4c and z2-2.** The texts of these two checks repeated the errors of items 262 and 269; the assertions they
+     compute were right. z2-2 now also computes the contributions of the two families and the two mirror families, 4, −4, 4 and −4.
+284. **Evidence. Run record and build commands of version 1.0.2.** The `README.md` of the run record gives 699 cited checks; the number of the manuscript and the manifest,
+     697, is right. The 1447 checks in its `coverage_summary.txt` are the different identifiers: d4-0 to d4-25 occur in two scripts, in
+     `d4_bfield.py` and in the independent check `x4_bfield_referee.py`, and 1447 + 26 = 1473. Appendix D (p. 409), `README.md` and
+     `release/README.md` gave two passes of `pdflatex` after `bibtex`; three are needed. With two, five page numbers in the table of
+     contents are one too small. The published PDF of version 1.0.2 is right; in that of version 1.0.0 nine of them are one or two too small.
+285. **Wording. Several places.** Spaces before full stops and commas, two capitals after a semicolon, a missing comma (p. 325) and similar
+     slips are corrected.
+
 ## Issues of version 1.0.1, corrected in version 1.0.2
 
 Found by independent AI-assisted reviews of the 326 references of version 1.0.1 against the cited sources (what each source states, and
@@ -509,7 +632,8 @@ Added from the derivation check (5 November 2026):
     E₂E₇/2 + E₁₃E₁₀/2 is non-compact and gives the same tangent as E₂E₇/2 (see item 68). The dimension counts are unaffected.
 81. **Wording. Remark 8.34 (p. 249).** A Stückelberg mass does not by itself cancel the anomalous Ward identity of the normal U(1); decoupling
     requires a specified Green–Schwarz or Wess–Zumino completion with its transformations and coefficients. Cancellation by the mirror block
-    is one available completion, not a statement excluding other anomaly-cancelling matter.
+    is one available completion, not a statement excluding other anomaly-cancelling matter. (Corrected by item 269: it is the second family of
+    the block, not the mirror matter, that cancels the anomaly.)
 82. **Hypothesis. Proposition 8.1 (p. 231).** 𝒫_r is non-empty only for ranks r divisible by four.
 83. **Wording. Theorem 8.48 (p. 256).** "Global" is relative to the sixteen-dimensional family F₃, not to the manifold of all
     Lorentz-compatible rank-256 projectors, Gr_ℂ(64,128), of real dimension 8192. At ξ₁ = 0 the equality wording of the proof should be

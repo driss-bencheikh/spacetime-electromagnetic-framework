@@ -109,13 +109,16 @@ report("1", ok and anomA == 4 and anomEM == 0 and ok_conv and ok_unit,
 WL2 = Id - Gam  # = 2 x Weyl projector
 anom_full = Fraction(int(np.trace(WL2 @ QAh2 @ T3h4 @ T3h4)), 2 * 2 * 16)
 anom_rest = anom_full - anomA
+# the two ordinary families are Z chi_W = -1 (Z = +1: (4,2,1), Z = -1: (4bar,1,2)), the two mirror families Z chi_W = +1; U = 2 hat Q_A
+part = lambda s, u: Fraction(int(np.trace(WL2 @ (Id - s * (Zv @ chiW)) @ (Id + u * Uv) @ QAh2 @ T3h4 @ T3h4)), 2 * 2 * 2 * 2 * 16)
+fam1, fam2, mir1, mir2 = part(1, 1), part(1, -1), part(-1, 1), part(-1, -1)
 # on the full block, does hat T3_L act? count; and Q_A^3 trace on the block P_L (cubic) and gravitational
 cubic = Fraction(int(np.trace(PL16 @ QAh2 @ QAh2 @ QAh2)), 16 * 8)
 grav = Fraction(int(np.trace(PL16 @ QAh2)), 16 * 2) - Fraction(int(np.trace((P8 @ (Id + Gam)) @ QAh2)), 16 * 2)
-report("2", anom_full == 0 and anom_rest == -4,
+report("2", anom_full == 0 and anom_rest == -4 and (fam1, fam2, mir1, mir2) == (4, -4, 4, -4),
        f"PH-05 (cancellation option): on the whole spectator Weyl block (1-Gamma)/2 the mixed trace Tr(hat Q_A (hat T3_L)^2) is {anom_full}: the "
-       f"rest of the block, where hat Q_A = -1/2 (two mirror families), contributes {anom_rest} and cancels the block's +4. So U(1)_A is anomaly-free "
-       f"only if the mirror matter is kept, i.e. not with P_* as the matter (exact). [cubic Tr(P_L hat Q_A^3) = {cubic}, chiral difference of "
+       f"family of P_* gives {fam1}, the second family, where U = -1 and hat Q_A = -1/2, gives {fam2}, and the two mirror families give {mir1} and "
+       f"{mir2}. So U(1)_A is anomaly-free if the second family is kept, i.e. not with P_* as the matter; the mirror matter is not needed (exact). [cubic Tr(P_L hat Q_A^3) = {cubic}, chiral difference of "
        f"Tr hat Q_A on P_*: {grav}]")
 
 # ======================================================================================== PH-02 counterexample at Pi_{-W}

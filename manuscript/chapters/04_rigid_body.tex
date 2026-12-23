@@ -18,7 +18,7 @@ bound states (\cref{mb:noground}). The gravitational potential of \cref{sec:orbi
 This section recalls the mechanics of a rigid body in the form in which it will be compared with the arena: the inertia tensor, angular
 velocity and momentum, Euler's equations as an Euler--Arnold equation, the Lie--Poisson structure and its conservation laws, and the planar
 body that rotates and translates. Everything here is inherited \cite{Euler1765,Arnold66,ArnoldMMCM,LandauLifshitz1,MarsdenRatiu99}; the
-checks (Appendix~D) only fix the signs and conventions used later.
+checks only fix the signs and conventions used later.
 
 \subsection{Configuration, angular velocity and inertia}
 \label{sec:rb:config}
@@ -45,9 +45,9 @@ $\boldsymbol\Omega=(R^{-1}\dot R)^\vee$. Varying $R$ with $\widehat{\boldsymbol\
 Hamilton's principle becomes Euler's equations
 \begin{equation}
 \label{eq:rb:euler}
-\dot{\mathbf M}=\mathbf M\times\boldsymbol\Omega,\qquad\text{that is}\qquad I_1\dot\Omega_1=(I_2-I_3)\,\Omega_2\Omega_3\quad\text{and cyclically}
+\dot{\mathbf M}=\mathbf M\times\boldsymbol\Omega,\qquad\text{that is}\qquad I_1\dot\Omega_1=(I_2-I_3)\,\Omega_2\Omega_3\quad\text{and cyclically}.
 \end{equation}
-. This is the case $G=SO(3)$ of Arnold's description of a left-invariant Lagrangian $\tfrac12\langle\xi,A\xi\rangle$ on a Lie group: with
+This is the case $G=SO(3)$ of Arnold's description of a left-invariant Lagrangian $\tfrac12\langle\xi,A\xi\rangle$ on a Lie group: with
 $\mu=A\xi$ the motion obeys $\dot\mu=\ad_\xi^{\!\top}\mu$, and the solutions are the geodesics of the left-invariant metric $A$
 \cite{Arnold66,ArnoldKhesin98}. The variations $\delta\xi=\dot\Sigma+[\xi,\Sigma]$ are those of Euler--Poincar\'e reduction \cite{MarsdenRatiu99,HolmMarsdenRatiu98}.
 The steady rotations about the axes of largest and smallest moment are stable, and those about the intermediate axis are unstable: for
@@ -101,7 +101,7 @@ of space.
 \label{sec:shifted}
 
 Everything in the arena so far has been kinematics. The arena supplies a candidate first-order shift operator, built from the conversion
-between times and lengths (\cref{sec:clock}), and this part adopts a shifted quadratic action for it and asks what motion it generates. For the
+between times and lengths (\cref{sec:clock}), and this chapter adopts a shifted quadratic action for it and asks what motion it generates. For the
 adopted shifted quadratic action, the comparison concerns the choice of the quadratic form, positive definite or the split form $\eta$ of the
 arena itself, and the two answers are opposite. This section treats the positive form, where the verdict is negative and
 sharp; \cref{sec:neutral} treats the split form, where bound motion appears exactly in neutral signature.
@@ -535,7 +535,7 @@ proves nothing; the invariant is the holonomy around a closed path. \Cref{sec:cu
 normal curvature converts zero-momentum orbits into momentum-carrying ones, through exactly the failure of the normal rotation to commute with
 $G$.
 
-What this part delivers is a bound sector, a frequency, a centralising Lorentz algebra and an exponent threshold, all from an adopted binding
+What the split-form action delivers is a bound sector, a frequency, a centralising Lorentz algebra and an exponent threshold, all from an adopted binding
 operator. It does not deliver a spectrum: $\kappa$ is not fixed, the single frequency is degenerate across the three pairs, and the energy is
 indefinite, so these are bound orbits and not bound states in any quantum sense. Nor does it settle the relation between the two square roots of
 the pairing beyond \cref{lem:Gclifford}: $\cK$ is $\eta$-antisymmetric and grades, $G$ is $\eta$-self-adjoint and binds, and they differ by the
@@ -1479,7 +1479,7 @@ factor $\tfrac12$ is built in, and $mc^2$ appears only as $\hbar$ times the rate
 
 The preceding sections speak of a rotor, an inertia, a Lie--Poisson system and Euler--Arnold equations. This section states the
 identification with a rigid body as a map, and tests whether the map preserves equations, brackets, conserved quantities and degrees of freedom.
-The checks are listed in Appendix~D.
+The checks of each statement are named below it.
 
 \subsection{The map}
 \label{sec:esmap:map}
@@ -1511,7 +1511,7 @@ bracket & \eqref{eq:rb:lp} & \cref{sec:rb:se2} & \eqref{eq:restLPgen}\\
 \bottomrule
 \end{tabular}
 \caption{The identification as a map: the closure of \cref{sec:closure} beside the free rigid body and the planar body of \cref{sec:rigidbody}.
-Units with $X$ a length (\cref{cl:scalings}); checks: Appendix~D.}
+Units with $X$ a length (\cref{cl:scalings}).}
 \label{tab:esmap}
 \end{table}
 
@@ -1555,8 +1555,8 @@ $e^{\theta G}\in SO(6)$ rotates each pairing plane by $\theta$. (ii) The rank is
 its image cannot be a copy of $\so3$ inside the solvable $\mathfrak s$. The image of $\mathfrak s$ in $\so3$ is solvable, and $\so3$ has no
 two-dimensional subalgebra, since for independent $\mathbf a,\mathbf b$ the vector $\mathbf a\times\mathbf b$ is nonzero and orthogonal to both.
 (iii) $\dot p=-\dot\theta Gp$ gives $\tfrac{d}{d\tau}(e^{\theta G}p)=0$. With $\dot x=e^{\theta G}Np$ and $p_s^{\!\top}Ge^{\theta G}=p^{\!\top}G$, since $G$
-commutes with $e^{\theta G}$ and $(e^{\theta G})^{\!\top}=e^{-\theta G}$, one has $\dot J_s=-p^{\!\top}GNp+p^{\!\top}GNp=0$. (iv) Count from (ii)
-. (v) If $[N,G]=0$ then $GN$ is antisymmetric and $p^{\!\top}GNp=0$. For the Lorentz class, $-p^{\!\top}GNp=\Im(\nu w(p))/m$ and
+commutes with $e^{\theta G}$ and $(e^{\theta G})^{\!\top}=e^{-\theta G}$, one has $\dot J_s=-p^{\!\top}GNp+p^{\!\top}GNp=0$. (iv) Count from (ii).
+(v) If $[N,G]=0$ then $GN$ is antisymmetric and $p^{\!\top}GNp=0$. For the Lorentz class, $-p^{\!\top}GNp=\Im(\nu w(p))/m$ and
 $\tfrac12p^{\!\top}Np=\Re(\nu w(p))/(2m)$, and the characteristic polynomial of $N$ is $(\lambda^2-|\nu|^2/m^2)^3$. (vi) For $\nu\neq0$, along an
 eigenvector of $-|\nu|/m$, $H\to-\infty$ (at $\nu=0$, $H=h^2/(2I_0)$). On a leaf $w(p)=e^{2i\theta}w(p_0)$, and $\Re(\nu w)\ge-|\nu w(p_0)|$.
 \checks{rb2-1, rb2-2, rb2-4, rb2-3, rb2-14, rb2-5, rb2-13, rb2-6, rb2-7, rb2-8, rb2-15}
@@ -1620,7 +1620,7 @@ Item (1) fixes how far a rigid-body vocabulary carries in this chapter. ``Rotor'
 This section is a bounded extension. Rigid-body rotation and the orbital motion of a centre of mass are different systems. The first lives on
 $SO(3)$, the second in $\R^3$, and in the Newtonian two-body problem they separate exactly for spherically symmetric bodies and are coupled by a
 gravitational torque otherwise. A comparison with the arena therefore needs a map, which is stated first. The benchmark is Newtonian, and its
-potential is assumed. The checks are listed in Appendix~D, and the numerical runs are collected in \cref{tab:numerics}.
+potential is assumed. The checks of each statement are named below it, and the numerical runs are collected in \cref{tab:numerics}.
 
 \subsection{Two maps}
 \label{sec:orbital:maps}
@@ -1706,8 +1706,8 @@ scales as stated. (ii) Under $(\delta x,\delta y)=(y,x)$ the Lagrangian changes 
 theorem gives the charge. Under $(\delta x,\delta y)=(-y,x)$ the change has the nonzero Euler--Lagrange expression $2m(\ddot y+\kappa^2y)$ in
 $x$, so it is not a total derivative. (iii) $z^2-4c_-c_+=(c_-e^{-i\kappa\tau}-c_+e^{i\kappa\tau})^2$, so
 $|q|+|q-4c_-c_+|=|z|^2+|c_-e^{-i\kappa\tau}-c_+e^{i\kappa\tau}|^2=2(|c_-|^2+|c_+|^2)$; this is Bohlin's observation \cite{Bohlin1911}. The equation
-for $Q$ is the Levi-Civita transformation \cite{LeviCivita1920}. One checks it directly, using $|\dot z|^2+\kappa^2|z|^2=2\kappa^2a_K$ along the orbit
-. (iv) $\mu_K\propto a_K$ by (iii); for instance $(c_-,c_+)=(1,\tfrac25)$ and $(1,\tfrac45)$ give $\mu_K=\tfrac{116}{25}$ and $\tfrac{164}{25}$ at
+for $Q$ is the Levi-Civita transformation \cite{LeviCivita1920}. One checks it directly, using $|\dot z|^2+\kappa^2|z|^2=2\kappa^2a_K$ along the orbit.
+(iv) $\mu_K\propto a_K$ by (iii); for instance $(c_-,c_+)=(1,\tfrac25)$ and $(1,\tfrac45)$ give $\mu_K=\tfrac{116}{25}$ and $\tfrac{164}{25}$ at
 $\kappa=\lambda=1$. With $\alpha_-=c_-\cdot c_-$, $\alpha_+=c_+\cdot c_+$, $\alpha_0=2c_-\cdot c_+$ and $u_-=\sqrt{\alpha_-}e^{-i\kappa\tau}$,
 $u_+=\sqrt{\alpha_+}e^{i\kappa\tau}$, the image is $q=\alpha_0+u_-^2+u_+^2$ with $u_-u_+$ constant. So $q-\alpha_0\mp2u_-u_+=(u_-\mp u_+)^2$, and
 $|q-F_+|+|q-F_-|=2(|\alpha_-|+|\alpha_+|)$ for $F_\pm=\alpha_0\pm2\sqrt{\alpha_-\alpha_+}$.
@@ -1719,7 +1719,7 @@ In Bertrand's dichotomy the interior realises the Hooke family, not the Kepler f
 arena's invariant $q$, but the inverse-square law does not follow. The time change, with its free scale $\lambda$, is put in by hand. The coupling
 $\mu_K$ is a property of each orbit, not of the force. And the map works plane by plane. In three dimensions the Kepler problem is regularised
 through the Kustaanheimo--Stiefel map $\R^4\to\R^3$ under a bilinear constraint \cite{KustaanheimoStiefel65}; the arena's
-$q\colon\C^3\to\C$ is not that map. A numerical test (Appendix~D) integrates an interior orbit with the new time and, independently, the
+$q\colon\C^3\to\C$ is not that map. A numerical test integrates an interior orbit with the new time and, independently, the
 Kepler orbit of its image. They agree to $2.5\times10^{-9}$ over ten Kepler periods (\cref{tab:numerics}): the equivalence is exact, and it is
 an equivalence of orbits, not of laws.
 
@@ -1756,8 +1756,8 @@ equations, and its coefficients come from different places: in the spin--orbit p
 the closure from the inertia and the rest energy of the momentum field, $R_0=2|\nu|E_0(\pi_0)$. The arena supplies the form of the pendulum, not the
 orbit. In the closure the angular momentum $h$ is exchanged with the frame, whose motion is the drift of \cref{thm:freedrift}, a translation in
 $\R^{3,3}$ and not an orbit. Two numerical runs make the boundary visible (\cref{tab:numerics}, \cref{fig:orbital}). On a circular orbit the
-spin--orbit angle and the rotor of the closure, integrated independently from corresponding data, agree to $5.1\times10^{-10}$ rad over $50$ orbits
-. On an orbit of eccentricity $0.2$, a body started at pericentre with spin rate $1.52\,n$ librates in the $3{:}2$ resonance for these
+spin--orbit angle and the rotor of the closure, integrated independently from corresponding data, agree to $5.1\times10^{-10}$ rad over $50$ orbits.
+On an orbit of eccentricity $0.2$, a body started at pericentre with spin rate $1.52\,n$ librates in the $3{:}2$ resonance for these
 initial data, with mean spin rate $1.49988\,n$ over orbits $200$ to $1000$; the model has no tidal dissipation, so this is libration, not
 capture. The duality pendulum with the same initial data keeps its own mean rate $1.51855\,n$, which is the
 closed-form value for the circular orbit.
@@ -1768,8 +1768,8 @@ closed-form value for the circular orbit.
 \Cref{tab:numerics} collects the numerical runs of this chapter: each tests an equivalence or its failure. Units are dimensionless. The orbital
 runs take $GM=a=1$, so that the mean motion is $n=1$ and the orbital period $2\pi$; the closure takes $m=I_0=1$. The solver is the explicit
 Runge--Kutta method DOP853 of order eight \cite{HairerNorsettWanner93}, as implemented in SciPy \cite{Virtanen2020}, with the tolerances shown.
-The environment is recorded with the run outputs in \path{reproducibility/selected-results/v1.0.2/} (Python 3.13, NumPy 2.5, SciPy 1.18), and the
-checks are listed in \cref{app:repro}. The commands are
+The environment is recorded with the run outputs in \path{reproducibility/selected-results/v1.0.3/} (Python 3.13, NumPy 2.5, SciPy 1.18), and the
+checks are named in the table. The commands are
 \texttt{python3} \path{verification/ch04_rigid_body/rb2_es_map.py} and \texttt{python3} \path{verification/ch04_rigid_body/rb3_orbital.py} \texttt{-{}-write-data}, which also writes
 the data of \cref{fig:orbital}(b).
 
@@ -1815,8 +1815,8 @@ orbits and $m=I_0=1$ for the closure. Drifts are maximal deviations over the run
 \end{axis}
 \end{tikzpicture}
 \caption{(a) Analytical. The interior orbit $z=e^{-i\varphi}+\tfrac25e^{i\varphi}$ in one pairing plane (blue), an ellipse centred on the centre of
-force, and its image $q=z^2$ (red), an ellipse with one focus at the origin and the other at $4c_-c_+=\tfrac85$ (\cref{prop:hooke}). (b) Numerical,
-check (Appendix~D). The spin rate averaged over each orbit, $(\theta(t+2\pi)-\theta(t))/2\pi$, of a body with $(B-A)/C=10^{-3}$ on an orbit of
+force, and its image $q=z^2$ (red), an ellipse with one focus at the origin and the other at $4c_-c_+=\tfrac85$ (\cref{prop:hooke}). (b) Numerical.
+The spin rate averaged over each orbit, $(\theta(t+2\pi)-\theta(t))/2\pi$, of a body with $(B-A)/C=10^{-3}$ on an orbit of
 eccentricity $0.2$, started at pericentre at $1.52\,n$, over the first $200$ orbits: it librates about the $3{:}2$ resonance (red), between
 $1.481\,n$ and $1.519\,n$, with a period of about $24$ orbits. The duality pendulum, which is the circular-orbit problem, keeps the rate
 $1.5186\,n$ (blue). Data: \texttt{manuscript/figures/ch04/spinrate\_\{so,es\}.dat},

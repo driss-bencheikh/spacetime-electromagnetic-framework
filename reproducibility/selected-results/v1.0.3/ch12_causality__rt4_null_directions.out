@@ -1,0 +1,3 @@
+PASS rt4-1: for three random fields, F^mu_nu has exactly the real eigenvalues +-eps_can, eps_can^2 = (|q| - Re q)/2, with null eigenvectors (numerical, tol 1e-10)
+PASS rt4-2: under X -> -X (F -> -F) each null eigenvector is kept and its eigenvalue changes sign, read from the eigen-decomposition of -F (numerical, tol 1e-10)
+2/2 checks passed

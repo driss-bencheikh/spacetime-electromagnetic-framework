@@ -14,7 +14,7 @@ the field-strength reading of \cref{ch:ch03_readings}, and the paired-mode proje
 
 Several letters carry more than one meaning in this chapter, each fixed by its context: $B$ is the magnetic constant, the St\"uckelberg combination, a
 generic bivector and $\tfrac12J_N$; $G$ is the Hodge star, the shift of \cref{ch:ch04_rigidbody} and $G_N$; $\Omega$ is the para-Hermitian two-form and the spin
-connection; $\mathcal V$ is the space of algebraic curvature operators (not the volume element of \cref{ch:ch01_clifford}); $T$ is a tangent vector and the
+connection; $\mathcal V$ is the space of algebraic curvature operators; $T$ is a tangent vector and the
 stress tensor; and $Q$ is the Gauss--Bonnet functional.
 
 % --- source: tex/s23_curved#0 ((head))
@@ -217,7 +217,7 @@ so $\sum_iB_i^2\ge b^2R_c^2/4$ somewhere on it, and the section metric has signa
 h_\chi=dt^2-dx^2-dy^2-(1-k^2x^2)\,dz^2,\qquad R[h_\chi]=-\frac{2k^2}{(1-k^2x^2)^2},\qquad k=r_0b,
 \]
 which degenerates at $|x|=1/|k|$, where its curvature diverges, and has signature $(2,2)$ beyond. The Lorentzian region of a static section in a uniform field
-contains no circle of radius larger than $2/(r_0|b|)$.
+contains no such circle of radius larger than $2/(r_0|b|)$.
 \end{example}
 
 \checks{g2-6; exact}
@@ -306,9 +306,10 @@ between metrics or between solutions. Duality rotations of linearised gravity ar
 
 \begin{example}[A maximally symmetric curvature]
 \label{ex:dS}
-For de Sitter space of curvature $k$, $R_{abcd}=k(g_{ac}g_{bd}-g_{ad}g_{bc})$, the curvature operator is $\cR=k\,\id$ on the frame up to the sign convention of the
+For a maximally symmetric space of curvature $k$, $R_{abcd}=k(g_{ac}g_{bd}-g_{ad}g_{bc})$, the curvature operator is $\cR=k\,\id$ on the frame up to the sign convention of the
 induced metric, so $\Tr\cR=6k=\tfrac12R$ gives $R=12k$ and $\Tr(G\cR)=k\Tr G=0$. Then $G\cR G=kG^2=-k\,\id$, and the formula gives
-$\Ric(\cR_{\pi/2})=R_{ab}-\tfrac12Rg_{ab}=3kg_{ab}-6kg_{ab}=-3kg_{ab}$, the Einstein tensor of de Sitter space, which is $-\Lambda g_{ab}$ with $\Lambda=3k$. The double
+$\Ric(\cR_{\pi/2})=R_{ab}-\tfrac12Rg_{ab}=3kg_{ab}-6kg_{ab}=-3kg_{ab}$, the Einstein tensor of that space. In the signature $(+,-,-,-)$ of this section
+de Sitter space has $k<0$, and this is $\Lambda g_{ab}$ with $\Lambda=-3k>0$; in $(-,+,+,+)$ it has $k>0$, and it is $-\Lambda g_{ab}$ with $\Lambda=3k$. The double
 dual of a constant-curvature operator is minus itself, and the trace reversal that turns Ricci into Einstein is the sign change $G^2=-\id$.
 \end{example}
 
@@ -382,7 +383,7 @@ In the normalisation $\tfrac12\varepsilon_{abcd}e^ae^bF^{cd}-\gamma^{-1}e_ae_bF^
 \]
 the Barbero--Immirzi parameter.
 \item The connection equation of $\int\langle e^{\theta G}\Sigma\wedge e^{\theta G}F\rangle$ is $e^{2\theta G}D\Sigma=0$, so the torsion vanishes, and the coframe equation is
-$-2\sin2\theta\,\mathcal G^{af}=0$ on the torsion-free locus. The vacuum equations are Einstein's for every $\theta\notin\tfrac\pi2\Z$. At the pure-Holst points
+$-\sin2\theta\,\mathcal G^{af}=0$ on the torsion-free locus. The vacuum equations are Einstein's for every $\theta\notin\tfrac\pi2\Z$. At the pure-Holst points
 $\theta\in\tfrac\pi2\Z$ no equation for the metric or coframe remains after the connection is eliminated, but the connection variation still gives $D\Sigma=0$
 and, for an invertible tetrad, vanishing torsion.
 \end{enumerate}
@@ -601,7 +602,7 @@ and its vacuum equations leave no Maxwell field (\cref{cor:ein6}(iii)).
 physical degrees of freedom follows from the arena. The constraints that do appear, $p_u=p_v=0$ of \cref{prop:constraints}, belong to a test
 worldline in a given metric. For the adopted Palatini--Holst action with an invertible tetrad and a nonzero Palatini coefficient,
 $\sin2\theta\neq0$, the count is the inherited one of general relativity, two in vacuum, and the Holst term does not change it. At the pure-Holst
-points $\theta\in\tfrac\pi2\Z$ the coframe equation on the torsion-free locus, $-2\sin(2\theta)G_{ab}=0$, is empty (a torsion-free metric with
+points $\theta\in\tfrac\pi2\Z$ the coframe equation on the torsion-free locus, $-\sin(2\theta)G_{ab}=0$, is empty (a torsion-free metric with
 $R_{ab}=3Kg_{ab}$, $K\neq0$, satisfies it although $G_{ab}\neq0$), and the count of general relativity does not apply (\cref{prop:holst}).
 \item \emph{Kinetic signs.} Relative to the ambient Einstein--Hilbert action and the stated connection-metric ansatz, the vectors of the normal
 plane gravitate with negative energy (\cref{cor:ein6}(i), \cref{thm:ghostvec}). The
@@ -622,7 +623,7 @@ Lagrangian $a_1R+a_2F^2$ changes sign with the convention, $a_2/a_1=+1$ in one a
 $-r_c^2/8$ in the first convention and $+r_c^2/8$ in the second. The mismatch between the two is therefore the same in both conventions. The
 same conclusion follows without any action: a Lorentzian four-plane of $\R^{3,3}$ of either signature, $(1,3)$ or $(3,1)$, has a definite
 normal plane of the sign of its own time direction (\cref{thm:selector}(ii)), and the coefficient of $F^2$ in the six-dimensional scalar curvature
-is odd in that sign (\cref{thm:ghostvec}). Choosing the normal plane of the sign of space would make the four-plane of signature $(2,2)$, which is
+is odd in that sign (\cref{thm:ghostvec}). A normal plane with one direction of each sign leaves a four-plane of signature $(2,2)$, which is
 not Lorentzian.
 \end{remark}
 

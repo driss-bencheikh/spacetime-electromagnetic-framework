@@ -2,7 +2,7 @@
 
 Everything the manuscript derives is derived inside the real Clifford algebra of the split space R^{3,3}. Everything it does not derive is
 stated as an assumption, an adopted input, an inherited result or a hypothesis. This page lists them. Numbers refer to
-`release/manuscript-v1.0.2.pdf`; labels in brackets are the LaTeX labels in `manuscript/`.
+`release/manuscript-v1.0.3.pdf`; labels in brackets are the LaTeX labels in `manuscript/`.
 
 ## The arena (definitions, not assumptions)
 
@@ -39,8 +39,8 @@ Results of the literature are used as such and marked *inherited* in the text, f
 no-Lagrangian statement (Theorem 11.13 [thm:helmholtz]), the Coleman–Weinberg one-loop potential in Proposition 7.21
 [prop:coupled3], the Klein–Gordon theory behind Corollary 12.14, Wigner's classification (Chapter 3), the reductive dual pair and its Casimir
 relation (Howe 1989; Neergård 2019), and standard representation theory; Section 14.5 [sec:rel:pointers] lists the comparisons with the
-literature chapter by chapter. Appendix D lists, for every labelled statement, whether its evidence is a check, a written proof, an inherited
-result or a conjecture.
+literature chapter by chapter. The table `verification/THEOREM_CODE.tsv` lists, for every labelled statement, whether its evidence is a check, a
+written proof, an inherited result or a conjecture.
 
 ## Hypotheses of the author (not results)
 

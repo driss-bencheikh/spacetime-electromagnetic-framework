@@ -32,7 +32,7 @@ file	environment	label	provenance	exact_checks	numerical_checks	written_proof	ci
 02_lorentz_structures	example	ex:Hp	tex/s04_dirac	0	0	no	no		
 02_lorentz_structures	proposition	r1:prop:dirac	two_readings/r1_lagrangians	6	0	yes	no		r1-15 r1-16 r1-17 r1-18 r1-19 r1-37
 02_lorentz_structures	theorem	thm:C	tex/s05_discrete	0	0	yes	no		
-02_lorentz_structures	corollary	(unlabelled, line 712)	tex/s05_discrete	0	0	no	no		
+02_lorentz_structures	corollary	(unlabelled, line 711)	tex/s05_discrete	0	0	no	no		
 02_lorentz_structures	theorem	thm:PT	tex/s05_discrete	0	0	no	no		
 02_lorentz_structures	theorem	thm:CPT	tex/s05_discrete	0	0	no	no		
 02_lorentz_structures	proposition	prop:gauge1	tex/s05_discrete	0	0	no	no		

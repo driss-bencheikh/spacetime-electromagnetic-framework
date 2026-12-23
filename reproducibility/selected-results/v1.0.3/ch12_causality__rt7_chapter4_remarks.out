@@ -1,0 +1,7 @@
+PASS rt7-1: T = e1e2e3 commutes with the three temporal rotations
+PASS rt7-2: for unit clocks n (four rational examples): J(n) = nT is the dual bivector, J(n)^2 = -1, [J(n), n] = 0, T = n J(n)
+PASS rt7-3: at the clock e1: J(e1) = e2e3 = J of the manuscript
+PASS rt7-4: no temporal rotation commutes with G
+PASS rt7-5: each diagonal rotation (temporal + matching spatial) commutes with G
+PASS rt7-6: diag(A, B) commutes with G exactly when A = B (all 729 sign patterns)
+6/6 checks passed

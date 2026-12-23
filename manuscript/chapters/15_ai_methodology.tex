@@ -72,7 +72,7 @@ above; it is not itself evidence.
 Each script prints one line \texttt{PASS <id>: <claim>} or \texttt{FAIL <id>: <claim>} per check and exits with status zero only if every check
 passes; in version 1.0.0 one script, \texttt{p2\_alignment.py}, did not yet enforce this, and it does since version 1.0.1. They need Python~3 with NumPy, SciPy, SymPy and mpmath and run from any directory, for example
 \begin{center}
-\small\mbox{\texttt{python3 verification/run\_all.py -{}-out reproducibility/selected-results/v1.0.2 -j~3}}
+\small\mbox{\texttt{python3 verification/run\_all.py -{}-out reproducibility/selected-results/v1.0.3 -j~3}}
 \end{center}
 which runs all of them and writes one record per script. The scripts are kept by chapter in \path{verification/chNN_<topic>/}; by origin they are:
 \begin{enumerate}[label=(\roman*),leftmargin=2.2em]
@@ -83,10 +83,10 @@ and the random part of \chk{r2-18; s1-15, s1-31, s1-38; s2-10b}, the random part
 \item \emph{Rest energy} (\cref{ch:ch03_readings,ch:ch04_rigidbody,ch:ch05_tower,ch:ch09_bfield}): derivation scripts \texttt{d1}--\texttt{d7} and
 referee scripts \texttt{x1}--\texttt{x7}. Spectra and Jordan structure are checked with rational data, since floating-point inputs give false
 negatives in semisimplicity tests; dynamics is integrated with relative tolerances $10^{-11}$ to $10^{-12}$, and elliptic and Mathieu quantities
-use \texttt{mpmath} and \texttt{scipy.special}. The referee findings of the second part, fifty in number, were each re-examined by a second
+use \texttt{mpmath} and \texttt{scipy.special}. The referee findings on these scripts, fifty in number, were each re-examined by a second
 referee session: forty confirmed, ten in part, none rejected, and no theorem refuted. This describes the internal review step of these
 scripts only; the external reviews of version 1.0.0 later found false statements in the same chapters (among them \cref{prop:howmuch} and three
-statements of \cref{ch:ch09_bfield}), which are corrected in this version.
+statements of \cref{ch:ch09_bfield}), which are corrected since version 1.0.1.
 \item \emph{Emergence} (\cref{ch:ch05_tower,ch:ch09_bfield,ch:ch10_classical}): derivation scripts \texttt{e1}--\texttt{e7}; referee scripts
 \texttt{y1}, \texttt{y2}, \texttt{y5}, \texttt{y6} for four of the seven sections; the review adjudications \texttt{z1} and \texttt{z5}, which also hold an
 exact rank certificate in place of an earlier floating-point rank. Two sections were refereed by reading only. The classical section
@@ -108,7 +108,7 @@ answer to the external reviews. \texttt{a9} and \texttt{a10} are exact certifica
 (\cref{thm:blockgamma,thm:table,thm:PSalg,cor:PSfamily}); \texttt{a11} is numerical, for the corrected complex structure of the kernel space and
 the strata of \cref{thm:axion}; the checks \chk{a3-9 and a3-10} became exact, \chk{c1-12} was added, \chk{c1-4} now samples $S^+$, and \chk{c2-8} derives the mass shell
 instead of inserting it. \texttt{a12} and the checks \chk{a3-11 and d7-4c} record, exactly, the boundary cases and counterexamples found by a review of
-this version (\cref{prop:howmuch,d7:prop:boost,e4:prop:rotor,e5:prop:carry}), \chk{d6-8} now states $M_{\rm pair}=|\sin\varphi|$, and \chk{a11-3} adds the
+that version (\cref{prop:howmuch,d7:prop:boost,e4:prop:rotor,e5:prop:carry}), \chk{d6-8} now states $M_{\rm pair}=|\sin\varphi|$, and \chk{a11-3} adds the
 condensate stratum of \cref{thm:axion}. \texttt{a13} is exact: it builds the isomorphism $\iota$ of \cref{prop:tensor} and certifies the constant $\tfrac38$
 of \cref{thm:potential}(ii). \texttt{a14} is exact: it certifies \cref{thm:fullsecond} and \cref{tab:271} in rational arithmetic, from the kernel
 basis to the invariant blocks of the second variation. The radial-time checks \texttt{rt1}--\texttt{rt7} of \path{verification/ch12_causality} test
@@ -117,7 +117,7 @@ basis to the invariant blocks of the second variation. The radial-time checks \t
 The independent review checks (\path{verification/ch15_ai_methodology}) add $22$ checks, the vacuum checks (\path{verification/ch07_mass_vacuum},
 v1--v3) $31$, the gravity and causality checks (g1--g3, c1--c2) $44$, the radial-time checks (rt1--rt7) $62$, of which $12$ are numerical, the adversarial audit (a1--a5, \cref{app:repro}) $59$, the release audit
 (a6--a8) $20$, of which $9$ are numerical, and the corrections audit (a9--a14) $19$, of which $3$ are numerical. The complete suite, $74$ scripts, is
-run by \path{verification/run_all.py}; in the runs of \path{reproducibility/selected-results/v1.0.2/} the manifest \path{verification/MANIFEST.tsv} lists
+run by \path{verification/run_all.py}; in the runs of \path{reproducibility/selected-results/v1.0.3/} the manifest \path{verification/MANIFEST.tsv} lists
 $1473$ checks, all passing, of which $183$ are numerical, and every script with an earlier recorded run reproduces its identifiers and outcomes. The
 runs record the interpreter and library versions. Of the $1473$ checks, $697$ are cited in the manuscript by identifier, at the end of the statement they test or, for those cited in prose, in
 \path{verification/CHECK_LOCATIONS.tsv}; \path{verification/THEOREM_CODE.tsv}

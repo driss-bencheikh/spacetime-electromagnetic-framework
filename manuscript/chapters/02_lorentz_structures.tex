@@ -51,7 +51,7 @@ $\R\,\id$ \cite{GoodmanWallach}.
 \subsection{The two square roots of the pairing}
 
 Dimensional analysis fixes $[C]$ and leaves the sign of the lower-left block free. The two choices are different operators,
-and the rest of the paper turns on the difference.
+and the rest of the manuscript turns on the difference.
 
 \begin{proposition}[The grading root and the binding root]
 \label{prop:twoK}
@@ -139,7 +139,7 @@ $(w_1,w_2)$. Its amplitude direction is the unit vector
 
 The permutation argument carries the weight here; the entropy argument is Jaynes' principle and is a hypothesis, recorded as
 such. What the proposition says is modest: if a clock is to treat the three temporal axes alike, it is $\widehat W$, and the
-physical time it reads is $\sqrt3$ times the mean of the three constituent times. It does not say that $\lambda$ is a proper time,
+physical time it reads is $\sqrt3$ times the mean of the three times $t^i$. It does not say that $\lambda$ is a proper time,
 that it is invariant under a group, or that the directions orthogonal to $\widehat W$ are unphysical. Those directions,
 $\widehat W^\perp\cap V^+=\{t^1+t^2+t^3=0\}$, spanned by $e_1-e_2$ and $e_1+e_2-2e_3$, are the \emph{relative times}.
 
@@ -288,7 +288,7 @@ parametrised by the clock sphere modulo $\pm$, a two-dimensional family inside t
 \end{proposition}
 
 \begin{proof}
-(i) $\pr_{\hat n}+\pr^{\perp}_{\hat n}=\pi_++\pi_-=\id$, $\pr_{\hat n}n=\hat n$, $\pr_{\hat n}s_a=s_a$, $\pr^{\perp}_{\hat n}u_a=u_a$, and the Gram matrices are
+(i) $\pr_{\hat n}+\pr^{\perp}_{\hat n}=\pi_++\pi_-=\id$, $\pr_{\hat n}\hat n=\hat n$, $\pr_{\hat n}s_a=s_a$, $\pr^{\perp}_{\hat n}u_a=u_a$, and the Gram matrices are
 $\operatorname{diag}(1,-1,-1,-1)$ on $(\hat n,s_1,s_2,s_3)$ and $\id$ on $(u_1,u_2)$. (ii) Since $V^-$ is nondegenerate, $E=V^-\oplus(E\cap V^+)$, and
 $E\cap V^+$ is a line on which $\eta$ is positive, spanned by a unit $\hat n$ determined up to sign.
 \checks{r2-1a, r2-1b, r2-5a}
@@ -300,14 +300,14 @@ therefore leaves exactly one choice, that of a clock, and every observer of the 
 \paragraph{The six-momentum.} The covector $K=K_A\,dY^A$ conjugate to $Y$ has the raised form
 \begin{equation}
 \label{r2:eq:K}
-K^\sharp=\eta^{-1}K=\frac Ecn+\sum_ap_as_a+\sum_aq_au_a,
+K^\sharp=\eta^{-1}K=\frac Ec\,\hat n+\sum_ap_as_a+\sum_aq_au_a,
 \end{equation}
 so that $E/c=\eta(\hat n,K^\sharp)$, $p_a=-\eta(s_a,K^\sharp)$ and $q_a=\eta(u_a,K^\sharp)$.
 With the phase-space form $K_A\,dY^A=E\,dt_{\hat n}-\sum_ap_a\,dx^a+\sum_aq_a\,du^a$ and $\{Y^A,K_B\}=\delta^A_B$ one finds
 \[
 \{ct_{\hat n},E/c\}=1,\qquad \{x^a,p_b\}=-\delta_{ab},\qquad \{u^a,q_b\}=\delta_{ab},
 \]
-and all other brackets among these twelve functions vanish (fixed; for the clocks $e_1$, $(2,3,6)/7$ and $(-1,4,8)/9$). So $\bp$ is conjugate to the three lengths, $E/c$
+and all other brackets among these twelve functions vanish (fixed; checked at the clocks $e_1$, $(2,3,6)/7$ and $(-1,4,8)/9$). So $\bp$ is conjugate to the three lengths, $E/c$
 to the converted time $ct_{\hat n}$ of the clock and $q_a$ to the surplus coordinates; the relative sign between the first two is the Lorentzian lowering
 $K_{a+3}=-p_a$. This is the convention of \cref{thm:wlgauge}; the action $-Mc\int ds$ has the opposite overall
 sign, which exchanges which pair carries the minus sign and changes no equation of motion.
@@ -336,8 +336,7 @@ maps $U_{\hat n}$ into $E_{\hat n}$; the example is a direct computation.
 \end{proof}
 
 Nothing here gives covariance under the whole
-of $SO(3,3)$ (for seven clocks including $\widehat W$, the dimension count for six rational clocks; for a finite boost and the $SO(2)$ at
-$\hat n=(2,3,6)/7$). Part (i) is the case $C=J(\hat n)$ of \cref{thm:selector}(iii).
+of $SO(3,3)$. Part (i) is the case $C=J(\hat n)$ of \cref{thm:selector}(iii).
 
 \begin{proposition}[The clock, the surplus plane and $J(\hat n)$]
 \label{r2:prop:J}
@@ -345,36 +344,36 @@ Let $I_T=e_1e_2e_3$.
 \begin{enumerate}[label=(\roman*),leftmargin=2.2em]
 \item $I_T^2=-\id$; $I_T$ commutes with $e_1,e_2,e_3$ and anticommutes with $e_4,e_5,e_6$.
 \item $J(\hat n):=I_T\hat n=\hat n_1e_2e_3+\hat n_2e_3e_1+\hat n_3e_1e_2$ satisfies $J(\hat n)^2=-|\hat n|^2\id$ and commutes with $\hat n$ and with $s_1,s_2,s_3$, hence with all of $\lint(\hat n)$.
-\item For every oriented orthonormal frame $(\hat n,u_1,u_2)$ of $V^+$, $nu_1u_2=I_T$; hence $J(\hat n)=u_1u_2$ is the oriented unit bivector of $U_{\hat n}$, and
+\item For every oriented orthonormal frame $(\hat n,u_1,u_2)$ of $V^+$, $\hat nu_1u_2=I_T$; hence $J(\hat n)=u_1u_2$ is the oriented unit bivector of $U_{\hat n}$, and
 $J(e_1)=e_2e_3=J$.
 \item Under the clock reversal $\hat n\mapsto-\hat n$ at fixed six-momentum, a reversal of the clock's orientation distinct from the physical
 time reversal of \cref{thm:PT}: $\pr_{-\hat n}=\pr_{\hat n}$, $\pr^{\perp}_{-\hat n}=\pr^{\perp}_{\hat n}$, $E(-\hat n)=-E(\hat n)$ for the energy
 $E(\hat n):=c\,\eta(\hat n,K^\sharp)$ read by the clock, $J(-\hat n)=-J(\hat n)$ and
-$\Omega_{-\hat n}=-\Omega_{\hat n}$ for $\Omega_{\hat n}:=ns_1s_2s_3$, so that $\Gamma_{\hat n}=J(\hat n)\Omega_{\hat n}$ is unchanged.
+$\Omega_{-\hat n}=-\Omega_{\hat n}$ for $\Omega_{\hat n}:=\hat ns_1s_2s_3$, so that $\Gamma_{\hat n}=J(\hat n)\Omega_{\hat n}$ is unchanged.
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
 (i) is the blade rule (\cref{lem:blade}): $|I||J|-|I\cap J|$ equals $2$ for $e_i$ and $3$ for $s_a$. (ii) $I_T$ and $\hat n$
-commute, so $J(\hat n)^2=I_T^2\hat n^2=-|\hat n|^2$; $I_T$ and $\hat n$ both commute with $\hat n$ and both anticommute with each $s_a$. (iii) $nu_1u_2$ is the volume element of
+commute, so $J(\hat n)^2=I_T^2\hat n^2=-|\hat n|^2$; $I_T$ and $\hat n$ both commute with $\hat n$ and both anticommute with each $s_a$. (iii) $\hat nu_1u_2$ is the volume element of
 an oriented orthonormal frame of $V^+$, which is $\det(\hat n,u_1,u_2)\,e_1e_2e_3=I_T$; then $u_1u_2=\hat n^{-1}I_T=\hat nI_T=I_T\hat n$. (iv) $\pr_{\hat n}$ is even in $\hat n$,
 $J$ and $\Omega$ are odd.
 \checks{r2-3a, r2-3c, r2-3b, r2-3d}
 \end{proof}
 
 Checked for symbolic $\hat n$ and for a
-symbolic frame (Appendix~D). The formula $J(\hat n)=I_T\hat n$ is the identity $J=\gamma^0T$ of \cref{rem:ambient} with $\gamma^0=\hat n$. Item (iv) says that time orientation and the sign of the complex structure are tracked together.
+symbolic frame. The formula $J(\hat n)=I_T\hat n$ is the identity $J=\gamma^0T$ of \cref{rem:ambient} with $\gamma^0=\hat n$. Item (iv) says that time orientation and the sign of the complex structure are tracked together.
 
 \begin{theorem}[The selected complex structure at every clock]
 \label{r2:thm:i}
-Let $\gamma^0=\hat n$, $\gamma^a=s_a$ and $\Omega_{\hat n}=ns_1s_2s_3$.
+Let $\gamma^0=\hat n$, $\gamma^a=s_a$ and $\Omega_{\hat n}=\hat ns_1s_2s_3$.
 \begin{enumerate}[label=(\roman*),leftmargin=2.2em]
 \item The joint commutant of $\lint(\hat n)$ and of the surplus bivector $J(\hat n)$ in $\End_\R(S)=M_8(\R)$ is $\operatorname{span}\{\id,\Omega_{\hat n},J(\hat n),\Omega_{\hat n}J(\hat n)\}
 \cong\C\oplus\C$. Its solutions of $x^2=-\id$ are $\pm\Omega_{\hat n},\pm J(\hat n)$, and only $\pm J(\hat n)$ commute with the four $\gamma^\mu$.
 \item The commutant of the four $\gamma^\mu$ alone is $\operatorname{span}\{\id,J(\hat n),u_1\Omega_{\hat n},u_2\Omega_{\hat n}\}\cong\HH$, and the elements of it that
 commute with $I_T$ are $\operatorname{span}\{\id,J(\hat n)\}$.
 \item The mass form $\gamma^0J(\hat n)=\hat nI_T\hat n=I_T$ is the same for every clock; the kinetic kernels are $I_TJ(\hat n)\gamma^\mu=-\hat n\gamma^\mu$; and
-$H_{\hat n}(\bp)=c\,ns_ap_a+mc^2\hat n$ is symmetric, commutes with $J(\hat n)$ and satisfies $H_{\hat n}(\bp)^2=(c^2|\bp|^2+m^2c^4)\id$.
+$H_{\hat n}(\bp)=c\,\hat ns_ap_a+mc^2\hat n$ is symmetric, commutes with $J(\hat n)$ and satisfies $H_{\hat n}(\bp)^2=(c^2|\bp|^2+m^2c^4)\id$.
 \end{enumerate}
 \end{theorem}
 
@@ -441,8 +440,8 @@ directions. At $n=1$ these are $e_2,e_3$ and $\wI=e_2e_3=J$.
 Inside $\End_\R(S_n)$ the joint commutant of the interior Lorentz algebra and of all internal bivectors is
 $\operatorname{span}\{\id,\Omega,\wI,\Omega\wI\}\cong\C\otimes_\R\C\cong\C\oplus\C$, at every rung. Its solutions of
 $x^2=-\id$ are the four isolated points $\pm\Omega$, $\pm\wI$. Of these only $\pm\wI$ commute with the interior gamma
-matrices, from which the kinetic operator is built. Hence the imaginary unit is $i=\pm\wI$, and the chirality is
-$\gamma_5=\mp\Omega\wI=\mp\Gamma$ with
+matrices, from which the kinetic operator is built. Hence the imaginary unit is $i=\pm\wI$, and the chirality
+$\gamma_5:=i\gamma^0\gamma^1\gamma^2\gamma^3=i\,\Omega$ is $\pm\Gamma$ with
 \[
 \Gamma:=\wI\,\Omega,\qquad \Gamma^2=\id .
 \]
@@ -475,7 +474,7 @@ with $e_2\Omega$ and $e_3\Omega$ by \eqref{eq:bladecomm}, so
 and $J=\gamma^0T$ is recovered from the clock and the temporal orientation, up to the sign of that orientation. Higher up the
 tower the commutant of the gamma matrices alone acquires a matrix multiplicity algebra; at $n=3$ the Lorentz commutant is
 $M_{128}(\C)$, whose own complex structure is $\Omega$ and not $\wI$ (\cref{prop:config}). Selection tracks the conditions imposed,
-and every uniqueness statement in this paper is made with them.
+and every uniqueness statement in this manuscript is made with them.
 
 That a time--time bivector can act as the imaginary unit, or as the charge, of relativistic field equations has precedents. Carroll
 \cite{Carroll04} takes $i$ to be the bivector of the two temporal directions transverse to the observed time in signature $(3,3)$. Arcod\'{\i}a
@@ -540,7 +539,7 @@ The antisymmetric elements of $M_8(\R)$ that commute with $J$ and whose bilinear
 two-dimensional space $\operatorname{span}\{T,\ T\Omega\}$. Used as the kernel of the Dirac bilinear, the second contributes nothing
 to the kinetic term, because $T\Omega J\gamma^\mu$ is antisymmetric for every $\mu$; the two differ only in the mass term. $T$ is a
 scalar mass and $T\Omega$ a pseudoscalar one, since $\Omega^2=-\id$ and $\Omega$ anticommutes with every $\gamma^\mu$, so that $\Omega$
-is the real form of $i\gamma_5$. The family $T(\cos\vartheta+\sin\vartheta\,\Omega)=Te^{\vartheta\Omega}$ is the chiral mass angle.
+is the real form of $-i\gamma_5$. The family $T(\cos\vartheta+\sin\vartheta\,\Omega)=Te^{\vartheta\Omega}$ is the chiral mass angle.
 \end{proposition}
 
 So $T$ is singled out among admissible masses by the requirement that the mass be scalar, and that requirement is an input. The
@@ -630,7 +629,7 @@ symmetric, conserved on shell, and has $T_B^{00}=\Theta^{00}$.
 \begin{proof}
 For a Grassmann $\psi$, $\psi^{\!\top}M\delta\psi=\delta\psi^{\!\top}M\psi$ when $M$ is antisymmetric and $\psi^{\!\top}A\partial\delta\psi=
 \partial(\psi^{\!\top}A\delta\psi)+\delta\psi^{\!\top}A^{\!\top}\partial\psi$; collecting the left variations gives (i), which the jet algebra
-confirms for random integer kernels (Appendix~D). (ii) $K^\mu=TJ\gamma^\mu$ and $T$ is invertible. (iii) $(K^\mu J)^{\!\top}=-K^\mu J$,
+confirms for random integer kernels. (ii) $K^\mu=TJ\gamma^\mu$ and $T$ is invertible. (iii) $(K^\mu J)^{\!\top}=-K^\mu J$,
 and $\partial_\mu j^\mu=\psi^{\!\top}K^\mu J\partial_\mu\psi=\psi^{\!\top}J(\mathcal E_D+mT\psi)$ with $\psi^{\!\top}JT\psi=0$ because $JT$ is
 symmetric. (iv) Exchanging Grassmann factors and using the symmetry of $K^\mu$;
 $\gamma^0\gamma^aJ=J\gamma^0\gamma^a$ and $mT=Jm\gamma^0$ give the mode form. (v) Take $q=0$, as in (ii), and $\mu\neq\nu$; write
@@ -789,7 +788,7 @@ The $\su2$ factor contains the fermion-number direction $J$ and two generators t
 its conjugate and is the Pauli--G\"ursey algebra of a massless Dirac field \cite{Pauli57,Gursey58}. It is a symmetry of the free massless
 theory, not a gauge candidate on this matter: its two Weyl components form a single doublet, and gauging $SU(2)$ on an odd number of
 doublets is forbidden by the global anomaly \cite{Witten82}. The central factor is the axial one. Since $\Gamma=J\Omega$, $\Omega=-J\Gamma$,
-which with $i=J$ and the chirality $\gamma_5=-\Gamma$ of \cref{thm:i} is the real form of $i\gamma_5$, as in \cref{prop:massangle}; $U(1)_\Omega$ is broken by a Dirac mass and is anomalous on this matter content \cite{Bilal,AlvarezGaumeWitten}.
+which with $i=J$ and the chirality $\gamma_5=\Gamma$ of \cref{thm:i} is the real form of $-i\gamma_5$, as in \cref{prop:massangle}; $U(1)_\Omega$ is broken by a Dirac mass and is anomalous on this matter content \cite{Bilal,AlvarezGaumeWitten}.
 The $\uu1$ of $J$, the charge of the Dirac reading, is therefore singled out twice at one constituent: as the whole internal centraliser
 (\cref{prop:6plus8plus1}) and as what survives of the massless symmetry algebra once a mass is admitted. Whether it is the electromagnetic
 $\uu1$ is a separate question, which needs a connection, a kinetic term, a matter coupling and physical degrees of freedom

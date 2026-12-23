@@ -1,6 +1,6 @@
 # Inherited results and independent derivations
 
-This note explains the label *inherited* used in the manuscript (version 1.0.2) and lists, for each inherited result, whether it was
+This note explains the label *inherited* used in the manuscript (version 1.0.3) and lists, for each inherited result, whether it was
 taken from the literature from the outset or derived inside this programme before its prior source was identified.
 
 ## What "inherited" means

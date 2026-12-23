@@ -752,7 +752,7 @@ def casimir_sum_abstract(n, dirs=range(1, 7)):
     return tot
 
 
-@claim("e3-4c", "Casimir identity: C_cop + C_diag = (3/4) n (n+4) on S_n, i.e. 15/4, 9, 63/4, 24, 135/4, 81/2, with "
+@claim("e3-4c", "Casimir identity: C_cop + C_diag = (3/4) n (n+4) on S_n, i.e. 15/4, 9, 63/4, 24, 135/4, 45, with "
        "C_diag = -sum_{a<b} eta^aa eta^bb Delta_ab^2 over all six directions and C_cop = -sum_{k<l} (C^{kl})^2 (exact: as matrices "
        "on S_n for n = 1..4, and in the abstract Clifford algebra Cl(3n,3n), blade by blade, for n = 1..6, the abstract product "
        "checked against the matrices at n = 2); the interior version of ES17 Thm 10.4, C_cop^int + C_Delta = n(n+2)/2, re-verified "

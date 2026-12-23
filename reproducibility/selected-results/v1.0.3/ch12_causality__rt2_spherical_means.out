@@ -1,0 +1,7 @@
+PASS rt2-1: prop:radial-modes: j_l(omega|t|) H_l(t)/|t|^l cos(k x1), omega^2 = k^2 + M^2, solves the massive equation for the eight harmonic polynomials of degree l <= 4; max |residual/u| = 2.63e-38 at 48 random points, 40 digits (numerical, tol 1e-30)
+PASS rt2-2: prop:radial-light-cone(ii): Asgeirsson's equality of the future-sphere and past-sphere means for eight random null plane waves at R = 0.4, 1.3, 2.7: max difference 1.5e-14 (numerical quadrature, tol 1e-12)
+PASS rt2-3: prop:radial-light-cone(ii): the same for the growing Cartesian mode exp(0.7 t1) cos(1.1 t2) cos(c x1): max difference 5.6e-17 (numerical, tol 1e-12)
+PASS rt2-4: prop:radial-light-cone(ii): a polynomial of degree four, an exact solution, has equal means: max difference 1.4e-14 (numerical, tol 1e-12)
+PASS rt2-5: controls: cos(t1) cos(2 x1) and the draft polynomial (defect (Delta_t - Delta_x) f = 4*x2) are not solutions and their means differ by up to 0.44 and 5.26 (numerical, tol 1e-3)
+PASS rt2-6: prop:radial-modes(i),(ii): cos(k.x) sin(q.t) with |q| = |k| solves the equation exactly and vanishes on t = 0; between s = 1 and s = 3 the regular l-mode grows by 0.0559, 4.81, 177, 4.95e+04, 3.18e+09, 1.16e+19 for l = 0, 2, 5, 10, 20, 40, while sup |j_l| = 1.000, 0.307, 0.174, 0.107, 0.064, 0.037 (numerical)
+6/6 checks passed

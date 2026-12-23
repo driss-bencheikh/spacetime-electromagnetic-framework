@@ -2,6 +2,7 @@
 
 | file | content |
 |---|---|
+| `v1.0.3/` | the run records of version 1.0.3: one output file per script, `summary.tsv`, `environment.txt`, the coverage summary and a README with the command, the results and the changes since version 1.0.2 |
 | `v1.0.2/` | the run records of version 1.0.2: one output file per script, `summary.tsv`, `environment.txt`, the coverage summary and a README with the command, the results and the changes since version 1.0.1 |
 | `v1.0.1/` | the run records of version 1.0.1: one output file per script, `summary.tsv`, `environment.txt`, the coverage summary and a README with the command, the results and the changes since version 1.0.0 |
 | `v1.0.0/` | the run records of version 1.0.0: one output file per script, `summary.tsv`, `environment.txt`, the coverage summary and a README with the command and the results |

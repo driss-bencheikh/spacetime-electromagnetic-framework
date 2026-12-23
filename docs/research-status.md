@@ -1,6 +1,6 @@
-# Research status (version 1.0.2)
+# Research status (version 1.0.3)
 
-**Status: preprint.** Version 1.0.2, prepared 14 November 2026, DOI [10.5281/zenodo.24233257](https://doi.org/10.5281/zenodo.24233257), corrects version 1.0.1 (DOI [10.5281/zenodo.24087606](https://doi.org/10.5281/zenodo.24087606)), which corrected version 1.0.0 (DOI [10.5281/zenodo.23900465](https://doi.org/10.5281/zenodo.23900465)). The corrections are listed in [`errata.md`](errata.md) and [`../release/README.md`](../release/README.md). This is a mathematical research
+**Status: preprint.** Version 1.0.3, prepared 22 December 2026 (DOI [10.5281/zenodo.25557942](https://doi.org/10.5281/zenodo.25557942)), corrects version 1.0.2 (DOI [10.5281/zenodo.24233257](https://doi.org/10.5281/zenodo.24233257)). Earlier versions: 1.0.1 (DOI [10.5281/zenodo.24087606](https://doi.org/10.5281/zenodo.24087606)) and 1.0.0 (DOI [10.5281/zenodo.23900465](https://doi.org/10.5281/zenodo.23900465)). The corrections are listed in [`errata.md`](errata.md) and [`../release/README.md`](../release/README.md). This is a mathematical research
 manuscript; it is **not** a completed unified physical theory, and it claims no experimental confirmation.
 
 ## What the manuscript establishes (mathematically)
@@ -17,7 +17,7 @@ manuscript; it is **not** a completed unified physical theory, and it claims no 
 
 ## Evidence classes
 
-Every labelled statement of the manuscript is mapped to its evidence in Appendix D (`verification/THEOREM_CODE.tsv`).
+Every labelled statement of the manuscript is mapped to its evidence in `verification/THEOREM_CODE.tsv` (described in Appendix D).
 
 | class | meaning | count (471 labelled statements) |
 |---|---|---|
@@ -29,7 +29,7 @@ Every labelled statement of the manuscript is mapped to its evidence in Appendix
 | inherited | a result of the literature, used with its hypotheses | 2 |
 | conjecture | stated as a conjecture | 1 |
 
-The verification suite has 74 scripts and 1473 checks (1290 exact, 183 numerical); all pass in `reproducibility/selected-results/v1.0.2/`.
+The verification suite has 74 scripts and 1473 checks (1290 exact, 183 numerical); all pass in `reproducibility/selected-results/v1.0.3/`.
 A passing check certifies the coded assertion, and a statement only to the extent that the assertion is the statement. Numerical checks
 do not prove what they test.
 

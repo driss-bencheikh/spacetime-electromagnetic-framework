@@ -105,7 +105,7 @@ the hypercharge direction & a compatible embedding exists on $P_*$ and is output
 couplings\\
 the binding operator and its reading & $G$ is adopted; conditional uniqueness once its Lorentz algebra is taken, not selection; the field-strength reading and the interior reading
 of the same six directions exclude one another\\
-scales and inertias & no ratio among the rotor inertia, the frame inertia and the coupling scales is fixed; the inertia of the closure has $21$ free directions satisfying neither
+scales and inertias & no ratio among the rotor inertia, the frame inertia and the coupling scales is fixed; the inertias of the closure form a space of dimension $21$, and a generic one satisfies neither
 requirement\\
 the action & no parent action is derived; the gauge field, the metric and the kernel field are given dynamics by adopted actions whose equations follow\\
 the four-plane and positivity & the selector is $J$; the type is not selected by the dynamics of an unconstrained invariant adjoint scalar, and every healthy
@@ -244,7 +244,7 @@ The diagram is a summary of the statuses proved or stated in the cited sections;
 % chain 4: energy and mass
 |[res]| {\textbf{geometric operators}\\ roots $\cK$, $G$ (Prop.~\labelcref{prop:twoK}); Schur fixes $c\cdot\id$ (Thm.~\labelcref{thm:onec})}
 & |[res]| {\textbf{interior and field dynamics}\\ binding in neutral signature (Thm.~\labelcref{thm:neutral}); the closure a pendulum (Thm.~\labelcref{thm:pendulum})}
-& |[res]| {\textbf{energy and mass kernels}\\ $E_6^2=E_0^2+|\mathbf S|^2$ (Thm.~\labelcref{en:min}); a kernel space of dimension $272$ (Thm.~\labelcref{thm:kernelspace})}
+& |[res]| {\textbf{energy and mass kernels}\\ $E_6^2=E_0^2+|\mathbf S|^2$ (Prop.~\labelcref{en:split}); a kernel space of dimension $272$ (Thm.~\labelcref{thm:kernelspace})}
 & |[res]| {\textbf{stable physical states}\\ Standard-Model orbit minimal for open couplings (Thms.~\labelcref{thm:select0,thm:compat})} \\
 |[pro]| {also: the Dirac mass form is $\so{3,3}$-invariant; a mass breaks no spacetime symmetry (Cor.~\labelcref{cor:fullmass})}
 & |[nog]| {no-go: the interior energy has signature $(6,6)$, unbounded below (\S\labelcref{sec:esmap:distinctions})}
@@ -376,8 +376,7 @@ $\lG$, and the two are not conjugate (\cref{prop:notconj,prop:emexclusive}). \Cr
 \section{Sectors, representations and projectors}
 \label{sec:sectors}
 
-\Cref{tab:sectors} records for each sector the data that must agree before two sectors can be combined. It is the manuscript form of
-the compatibility map kept by the author.
+\Cref{tab:sectors} records for each sector the data that must agree before two sectors can be combined.
 
 \begin{table}[p]
 \centering
@@ -475,7 +474,7 @@ The results of \cref{sec:energy} can be held against three clauses that are ofte
 six-dimensional quantity; that mass arises from an internal differentiation of it; and that $c^2$ is the symmetric part of the relation.
 
 \paragraph{The energy is one undivided, six-dimensional quantity.} This holds in the field-strength reading. Among quadratic forms on the six
-frame components exactly one is invariant under the diagonal rotations and under duality, and it is positive: $E_6=\tfrac12(|\bB|^2+|\bE|^2)$
+frame components exactly one, up to a factor, is invariant under the diagonal rotations and under duality, and it is definite: $E_6=\tfrac12(|\bB|^2+|\bE|^2)$
 (\cref{en:unique}, inherited, restating \cref{thm:inertiareq}(iii)). The transformations that preserve it and commute with $G$ form $U(3)$; its full
 linear symmetry group is $O(6)$. The energy is unitary in this sense, but only as a pointwise quadratic form: $U(3)$ is not a symmetry of Maxwell's equations on the frame nor of the split-form interior (\cref{en:u3}). In
 the closure the undivided energy of the momentum field, $E_6(\pi)=\tfrac12|p|^2$, is a Casimir, conserved by every Hamiltonian together with
@@ -587,7 +586,7 @@ inherited or interpretive as marked; none of it is a derivation of a mass.
 \label{s6:sec:synthesis}
 
 The second question of the motivating hypothesis (\cref{s0:sec:question}) asked what process makes a unitary energy result in a duplication,
-from $\Cl(3,3)$ to $\Cl(6,6)$, and whether the $b$-field is a deal breaker between two manifolds or more. The answers of
+from $\Cl(3,3)$ to $\Cl(6,6)$, and whether the $b$-field is a ``deal breaker'' between two manifolds or more, that is, whether it can do there what it cannot do on one. The answers of
 \cref{ch:ch05_tower,ch:ch09_bfield} are collected in \cref{tab:dupsynthesis}; as before, a rate becomes a rest energy only through the added
 identification $mc^2=\hbar\kappa$.
 
@@ -626,7 +625,7 @@ separate statement about copying a quantum. The algebra step creates no pair: in
 only for the ungraded operator (\cref{d6:prop:dirac}). What the duplicate can do that one copy cannot is precise: massive constituents of the
 closure can turn at an exactly constant rate on a codimension-two balance surface (\cref{d6:thm:balance}), with no $b$-field.
 
-\paragraph{The $b$-field between manifolds.} The remark that the $b$-field is a deal breaker between manifolds is true for transmission and false
+\paragraph{The $b$-field between manifolds.} That the $b$-field is a deal breaker between manifolds is true for transmission and false
 for creation. A compact binding-compatible field coupling manifolds of unequal rates cannot be removed along a worldline while the rate matrix is kept fixed. On
 an open interval the gauge $e^{-\tau b}$ removes it at the price of a time-dependent rate matrix, with $\tfrac{d}{d\tau}K'=[b,K]$ at $\tau=0$, and on
 a closed worldline a holonomy statement is needed. At a fixed rate matrix it shifts and spreads

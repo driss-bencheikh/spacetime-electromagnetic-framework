@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate verification/MANIFEST.tsv, the check-level manifest of the verification package.
 
-    python3 verification/tools/make_manifest.py [--runs reproducibility/selected-results/v1.0.2]
+    python3 verification/tools/make_manifest.py [--runs reproducibility/selected-results/v1.0.3]
 
 For every PASS/FAIL line in the run record <runs>/<chapter_dir>__<stem>.out of each script verification/<chapter_dir>/<stem>.py it
 writes one row: check id, status, script, command, exact or numerical, the manuscript chapters and labels that cite the check, the run
@@ -16,7 +16,7 @@ import re
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 import sys
-RUNS = ROOT / (sys.argv[sys.argv.index("--runs") + 1] if "--runs" in sys.argv else "reproducibility/selected-results/v1.0.2")
+RUNS = ROOT / (sys.argv[sys.argv.index("--runs") + 1] if "--runs" in sys.argv else "reproducibility/selected-results/v1.0.3")
 LINE = re.compile(r"^(PASS|FAIL) ([A-Za-z0-9]+-[0-9A-Za-z.,+-]*|[A-Za-z0-9]+):\s*(.*)$")
 
 
