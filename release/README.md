@@ -2,7 +2,7 @@
 
 `manuscript-v1.0.3.pdf` — *The Spacetime–Electromagnetic Framework I: Mathematical Structures and Obstructions in Split-Signature
 Clifford Geometry*, Driss Bencheikh (Independent Researcher). 428 pages: title, abstract and keywords, contents, introduction with
-notation and dependency map, Chapters 1–16, Appendices A–D (Appendix D: verification and reproducibility), bibliography (340 entries).
+notation and dependency map, Chapters 1–16, Appendices A–D (Appendix D: verification and reproducibility), bibliography (336 entries).
 Prepared 22 December 2026. The title is that of the Zenodo record; the PDF prints it without the “I”. The earlier versions, `manuscript-v1.0.2.pdf`, `manuscript-v1.0.1.pdf` and `manuscript-v1.0.0.pdf`, are kept
 unchanged.
 
@@ -22,8 +22,9 @@ unchanged.
     `verification/THEOREM_CODE.tsv`;
   - notation is uniform: the clock n̂, the stress tensor Θ, the magnetic octant vectors 𝗀_m; the text calls itself a manuscript, not a
     paper.
-- **Numbering:** as in version 1.0.2, for every statement, equation, table, figure and section, and for the bibliography. Page numbers
-  differ by at most one page.
+- **Numbering:** as in version 1.0.2, for every statement, equation, table, figure and section, and for the bibliography up to
+  number 187. Four references are new: 188–190 and 253. So the old numbers 188–249 are now 191–252, and the old numbers 250–336 are
+  now 254–340. Page numbers differ by at most one page.
 - **DOI:** version 1.0.3: [10.5281/zenodo.25557942](https://doi.org/10.5281/zenodo.25557942); version 1.0.2: [10.5281/zenodo.24233257](https://doi.org/10.5281/zenodo.24233257); version 1.0.1: [10.5281/zenodo.24087606](https://doi.org/10.5281/zenodo.24087606); version 1.0.0: [10.5281/zenodo.23900465](https://doi.org/10.5281/zenodo.23900465) (Zenodo records).
 - **Cite as:** Driss Bencheikh, *The Spacetime–Electromagnetic Framework I: Mathematical Structures and Obstructions in
   Split-Signature Clifford Geometry*, version 1.0.3, preprint, 2026, doi:10.5281/zenodo.25557942.
@@ -33,5 +34,5 @@ unchanged.
 - **Build checks:** no undefined references or citations; no overfull boxes. Embedded PDF metadata: title, author, subject
   (version and status), keywords.
 - **Verification:** 74 scripts, 1473 checks (1290 exact, 183 numerical), all PASS in `reproducibility/selected-results/v1.0.3/`.
-- **SHA-256:** `0cf9fc8a68eb26824243345ac57b3611665967b73285850710798fa8d6984e25` (3 394 151 bytes). A rebuild changes the embedded creation date and therefore the checksum.
+- **SHA-256:** `b8b885af3b4225137e89d68e2cd4fe1bea1eebba2681bed6fd1dba5795fbf10e` (3 389 990 bytes). A rebuild changes the embedded creation date and therefore the checksum.
 - **Licence:** CC BY 4.0 (`LICENSE-CC-BY-4.0.txt`); the verification software is under MIT. See `LICENSE.md`.
