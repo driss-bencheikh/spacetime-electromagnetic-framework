@@ -2,7 +2,7 @@
 
 `manuscript-v1.0.3.pdf` — *The Spacetime–Electromagnetic Framework I: Mathematical Structures and Obstructions in Split-Signature
 Clifford Geometry*, Driss Bencheikh (Independent Researcher). 428 pages: title, abstract and keywords, contents, introduction with
-notation and dependency map, Chapters 1–16, Appendices A–D (Appendix D: verification and reproducibility), bibliography (336 entries).
+notation and dependency map, Chapters 1–16, Appendices A–D (Appendix D: verification and reproducibility), bibliography (340 entries).
 Prepared 22 December 2026. The title is that of the Zenodo record; the PDF prints it without the “I”. The earlier versions, `manuscript-v1.0.2.pdf`, `manuscript-v1.0.1.pdf` and `manuscript-v1.0.0.pdf`, are kept
 unchanged.
 
@@ -34,5 +34,5 @@ unchanged.
 - **Build checks:** no undefined references or citations; no overfull boxes. Embedded PDF metadata: title, author, subject
   (version and status), keywords.
 - **Verification:** 74 scripts, 1473 checks (1290 exact, 183 numerical), all PASS in `reproducibility/selected-results/v1.0.3/`.
-- **SHA-256:** `b8b885af3b4225137e89d68e2cd4fe1bea1eebba2681bed6fd1dba5795fbf10e` (3 389 990 bytes). A rebuild changes the embedded creation date and therefore the checksum.
+- **SHA-256:** `0cf9fc8a68eb26824243345ac57b3611665967b73285850710798fa8d6984e25` (3 394 151 bytes). A rebuild changes the embedded creation date and therefore the checksum.
 - **Licence:** CC BY 4.0 (`LICENSE-CC-BY-4.0.txt`); the verification software is under MIT. See `LICENSE.md`.
