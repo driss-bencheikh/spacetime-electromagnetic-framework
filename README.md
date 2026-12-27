@@ -2,6 +2,8 @@
 
 **Mathematical Structures and Obstructions in Split-Signature Clifford Geometry** — Driss Bencheikh, Independent Researcher.
 
+**Website:** https://sefphysics.org explains the framework by subject, with each result, its conditions and its checks.
+
 **Version 1.0.3 — Preprint** (22 December 2026).
 
 **DOI of version 1.0.3:** [10.5281/zenodo.25557942](https://doi.org/10.5281/zenodo.25557942) (Zenodo record). Earlier versions: 1.0.2: [10.5281/zenodo.24233257](https://doi.org/10.5281/zenodo.24233257); 1.0.1: [10.5281/zenodo.24087606](https://doi.org/10.5281/zenodo.24087606); 1.0.0: [10.5281/zenodo.23900465](https://doi.org/10.5281/zenodo.23900465).
