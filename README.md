@@ -4,7 +4,7 @@
 
 **Website:** https://sefphysics.org explains the framework by subject, with each result, its conditions and its checks.
 
-**Version 1.0.3 — Preprint** (22 December 2026). The PDF was replaced on 27 December 2026, under the same version and DOI, to credit earlier work by G. Kletetschka. No statement or proof changed.
+**Version 1.0.3 — Preprint** (22 December 2026). The PDF was replaced on 27 December 2026, under the same version and DOI, to cite earlier work by B. Chen, Z. Hu and X.-C. Mao and by G. Kletetschka. No statement or proof changed.
 
 **DOI of version 1.0.3:** [10.5281/zenodo.25557942](https://doi.org/10.5281/zenodo.25557942) (Zenodo record). Earlier versions: 1.0.2: [10.5281/zenodo.24233257](https://doi.org/10.5281/zenodo.24233257); 1.0.1: [10.5281/zenodo.24087606](https://doi.org/10.5281/zenodo.24087606); 1.0.0: [10.5281/zenodo.23900465](https://doi.org/10.5281/zenodo.23900465).
 

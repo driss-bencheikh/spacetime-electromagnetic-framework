@@ -2,8 +2,8 @@
 
 `manuscript-v1.0.3.pdf` — *The Spacetime–Electromagnetic Framework I: Mathematical Structures and Obstructions in Split-Signature
 Clifford Geometry*, Driss Bencheikh (Independent Researcher). 428 pages: title, abstract and keywords, contents, introduction with
-notation and dependency map, Chapters 1–16, Appendices A–D (Appendix D: verification and reproducibility), bibliography (343 entries).
-Prepared 22 December 2026. The PDF was replaced on 27 December 2026, under the same version and DOI, to credit earlier work by G. Kletetschka. No statement or proof changed.
+notation and dependency map, Chapters 1–16, Appendices A–D (Appendix D: verification and reproducibility), bibliography (344 entries).
+Prepared 22 December 2026. The PDF was replaced on 27 December 2026, under the same version and DOI, to cite earlier work by B. Chen, Z. Hu and X.-C. Mao and by G. Kletetschka. No statement or proof changed.
 The date on the title page is that of the present file. The title is that of the Zenodo record; the PDF prints it without the “I”. The earlier versions, `manuscript-v1.0.2.pdf`, `manuscript-v1.0.1.pdf` and `manuscript-v1.0.0.pdf`, are kept
 unchanged.
 
@@ -24,8 +24,8 @@ unchanged.
   - notation is uniform: the clock n̂, the stress tensor Θ, the magnetic octant vectors 𝗀_m; the text calls itself a manuscript, not a
     paper.
 - **Numbering:** as in version 1.0.2, for every statement, equation, table, figure and section, and for the bibliography up to
-  number 187. Seven references are new: 188–193 and 256. So the old numbers 188–249 are now 194–255, and the old numbers 250–336 are
-  now 257–343. Three of the seven (189, 190 and 192) came with the file of 27 December 2026. Page numbers differ by at most one page.
+  number 71. Eight references are new: 72, 189–194 and 257. So the old numbers 72–187 are now 73–188, the old numbers 188–249 are now
+  195–256, and the old numbers 250–336 are now 258–344. Four of the eight (72, 190, 191 and 193) came with the file of 27 December 2026. Page numbers differ by at most one page.
 - **DOI:** version 1.0.3: [10.5281/zenodo.25557942](https://doi.org/10.5281/zenodo.25557942); version 1.0.2: [10.5281/zenodo.24233257](https://doi.org/10.5281/zenodo.24233257); version 1.0.1: [10.5281/zenodo.24087606](https://doi.org/10.5281/zenodo.24087606); version 1.0.0: [10.5281/zenodo.23900465](https://doi.org/10.5281/zenodo.23900465) (Zenodo records).
 - **Cite as:** Driss Bencheikh, *The Spacetime–Electromagnetic Framework I: Mathematical Structures and Obstructions in
   Split-Signature Clifford Geometry*, version 1.0.3, preprint, 2026, doi:10.5281/zenodo.25557942.
@@ -35,5 +35,5 @@ unchanged.
 - **Build checks:** no undefined references or citations; no overfull boxes. Embedded PDF metadata: title, author, subject
   (version and status), keywords.
 - **Verification:** 74 scripts, 1473 checks (1290 exact, 183 numerical), all PASS in `reproducibility/selected-results/v1.0.3/`.
-- **SHA-256:** `3724c4ba46443ecfdc792cb383d86c6adfa7351e2dc3389182005cf35b03f6e7` (4 640 602 bytes), the file on Zenodo since 27 December 2026. A rebuild changes the embedded creation date and therefore the checksum.
+- **SHA-256:** `81ff48c4fb469a90e226792742f1c69e2a8c8f5979d7cd2f8ceb0631d3d44d7f` (4 641 257 bytes), the file on Zenodo since 27 December 2026. A rebuild changes the embedded creation date and therefore the checksum.
 - **Licence:** CC BY 4.0 (`LICENSE-CC-BY-4.0.txt`); the verification software is under MIT. See `LICENSE.md`.
